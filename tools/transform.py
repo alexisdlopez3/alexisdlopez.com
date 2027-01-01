@@ -108,7 +108,7 @@ body = body.replace('<span class="eyebrow">Set 03 · Hobby</span><span class="pa
 body = body.replace('<span class="pageno">2 / 5</span>', '<span class="pageno">Qualtrics · 11 years</span>')
 
 # ---- footer
-body = sub1(r'<footer>.*?</footer>', '<footer><span>© 2027 Alexis Lopez · Utah</span><span>Built with Claude</span></footer>', body)
+body = sub1(r'<footer>.*?</footer>', '<footer><span>© 2027 Alexis Lopez · Utah</span><span>Built with Claude · <a href="#built">How I built this</a></span></footer>', body)
 assert 'studs' not in body.split('id="lego"')[1][:2000]
 
 # ---- JS content edits (approved public numbers)
@@ -248,6 +248,10 @@ HEAD = '''<!doctype html>
 '''
 _a = body.index('<section class="page" id="music"'); _b = body.index('</main>', _a)
 body = body[:_a] + pathlib.Path('room/room.html').read_text() + body[_b:]
+_m = body.index('</main>')
+body = body[:_m] + pathlib.Path('built/built.html').read_text() + body[_m:]
+js = js.replace('var pages=["home","work","running","lego","music"];','var pages=["home","work","running","lego","music","built"];',1)
+pathlib.Path(out/'assets/site.js').write_text(js.strip() + '\n')
 html = HEAD + body + '<script src="assets/site.js"></script>\n</body>\n</html>\n'
 pathlib.Path(out/'index.html').write_text(html)
 print('ok', len(html), len(js), len(css_main))

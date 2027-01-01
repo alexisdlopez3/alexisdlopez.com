@@ -242,7 +242,15 @@
 <section class="page" id="music" data-accent="green" aria-label="Music">
   <div class="pagehead"><span class="eyebrow">Music · Listening project</span><span class="pageno" id="m-count">33 of 500 reviewed</span></div>
   <h1 class="title">The listening <span class="hl">room.</span></h1>
-  <p class="lede">Rolling Stone's 500 Greatest Albums, heard start to finish and reviewed in my own words. Pull any record off the shelf to put it on the turntable.</p>
+  <p class="lede">Rolling Stone's 500 Greatest Albums, heard start to finish and reviewed in my own words. Pick any album to put it on the turntable.</p>
+  <details class="rm-how"><summary>How this page works</summary>
+    <ul>
+      <li>My ratings and reviews load straight from my Google Sheet every time the page opens.</li>
+      <li>Spotify is checked every 15 minutes. The turntable shows what I'm playing, and "Last four" shows the last albums I played from the list.</li>
+      <li>When I finish an album, a Claude agent asks me to rate it and saves my answers to the sheet, so new reviews show up here on their own.</li>
+      <li>Album art comes from Spotify. <a href="#built">How I built this</a></li>
+    </ul>
+  </details>
 
   <div class="room" id="room">
     <div class="rm-top">
@@ -322,9 +330,45 @@
     <div class="rm-tip" id="rm-tip" role="tooltip" hidden></div>
   </div>
 </section>
+<section class="page" id="built" data-accent="blue" aria-label="How I built this">
+  <div class="pagehead"><span class="eyebrow">Behind the site</span><span class="pageno">Built December 2026</span></div>
+  <h1 class="title">How I built <span class="hl">this.</span></h1>
+  <p class="lede">I'm a People leader, not an engineer. I built this site with Claude over a few weeks of evenings in December 2026, as my hands-on way to learn what AI tools can really do.</p>
+
+  <div class="bt-grid">
+    <section class="bt-card">
+      <h2>My part</h2>
+      <ul>
+        <li>Set the direction and wrote the content: career stories, race history, the LEGO collection, and every album review.</li>
+        <li>Picked the design, reviewed every number, and sent things back until they looked right.</li>
+        <li>Decided what stays private: no phone or email, no photos of my kids, and no location data in any photo.</li>
+      </ul>
+    </section>
+    <section class="bt-card">
+      <h2>Claude's part</h2>
+      <ul>
+        <li>Wrote the code and turned my spreadsheets, exports, and photos into these pages.</li>
+        <li>Set up hosting on my own domain, and the automations below.</li>
+        <li>Drafted options for me to react to, then revised based on my feedback.</li>
+      </ul>
+    </section>
+  </div>
+
+  <section class="bt-run">
+    <h2>What runs on its own</h2>
+    <ol>
+      <li><b>My own domain.</b> The site is hosted on GitHub Pages with DNS on Cloudflare.</li>
+      <li><b>Live album ratings.</b> The Music page reads my Google Sheet every time someone opens it.</li>
+      <li><b>Spotify, every 15 minutes.</b> A scheduled GitHub job checks what I've been playing, tracks which albums I've finished, and found cover art for all 500 albums.</li>
+      <li><b>An AI check-in.</b> When I finish an album from the list, a scheduled Claude agent sends a notification to my phone, asks me to rate it, and writes my answers back to the sheet.</li>
+    </ol>
+  </section>
+
+  <p class="bt-tools"><b>Tools:</b> Claude · GitHub Pages · GitHub Actions · Cloudflare · Google Sheets · Spotify Web API · Brickset</p>
+</section>
 </main>
 
-<footer><span>© 2027 Alexis Lopez · Utah · LEGO set images via Brickset</span><span>Built with Claude</span></footer>
+<footer><span>© 2027 Alexis Lopez · Utah · LEGO set images via Brickset</span><span>Built with Claude · <a href="#built">How I built this</a></span></footer>
 </div>
 
 <script src="assets/site.js"></script>

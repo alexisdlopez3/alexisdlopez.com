@@ -1,7 +1,15 @@
 <section class="page" id="music" data-accent="green" aria-label="Music">
   <div class="pagehead"><span class="eyebrow">Music · Listening project</span><span class="pageno" id="m-count">33 of 500 reviewed</span></div>
   <h1 class="title">The listening <span class="hl">room.</span></h1>
-  <p class="lede">Rolling Stone's 500 Greatest Albums, heard start to finish and reviewed in my own words. Pull any record off the shelf to put it on the turntable.</p>
+  <p class="lede">Rolling Stone's 500 Greatest Albums, heard start to finish and reviewed in my own words. Pick any album to put it on the turntable.</p>
+  <details class="rm-how"><summary>How this page works</summary>
+    <ul>
+      <li>My ratings and reviews load straight from my Google Sheet every time the page opens.</li>
+      <li>Spotify is checked every 15 minutes. The turntable shows what I'm playing, and "Last four" shows the last albums I played from the list.</li>
+      <li>When I finish an album, a Claude agent asks me to rate it and saves my answers to the sheet, so new reviews show up here on their own.</li>
+      <li>Album art comes from Spotify. <a href="#built">How I built this</a></li>
+    </ul>
+  </details>
 
   <div class="room" id="room">
     <div class="rm-top">

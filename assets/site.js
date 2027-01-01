@@ -1,5 +1,5 @@
 (function(){
-  var pages=["home","work","running","lego","music"];
+  var pages=["home","work","running","lego","music","built"];
   var accents={red:"var(--red)",blue:"var(--blue)",yellow:"var(--yellow)",green:"var(--green)",track:"var(--track)"};
   function show(){
     var id=(location.hash||"#home").slice(1);

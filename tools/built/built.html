@@ -1,0 +1,36 @@
+<section class="page" id="built" data-accent="blue" aria-label="How I built this">
+  <div class="pagehead"><span class="eyebrow">Behind the site</span><span class="pageno">Built December 2026</span></div>
+  <h1 class="title">How I built <span class="hl">this.</span></h1>
+  <p class="lede">I'm a People leader, not an engineer. I built this site with Claude over a few weeks of evenings in December 2026, as my hands-on way to learn what AI tools can really do.</p>
+
+  <div class="bt-grid">
+    <section class="bt-card">
+      <h2>My part</h2>
+      <ul>
+        <li>Set the direction and wrote the content: career stories, race history, the LEGO collection, and every album review.</li>
+        <li>Picked the design, reviewed every number, and sent things back until they looked right.</li>
+        <li>Decided what stays private: no phone or email, no photos of my kids, and no location data in any photo.</li>
+      </ul>
+    </section>
+    <section class="bt-card">
+      <h2>Claude's part</h2>
+      <ul>
+        <li>Wrote the code and turned my spreadsheets, exports, and photos into these pages.</li>
+        <li>Set up hosting on my own domain, and the automations below.</li>
+        <li>Drafted options for me to react to, then revised based on my feedback.</li>
+      </ul>
+    </section>
+  </div>
+
+  <section class="bt-run">
+    <h2>What runs on its own</h2>
+    <ol>
+      <li><b>My own domain.</b> The site is hosted on GitHub Pages with DNS on Cloudflare.</li>
+      <li><b>Live album ratings.</b> The Music page reads my Google Sheet every time someone opens it.</li>
+      <li><b>Spotify, every 15 minutes.</b> A scheduled GitHub job checks what I've been playing, tracks which albums I've finished, and found cover art for all 500 albums.</li>
+      <li><b>An AI check-in.</b> When I finish an album from the list, a scheduled Claude agent sends a notification to my phone, asks me to rate it, and writes my answers back to the sheet.</li>
+    </ol>
+  </section>
+
+  <p class="bt-tools"><b>Tools:</b> Claude · GitHub Pages · GitHub Actions · Cloudflare · Google Sheets · Spotify Web API · Brickset</p>
+</section>
