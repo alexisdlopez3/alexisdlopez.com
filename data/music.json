@@ -81,6 +81,12 @@
    "run": "Yes - Trails",
    "stars": 5
   },
+  "26": {
+   "fav": "Gloria",
+   "kids": "Teens",
+   "review": "Probably isn't for me long term, but cool to hear something that probably influenced artists I really like (Regina Spektor, Fiona Apple). Madi would like it because it's also Kate Bush-like.",
+   "stars": 4
+  },
   "266": {
    "heavy": true,
    "kids": "Kid approved",
@@ -184,7 +190,9 @@
   },
   "67": {
    "fav": "Dead Presidents (both of them), 22 Two's, Brooklyn's Finest",
-   "run": "Running"
+   "review": "Seems like Jay-Z was already established despite it being his first album. Like how it samples other artists.",
+   "run": "Running",
+   "stars": 4
   },
   "69": {
    "heard": "Yes"
@@ -216,5 +224,5 @@
   }
  },
  "source": "Google Sheet",
- "updated": "2027-01-01T21:51:20Z"
+ "updated": "2027-01-01T22:36:39Z"
 }

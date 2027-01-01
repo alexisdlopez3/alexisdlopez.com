@@ -205,8 +205,19 @@ h0 = block.index('  function esc(s)'); h1 = block.index('  /* Shelf of rated alb
 helpers = block[h0:h1]; block = block[:h0] + pathlib.Path('room/room.js').read_text()  # v7: listening room replaces shelf/list/nowbar
 wrapped = (helpers + '  function __music(){\n' + block + '  }\n'
   '  (function(){function j(u){return fetch(u,{cache:"no-store"}).then(function(r){return r.ok?r.json():null}).catch(function(){return null})}\n'
-  '    var done=false,go=function(){if(!done){done=true;__music()}};setTimeout(go,2500);\n'
-  '    Promise.all([j("data/music.json"),j("data/listening.json"),j("data/covers.json")]).then(function(v){window.__MUSIC=v[0];window.__LISTEN=v[1];window.__COVERS=v[2];go()})})();\n')
+  '    var done=false,go=function(){if(!done){done=true;__music()}};setTimeout(go,4000);\n'
+  '    function live(){return new Promise(function(res){var done=false,t=setTimeout(function(){if(!done){done=true;res(null)}},2200);window.__sheetCB=function(d){if(done)return;done=true;clearTimeout(t);try{res(parseSheet(d))}catch(e){res(null)}};var s=document.createElement("script");s.src="https://docs.google.com/spreadsheets/d/1a3eD1fLiIHpd5ylevvQH1sj1KssHyfEC44rxIuIOe-8/gviz/tq?headers=1&sheet="+encodeURIComponent("Rolling Stones 500 Albums Master Tracker")+"&tqx=responseHandler:__sheetCB&t="+Date.now();s.onerror=function(){if(!done){done=true;clearTimeout(t);res(null)}};document.head.appendChild(s)})}\n'
+  '    function parseSheet(d){var cols=d.table.cols.map(function(c){return (c.label||"").trim().toLowerCase()});function ix(p,f){for(var i=0;i<cols.length;i++)if(cols[i].indexOf(p)===0)return i;return f}\n'
+  '      var I={rank:ix("rank",0),heavy:ix("heavy",6),kids:ix("for the kids",7),run:ix("for running",8),heard:ix("listened",9),review:ix("overall vibe",10),fav:ix("top favorite",11),kid:ix("kid pass",12),verdict:ix("final verdict",13)};\n'
+  '      function val(r,i){var c=r.c[i];return c&&c.v!=null?String(c.f!=null&&typeof c.v!=="string"?c.v:c.v).trim():""}function yes(v){return /^(yes|y|true|x)$/i.test(v)}function no(v){return !v||/^(no|n|false|none|n\\/a|na|-)$/i.test(v)}\n'
+  '      var out={};d.table.rows.forEach(function(r){var rank=parseInt(val(r,I.rank),10);if(!rank)return;var o={},v;\n'
+  '        v=val(r,I.verdict);var n=(v.match(/\u2605/g)||[]).length;if(n)o.stars=n;\n'
+  '        v=val(r,I.heard);if(/^(yes|some)$/i.test(v))o.heard=v.charAt(0).toUpperCase()+v.slice(1).toLowerCase();\n'
+  '        if(yes(val(r,I.heavy)))o.heavy=true;\n'
+  '        v=val(r,I.kids);if(!no(v))o.kids=yes(v)?"Kid approved":v;v=val(r,I.run);if(!no(v))o.run=yes(v)?"Running":v;\n'
+  '        v=val(r,I.review);if(!no(v))o.review=v;v=val(r,I.fav);if(!no(v))o.fav=v;v=val(r,I.kid);if(!no(v))o.kid=v;\n'
+  '        if(Object.keys(o).length)out[rank]=o});return Object.keys(out).length?{albums:out,source:"live"}:null}\n'
+  '    Promise.all([j("data/music.json"),j("data/listening.json"),j("data/covers.json"),live()]).then(function(v){window.__MUSIC=v[3]||v[0];window.__LISTEN=v[1];window.__COVERS=v[2];go()})})();\n')
 js = js[:m0] + wrapped + js[m1:]
 
 pathlib.Path(out/'assets/site.js').write_text(js.strip() + '\n')

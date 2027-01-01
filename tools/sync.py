@@ -81,7 +81,7 @@ def sync_sheet():
                 d[key] = v
         for key, prefix in (("review", "overall vibe"), ("fav", "top favorite"), ("kid", "kid pass")):
             v = col(row, prefix)
-            if v:
+            if v and v.lower() not in ("none", "n/a", "na", "-"):
                 d[key] = v
         if d:
             albums[str(rank)] = d
