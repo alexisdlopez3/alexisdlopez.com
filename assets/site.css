@@ -964,3 +964,24 @@ html,body{background:#fff;color-scheme:light only}
 .fo:hover,.fo:focus-visible{transform:rotate(-1deg) translateY(-8px)}
 .fo:focus-visible{outline:3px solid #8EC1FF;outline-offset:2px}
 #wall.filtering .fo{opacity:.35}
+
+/* v15 · back to the album cover grid, in crates of 50 */
+.rm-tabs{display:flex;gap:6px;overflow-x:auto;padding-bottom:12px;scrollbar-width:thin}
+.rm-tab{flex:none;font:inherit;font-size:13px;font-weight:700;padding:7px 12px;border-radius:6px 6px 2px 2px;border:1px solid rgba(255,255,255,.18);border-bottom-width:3px;background:rgba(255,255,255,.06);color:rgba(242,238,232,.8);cursor:pointer}
+.rm-tab[aria-selected="true"]{background:#F2EEE8;color:#2C3340;border-color:#F2EEE8;border-bottom-color:var(--gold)}
+.rm-tab:focus-visible{outline:3px solid #8EC1FF;outline-offset:2px}
+#wall.wall{display:flex;flex-direction:column;gap:22px}
+#wall:not(.filtering) .rm-group:not(.on){display:none}
+#wall.filtering .rm-group.empty{display:none}
+#wall.filtering .tile:not(.hit){display:none}
+.rm-grid{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:8px}
+.tile{position:relative;aspect-ratio:1;border:0;padding:0;border-radius:2px;cursor:pointer;overflow:hidden;color:#fff;font:400 18px/1 Georgia,serif;display:grid;place-items:center;box-shadow:0 6px 12px rgba(0,0,0,.35);transition:transform .2s ease,box-shadow .2s ease}
+.tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.tile::after{content:"";position:absolute;inset:0;background:linear-gradient(120deg,rgba(255,255,255,.12),rgba(255,255,255,0) 35%);pointer-events:none}
+.tile .sn{position:absolute;left:4px;top:3px;font:700 10px/1 system-ui,sans-serif;color:#fff;text-shadow:0 1px 2px rgba(0,0,0,.85);z-index:1}
+.tile .st{position:absolute;right:4px;bottom:4px;width:16px;height:16px;border-radius:50%;z-index:1;background:radial-gradient(circle at 35% 35%,#FFE9A8,#E2A93B 60%,#A9741D);box-shadow:0 1px 3px rgba(0,0,0,.5)}
+.tile .st::after{content:"★";position:absolute;inset:0;display:grid;place-items:center;font:700 10px/1 system-ui;color:#5A3A08}
+.tile:hover,.tile:focus-visible{transform:translateY(-6px) scale(1.04);box-shadow:0 14px 22px rgba(0,0,0,.45);z-index:2}
+.tile:focus-visible{outline:3px solid #8EC1FF;outline-offset:2px}
+.tile.sel{transform:translateY(-8px) scale(1.06);box-shadow:0 0 0 3px #FFE3A8,0 16px 26px rgba(0,0,0,.5);z-index:2}
+@media (max-width:980px){.rm-grid{grid-template-columns:repeat(5,minmax(0,1fr))}}

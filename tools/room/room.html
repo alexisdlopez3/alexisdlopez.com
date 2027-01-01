@@ -5,9 +5,34 @@
 
   <div class="room" id="room">
     <div class="rm-top">
-      <div class="deck deck-photo" id="deck" role="img" aria-label="My turntable, seen from above">
-        <img class="deck-img" src="assets/img/deck.jpg" width="1100" height="969" alt="">
-        <div class="deck-rec" id="tt-rec"><div class="deck-label" id="tt-label"><span id="tt-rank"></span></div><i class="deck-spindle"></i></div>
+      <div class="deck" id="deck" role="img" aria-label="A turntable seen from above">
+        <div class="deck-plinth">
+          <i class="deck-hinge h1"></i><i class="deck-hinge h2"></i>
+          <div class="deck-platter">
+            <div class="deck-strobe"></div>
+            <div class="deck-rec" id="tt-rec"><div class="deck-label" id="tt-label"><span id="tt-rank">#1</span></div></div>
+            <div class="deck-sheen"></div>
+            <i class="deck-spindle"></i>
+          </div>
+          <svg class="deck-arm" id="tt-arm" viewBox="0 0 200 420" aria-hidden="true">
+            <defs>
+              <linearGradient id="armC" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7E858C"/><stop offset=".42" stop-color="#F5F7F9"/><stop offset=".6" stop-color="#C9CED3"/><stop offset="1" stop-color="#6F767D"/></linearGradient>
+              <radialGradient id="armB" cx=".38" cy=".32" r=".75"><stop offset="0" stop-color="#F4F6F8"/><stop offset=".55" stop-color="#9AA1A8"/><stop offset="1" stop-color="#4E5459"/></radialGradient>
+              <linearGradient id="armW" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1A1B1D"/><stop offset=".5" stop-color="#4A4C50"/><stop offset="1" stop-color="#141516"/></linearGradient>
+            </defs>
+            <circle cx="130" cy="78" r="46" fill="#151618"/>
+            <circle cx="130" cy="78" r="38" fill="url(#armB)"/>
+            <circle cx="130" cy="78" r="14" fill="#2A2C2F"/>
+            <rect x="114" y="6" width="32" height="40" rx="8" fill="url(#armW)"/>
+            <path d="M130 78 L128 300 Q127 330 100 356 L78 378" fill="none" stroke="#000" stroke-opacity=".35" stroke-width="12" stroke-linecap="round" transform="translate(6 8)"/>
+            <path d="M130 78 L128 300 Q127 330 100 356 L78 378" fill="none" stroke="url(#armC)" stroke-width="8" stroke-linecap="round"/>
+            <g transform="rotate(-44 74 384)"><rect x="52" y="370" width="46" height="26" rx="4" fill="#1C1D1F"/><rect x="56" y="374" width="38" height="4" rx="2" fill="#5A5D62"/></g>
+            <rect x="166" y="180" width="8" height="90" rx="4" fill="url(#armC)"/>
+          </svg>
+          <div class="deck-controls" aria-hidden="true"><i class="deck-btn big"></i><i class="deck-btn">33</i><i class="deck-btn">45</i></div>
+          <div class="deck-pitch" aria-hidden="true"><i></i></div>
+          <i class="deck-led" id="tt-led"></i>
+        </div>
       </div>
 
       <article class="rm-now" id="rm-note" aria-live="polite">
@@ -36,7 +61,7 @@
 
     <section class="rm-shelfwrap" id="rm-records" aria-labelledby="shelf-h">
       <div class="rm-shelfbar">
-        <h2 class="rm-h" id="shelf-h">The record shelves · 1 to 500</h2>
+        <h2 class="rm-h" id="shelf-h">All 500 records</h2>
         <div class="rm-tools">
           <label class="rm-search"><span class="sr">Find an album</span><input id="m-q" type="search" placeholder="Find an album or artist" autocomplete="off"></label>
           <div class="rm-chips" role="group" aria-label="Highlight records">
@@ -47,9 +72,10 @@
             <button type="button" class="rm-chip" data-f="kids" aria-pressed="false">Kid approved</button>
           </div>
         </div>
-        <p class="rm-hint" id="m-hint">Hover to pull a record out. Click to play it. Arrow keys browse.</p>
+        <p class="rm-hint" id="m-hint">Hover for the title. Click to put it on the turntable. Arrow keys browse.</p>
       </div>
-      <div class="rm-cases" id="wall" role="group" aria-label="Record shelf: 500 albums in ranked order"></div>
+      <div class="rm-tabs" id="rm-tabs" role="tablist" aria-label="Crates of 50"></div>
+      <div class="wall" id="wall" role="group" aria-label="Record shelf: 500 albums in ranked order"></div>
       <p class="rm-credit">Album art via Spotify</p>
     </section>
     <div class="rm-tip" id="rm-tip" role="tooltip" hidden></div>
