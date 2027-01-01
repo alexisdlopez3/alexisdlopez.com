@@ -206,7 +206,7 @@ helpers = block[h0:h1]; block = block[:h0] + pathlib.Path('room/room.js').read_t
 wrapped = (helpers + '  function __music(){\n' + block + '  }\n'
   '  (function(){function j(u){return fetch(u,{cache:"no-store"}).then(function(r){return r.ok?r.json():null}).catch(function(){return null})}\n'
   '    var done=false,go=function(){if(!done){done=true;__music()}};setTimeout(go,2500);\n'
-  '    Promise.all([j("data/music.json"),j("data/listening.json")]).then(function(v){window.__MUSIC=v[0];window.__LISTEN=v[1];go()})})();\n')
+  '    Promise.all([j("data/music.json"),j("data/listening.json"),j("data/covers.json")]).then(function(v){window.__MUSIC=v[0];window.__LISTEN=v[1];window.__COVERS=v[2];go()})})();\n')
 js = js[:m0] + wrapped + js[m1:]
 
 pathlib.Path(out/'assets/site.js').write_text(js.strip() + '\n')

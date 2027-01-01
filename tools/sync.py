@@ -8,7 +8,7 @@
 Standard library only. Spotify needs three repo secrets:
 SPOTIFY_CLIENT_ID, SPOTIFY_CLIENT_SECRET, SPOTIFY_REFRESH_TOKEN.
 """
-import base64, csv, io, json, math, os, re, sys, time, unicodedata, urllib.parse, urllib.request
+import base64, csv, io, json, math, os, re, sys, time, unicodedata, urllib.error, urllib.parse, urllib.request
 from datetime import datetime, timezone, timedelta
 
 SHEET = "https://docs.google.com/spreadsheets/d/1a3eD1fLiIHpd5ylevvQH1sj1KssHyfEC44rxIuIOe-8/gviz/tq?tqx=out:csv"
@@ -178,10 +178,58 @@ def sync_spotify():
     print(f"spotify: {len(items)} new plays, changed={changed}")
     return changed
 
+# ---------- 3. Album art for the 500 -> covers.json (fills gaps each run)
+def pick_image(images, want):
+    imgs = sorted(images or [], key=lambda i: i.get("width") or 0)
+    for i in imgs:
+        if (i.get("width") or 0) >= want:
+            return i["url"]
+    return imgs[-1]["url"] if imgs else ""
+
+def sync_covers(limit=500):
+    token = spotify_token()
+    if not token:
+        print("covers: secrets not set yet, skipping")
+        return False
+    cv = load("covers.json", {"albums": {}, "miss": []})
+    cv.setdefault("albums", {}); cv.setdefault("miss", [])
+    todo = [a for a in load("albums.json", []) if str(a[0]) not in cv["albums"] and a[0] not in cv["miss"]][:limit]
+    found = 0
+    for rank, artist, album, year in todo:
+        q = f'album:"{album}" artist:"{artist}"'
+        url = "https://api.spotify.com/v1/search?" + urllib.parse.urlencode({"q": q, "type": "album", "limit": 5})
+        try:
+            items = json.loads(get(url, {"Authorization": "Bearer " + token}))["albums"]["items"]
+        except urllib.error.HTTPError as e:
+            if e.code == 429:
+                print("covers: rate limited, will continue next run"); break
+            items = []
+        if not items:  # looser search
+            url = "https://api.spotify.com/v1/search?" + urllib.parse.urlencode({"q": f"{album} {artist}", "type": "album", "limit": 5})
+            try:
+                items = json.loads(get(url, {"Authorization": "Bearer " + token}))["albums"]["items"]
+            except urllib.error.HTTPError:
+                items = []
+        best = None
+        for it in items:
+            if norm(it.get("name", "")) == norm(album) or norm(it.get("name", "")).startswith(norm(album)):
+                best = it; break
+        best = best or (items[0] if items else None)
+        if best and best.get("images"):
+            cv["albums"][str(rank)] = {"img": pick_image(best["images"], 600), "sm": pick_image(best["images"], 280),
+                                        "url": (best.get("external_urls") or {}).get("spotify", "")}
+            found += 1
+        else:
+            cv["miss"].append(rank)
+        time.sleep(0.08)
+    changed = save("covers.json", cv)
+    print(f"covers: looked up {len(todo)}, found {found}, total {len(cv['albums'])}, changed={changed}")
+    return changed
+
 if __name__ == "__main__":
     os.makedirs(DATA, exist_ok=True)
     ok = True
-    for step in (sync_sheet, sync_spotify):
+    for step in (sync_sheet, sync_spotify, sync_covers):
         try:
             step()
         except Exception as e:  # one failing source shouldn't block the other

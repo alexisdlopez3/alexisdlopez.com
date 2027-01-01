@@ -4,6 +4,9 @@
     var wall=document.getElementById("wall"), tip=document.getElementById("rm-tip"), q=document.getElementById("m-q");
     var rec=document.getElementById("tt-rec");
     var rated=Object.keys(RATE).map(Number);
+    var CV=(window.__COVERS&&window.__COVERS.albums)||{};
+    function art(r){var c=CV[r];return c&&c.img?c.img:""}
+    function artSm(r){var c=CV[r];return c&&(c.sm||c.img)?(c.sm||c.img):""}
     var nr=rated.length;
     /* counts */
     document.getElementById("m-count").textContent=nr+" of 500 reviewed";
@@ -12,7 +15,7 @@
     var homeNum=document.querySelector('a[href="#music"] .rd-num'); if(homeNum)homeNum.textContent=nr;
 
     function hue(r){var a=ALB[r-1];return hash(a[0]+a[1])%360}
-    function spineBg(r){var h=hue(r),s=ST[r]||{};return s.stars?"linear-gradient(90deg,hsl("+h+" 52% 40%),hsl("+h+" 48% 30%))":"linear-gradient(90deg,hsl("+h+" 24% 38%),hsl("+h+" 22% 28%))"}
+    function spineBg(r){var h=hue(r),s=ST[r]||{},sat=s.stars?34:18,l=s.stars?36:30;return "linear-gradient(90deg,hsl("+h+" "+sat+"% "+(l+6)+"%),hsl("+h+" "+sat+"% "+l+"%) 55%,hsl("+h+" "+sat+"% "+(l-6)+"%))"}
 
     /* build the wall: 10 shelves x 50 */
     var html="";
@@ -32,7 +35,7 @@
     var crate=document.getElementById("crate");
     crate.innerHTML=rated.sort(function(a,b){return RATE[b]-RATE[a]||a-b}).map(function(r){
       var a=ALB[r-1];
-      return '<button type="button" data-r="'+r+'" aria-label="Play #'+r+" "+esc(a[1])+'"><i class="cc" style="'+coverStyle(r)+'">'+esc(initials(a[1]))+'</i><span class="cs">'+"★".repeat(RATE[r])+'</span><span class="ct">'+esc(a[1])+'</span></button>';
+      var im=artSm(r);return '<button type="button" data-r="'+r+'" aria-label="Play #'+r+" "+esc(a[1])+" by "+esc(a[0])+'"><i class="cc" style="'+coverStyle(r)+'">'+(im?'<img src="'+esc(im)+'" alt="" loading="lazy">':esc(initials(a[1])))+'<span class="cs">'+"★".repeat(RATE[r])+'</span></i></button>';
     }).join("");
     crate.addEventListener("click",function(e){var b=e.target.closest("button[data-r]");if(b)play(+b.dataset.r,{scroll:true})});
 
@@ -69,11 +72,11 @@
       cur=r; spine(r).classList.add("sel");
       var a=ALB[r-1], s=ST[r]||{}, h=hue(r);
       function paint(){
-        document.getElementById("tt-label").setAttribute("fill","hsl("+h+" 55% 42%)");
+        var lb=document.getElementById("tt-label"),im=art(r);lb.style.backgroundColor="hsl("+h+" 45% 38%)";lb.style.backgroundImage=im?"url(\""+im+"\")":"none";
         document.getElementById("tt-rank").textContent="#"+r;
       }
       if(opt.instant){paint()}else{
-        rec.classList.remove("swap");void rec.getBBox();rec.classList.add("swap");
+        rec.classList.remove("swap");void rec.offsetWidth;rec.classList.add("swap");
         room.classList.remove("playing");
         setTimeout(paint,230);
         clearTimeout(spinTimer);spinTimer=setTimeout(function(){rec.classList.remove("swap");room.classList.add("playing")},520);
@@ -84,7 +87,9 @@
       st.textContent=opt.status||(s.stars?"On the turntable":"On the turntable · not reviewed yet");
       document.getElementById("rm-cover").setAttribute("style",coverStyle(r));
       document.getElementById("rm-ini").textContent=initials(a[1]);
-      document.getElementById("rm-coverrank").textContent="#"+r;
+      document.getElementById("rm-coverrank").textContent="No. "+r+" of 500";
+      var ai=document.getElementById("rm-art"),im2=art(r);if(im2){ai.src=im2;ai.alt="Album cover: "+a[1];ai.hidden=false}else{ai.hidden=true;ai.removeAttribute("src")}
+      var sp=document.getElementById("rm-sp"),c=CV[r];if(c&&c.url){sp.href=c.url;sp.hidden=false}else sp.hidden=true;
       document.getElementById("rm-title").textContent=a[1];
       document.getElementById("rm-artist").textContent=a[0]+" · "+a[2];
       document.getElementById("rm-stars").innerHTML=s.stars?starsHtml(s.stars):'<span class="rm-unr">Not reviewed yet</span>';
