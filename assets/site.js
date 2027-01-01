@@ -124,6 +124,28 @@
   }
   pick(sel);
   document.querySelectorAll(".head[data-role]").forEach(function(h){h.addEventListener("click",function(){pick(h.dataset.role);detail.scrollIntoView({behavior:"smooth",block:"start"})})});
+  (function(){
+    var lane=document.getElementById("jhl"); if(!lane) return;
+    var heads=[].slice.call(document.querySelectorAll(".head[data-role]"));
+    heads.forEach(function(h,idx){
+      var yrs=(h.querySelector(".hy").textContent.match(/\d{4}/g)||[]);
+      if(!yrs.length) return;
+      var start=yrs[0]==="2015"?"2015-06":yrs[0]+"-01";
+      var end=(yrs[1]||yrs[0])+"-12";
+      var title=h.querySelector("h3").textContent;
+      var span=document.createElement("span"); span.className="jhl-span";
+      span.style.left=pct(start); span.style.width="calc("+pct(end>NOW?NOW:end)+" - "+pct(start)+")";
+      span.style.top=(4+ (idx%3)*9)+"px";
+      lane.appendChild(span);
+      var b=document.createElement("button"); b.type="button"; b.className="jhl-dot";
+      b.style.left=pct(start); b.style.top=(idx%3)*9+"px";
+      b.title=title+" ("+yrs.join("–")+")"; b.setAttribute("aria-label","Highlight: "+title+", "+yrs.join(" to "));
+      b.addEventListener("click",function(){pick(h.dataset.role);heads.forEach(function(x){x.classList.toggle("lit",x===h)});detail.scrollIntoView({behavior:"smooth",block:"start"})});
+      b.addEventListener("mouseenter",function(){h.classList.add("lit")}); b.addEventListener("mouseleave",function(){h.classList.remove("lit")});
+      lane.appendChild(b);
+    });
+  })();
+
 
   /* Race history, from the Races tab of Alexis's running sheet: [name, date, miles, time] */
   var R=[

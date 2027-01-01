@@ -246,3 +246,22 @@ header.bar{background:rgba(255,255,255,.97)}
 .nb-track i,.nb-track i::after{background:var(--brand)}
 .lwant,.tip{background:var(--soft);color:var(--navy)}
 html,body{background:#fff;color-scheme:light only}
+/* v5: hover works (text layer lets the mouse through); photos fade instead of a heavy veil */
+.rd-hero-in{pointer-events:none;background:linear-gradient(to top,rgba(255,255,255,.95) 0%,rgba(255,255,255,.7) 30%,rgba(255,255,255,.1) 65%,rgba(255,255,255,0) 100%)}
+.rd-hero-in .pill,.rd-hero-in a{pointer-events:auto}
+.rd-collage img{opacity:.38;filter:grayscale(1) contrast(1.05);transition:opacity .3s ease,filter .3s ease}
+.rd-collage img.color{opacity:.62;filter:none}
+.rd-collage img:hover{opacity:1;filter:none}
+.rd-hero h1{text-shadow:0 2px 24px rgba(255,255,255,.9)}
+/* LEGO photo: landscape crop shown at its real shape, never stretched */
+.rd-photo img{height:auto;max-height:620px;object-fit:cover;object-position:center}
+/* highlights lane on the career timeline */
+.jhl{position:relative;height:36px}
+.jhl-span{position:absolute;height:3px;margin-top:6px;background:color-mix(in srgb,var(--brand) 35%,#fff);border-radius:2px}
+.jhl-dot{position:absolute;width:15px;height:15px;margin-left:-7px;border-radius:50%;background:var(--brand);border:2px solid #fff;box-shadow:0 0 0 1px var(--brand);padding:0;cursor:pointer;transition:transform .15s}
+.jhl-dot:hover,.jhl-dot:focus-visible{transform:scale(1.35)}
+.head.lit{background:var(--soft)!important;box-shadow:inset 4px 0 0 var(--brand)}
+.jhl{height:30px}
+.jhl::before{content:"";position:absolute;left:0;right:0;top:14px;height:1px;background:var(--line)}
+.jhl-span{display:none}
+.jhl-dot{top:7px!important}

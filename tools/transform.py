@@ -103,7 +103,7 @@ body = body.replace('<span class="pageno">Bib 03</span>', '<span class="pageno">
 
 # ---- LEGO: photo instead of studs
 body = sub1(r'(<section class="page" id="lego".*?)<div class="studs" aria-hidden="true"></div>',
-    r'\1<figure class="rd-photo"><img src="assets/img/lego-titanic.jpg" alt="The LEGO Titanic, 9,090 pieces, on display at home" loading="lazy"><figcaption>The Titanic: 9,090 pieces, the biggest ship on the shelf.</figcaption></figure>', body)
+    r'\1<figure class="rd-photo"><img src="assets/img/lego-titanic-wide.jpg" alt="The LEGO Titanic, 9,090 pieces, in a display case on a radiator" loading="lazy"><figcaption>The Titanic: 9,090 pieces, the biggest ship on the shelf.</figcaption></figure>', body)
 body = body.replace('<span class="eyebrow">Set 03 · Hobby</span><span class="pageno">4 / 5</span>', '<span class="eyebrow">LEGO · Since 1996</span><span class="pageno">73 sets</span>')
 body = body.replace('<span class="pageno">2 / 5</span>', '<span class="pageno">Qualtrics · 11 years</span>')
 
@@ -130,6 +130,37 @@ js = sub1(r'el\.style\.setProperty\("--accent",.*?\);', 'el.style.setProperty("-
 js = sub1(r'var NOW="\d{4}-\d{2}";', 'var NOW=(function(d){return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")})(new Date());', js)
 # upcoming races: drop ones already run
 js = sub1(r'var NEXT=\[\["Oct \'26","Wine & Dine 10k and Half"\],\["Nov \'26","Turkey Trot"\],', 'var NEXT=[', js)
+
+# ---- highlights lane on the career timeline
+body = body.replace('    <span class="jlab jlab-axis" aria-hidden="true"></span>',
+ '    <span class="jlab" id="lab-hl">Highlights</span>\n    <div class="jlane jhl" id="jhl" role="group" aria-labelledby="lab-hl"></div>\n    <span class="jlab jlab-axis" aria-hidden="true"></span>', 1)
+assert 'id="jhl"' in body
+HL = r"""
+  (function(){
+    var lane=document.getElementById("jhl"); if(!lane) return;
+    var heads=[].slice.call(document.querySelectorAll(".head[data-role]"));
+    heads.forEach(function(h,idx){
+      var yrs=(h.querySelector(".hy").textContent.match(/\d{4}/g)||[]);
+      if(!yrs.length) return;
+      var start=yrs[0]==="2015"?"2015-06":yrs[0]+"-01";
+      var end=(yrs[1]||yrs[0])+"-12";
+      var title=h.querySelector("h3").textContent;
+      var span=document.createElement("span"); span.className="jhl-span";
+      span.style.left=pct(start); span.style.width="calc("+pct(end>NOW?NOW:end)+" - "+pct(start)+")";
+      span.style.top=(4+ (idx%3)*9)+"px";
+      lane.appendChild(span);
+      var b=document.createElement("button"); b.type="button"; b.className="jhl-dot";
+      b.style.left=pct(start); b.style.top=(idx%3)*9+"px";
+      b.title=title+" ("+yrs.join("–")+")"; b.setAttribute("aria-label","Highlight: "+title+", "+yrs.join(" to "));
+      b.addEventListener("click",function(){pick(h.dataset.role);heads.forEach(function(x){x.classList.toggle("lit",x===h)});detail.scrollIntoView({behavior:"smooth",block:"start"})});
+      b.addEventListener("mouseenter",function(){h.classList.add("lit")}); b.addEventListener("mouseleave",function(){h.classList.remove("lit")});
+      lane.appendChild(b);
+    });
+  })();
+"""
+hook='document.querySelectorAll(".head[data-role]").forEach(function(h){h.addEventListener("click",function(){pick(h.dataset.role);detail.scrollIntoView({behavior:"smooth",block:"start"})})});'
+assert hook in js
+js = js.replace(hook, hook+HL, 1)
 pathlib.Path(out/'assets/site.js').write_text(js.strip() + '\n')
 
 RACE = pathlib.Path('raceday.css').read_text()
