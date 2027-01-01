@@ -1,0 +1,188 @@
+#!/usr/bin/env python3
+"""Hourly sync for alexisdlopez.com's Music page.
+
+1. Reads Alexis's "500 Greatest Albums" Google Sheet (public CSV) -> data/music.json
+2. Reads her Spotify recently-played history -> data/listening.json
+   (album progress, what's spinning now, and albums she just finished)
+
+Standard library only. Spotify needs three repo secrets:
+SPOTIFY_CLIENT_ID, SPOTIFY_CLIENT_SECRET, SPOTIFY_REFRESH_TOKEN.
+"""
+import base64, csv, io, json, math, os, re, sys, time, unicodedata, urllib.parse, urllib.request
+from datetime import datetime, timezone, timedelta
+
+SHEET = "https://docs.google.com/spreadsheets/d/1a3eD1fLiIHpd5ylevvQH1sj1KssHyfEC44rxIuIOe-8/gviz/tq?tqx=out:csv"
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+DATA = os.path.join(ROOT, "data")
+FINISH_SHARE = 0.8          # share of an album's tracks that counts as "listened"
+SESSION_GAP = timedelta(days=14)   # plays further apart than this start a fresh listen
+
+def now_iso():
+    return datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+def load(name, default):
+    try:
+        with open(os.path.join(DATA, name)) as f:
+            return json.load(f)
+    except (OSError, ValueError):
+        return default
+
+def save(name, obj):
+    """Write only if the content (ignoring the 'updated' stamp) changed."""
+    path = os.path.join(DATA, name)
+    old = load(name, None)
+    strip = lambda o: {k: v for k, v in (o or {}).items() if k != "updated"}
+    if old is not None and strip(old) == strip(obj):
+        return False
+    obj["updated"] = now_iso()
+    with open(path, "w") as f:
+        json.dump(obj, f, indent=1, ensure_ascii=False, sort_keys=True)
+        f.write("\n")
+    return True
+
+def get(url, headers=None, data=None):
+    req = urllib.request.Request(url, data=data, headers=headers or {})
+    with urllib.request.urlopen(req, timeout=30) as r:
+        return r.read().decode("utf-8")
+
+# ---------- 1. Sheet -> music.json
+def col(row, prefix):
+    for k, v in row.items():
+        if k and k.strip().lower().startswith(prefix):
+            return (v or "").strip()
+    return ""
+
+def yes(v):
+    return v.lower() in ("yes", "y", "true", "x")
+
+def sync_sheet():
+    rows = csv.DictReader(io.StringIO(get(SHEET)))
+    albums = {}
+    for row in rows:
+        try:
+            rank = int(col(row, "rank"))
+        except ValueError:
+            continue
+        d = {}
+        verdict = col(row, "final verdict")
+        stars = verdict.count("★")
+        if stars:
+            d["stars"] = stars
+        heard = col(row, "listened to full album")
+        if heard.lower() in ("yes", "some"):
+            d["heard"] = heard.capitalize()
+        if yes(col(row, "heavy rotation")):
+            d["heavy"] = True
+        for key, prefix in (("kids", "for the kids"), ("run", "for running")):
+            v = col(row, prefix)
+            if v and v.lower() not in ("no", "n", "false"):
+                d[key] = v
+        for key, prefix in (("review", "overall vibe"), ("fav", "top favorite"), ("kid", "kid pass")):
+            v = col(row, prefix)
+            if v:
+                d[key] = v
+        if d:
+            albums[str(rank)] = d
+    if len(albums) == 0:
+        print("sheet: no rows parsed, leaving music.json alone")
+        return False
+    changed = save("music.json", {"source": "Google Sheet", "albums": albums})
+    print(f"sheet: {len(albums)} albums with data, changed={changed}")
+    return changed
+
+# ---------- 2. Spotify -> listening.json
+def norm(s):
+    s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode().lower()
+    s = re.sub(r"\s*[\(\[].*?[\)\]]", "", s)                   # (Remastered 2011), [Deluxe]
+    s = re.sub(r"\s+-\s+.*$", "", s)                           # - 2015 Remaster
+    s = s.replace("&", "and")
+    s = re.sub(r"[^a-z0-9 ]", "", s)
+    s = re.sub(r"^the ", "", s).strip()
+    return re.sub(r"\s+", " ", s)
+
+def build_index():
+    albums = load("albums.json", [])
+    return [(a[0], norm(a[1]), norm(a[2])) for a in albums]  # rank, artist, album
+
+def match_rank(index, artist, album):
+    na, nb = norm(artist), norm(album)
+    for rank, ia, ib in index:
+        if not ib or not nb:
+            continue
+        same_album = ib == nb or (len(ib) > 4 and (nb.startswith(ib) or ib.startswith(nb)))
+        same_artist = ia == na or ia in na or na in ia or ia.split(" ")[0] == na.split(" ")[0]
+        if same_album and same_artist:
+            return rank
+    return None
+
+def spotify_token():
+    cid, sec, ref = (os.environ.get(k, "").strip() for k in ("SPOTIFY_CLIENT_ID", "SPOTIFY_CLIENT_SECRET", "SPOTIFY_REFRESH_TOKEN"))
+    if not (cid and sec and ref):
+        return None
+    auth = base64.b64encode(f"{cid}:{sec}".encode()).decode()
+    body = urllib.parse.urlencode({"grant_type": "refresh_token", "refresh_token": ref}).encode()
+    tok = json.loads(get("https://accounts.spotify.com/api/token",
+                         {"Authorization": "Basic " + auth, "Content-Type": "application/x-www-form-urlencoded"}, body))
+    return tok["access_token"]
+
+def parse_t(s):
+    return datetime.strptime(s[:19], "%Y-%m-%dT%H:%M:%S").replace(tzinfo=timezone.utc)
+
+def sync_spotify():
+    token = spotify_token()
+    if not token:
+        print("spotify: secrets not set yet, skipping")
+        return False
+    st = load("listening.json", {"albums": {}, "finished": [], "cursor": 0})
+    st.setdefault("albums", {}); st.setdefault("finished", []); st.setdefault("cursor", 0)
+    url = "https://api.spotify.com/v1/me/player/recently-played?limit=50"
+    if st["cursor"]:
+        url += f"&after={st['cursor']}"
+    items = json.loads(get(url, {"Authorization": "Bearer " + token})).get("items", [])
+    items.sort(key=lambda i: i["played_at"])
+    index = build_index()
+    for it in items:
+        tr, t = it["track"], it["played_at"]
+        al = tr.get("album") or {}
+        aid = al.get("id")
+        if not aid:
+            continue
+        rec = st["albums"].get(aid)
+        if rec and parse_t(t) - parse_t(rec["last_played"]) > SESSION_GAP:
+            rec = None  # a fresh listen
+        if rec is None:
+            artist = (al.get("artists") or tr.get("artists") or [{}])[0].get("name", "")
+            rec = {"album": al.get("name", ""), "artist": artist, "total": al.get("total_tracks") or 0,
+                   "rank": match_rank(index, artist, al.get("name", "")), "played": [], "first_played": t, "finished": None}
+            st["albums"][aid] = rec
+        if tr["id"] not in rec["played"]:
+            rec["played"].append(tr["id"])
+        rec["last_played"] = t
+        need = max(1, math.ceil(FINISH_SHARE * (rec["total"] or 1)))
+        if not rec["finished"] and len(rec["played"]) >= need:
+            rec["finished"] = t
+            st["finished"].append({"album_id": aid, "album": rec["album"], "artist": rec["artist"],
+                                   "rank": rec["rank"], "finished_at": t})
+        st["cursor"] = max(st["cursor"], int(parse_t(t).timestamp() * 1000) + 1)
+    # keep the file small: drop albums untouched for 60 days, keep the last 100 finishes
+    cutoff = datetime.now(timezone.utc) - timedelta(days=60)
+    st["albums"] = {k: v for k, v in st["albums"].items() if parse_t(v["last_played"]) > cutoff}
+    st["finished"] = st["finished"][-100:]
+    if st["albums"]:
+        k, v = max(st["albums"].items(), key=lambda kv: kv[1]["last_played"])
+        st["now"] = {"album": v["album"], "artist": v["artist"], "rank": v["rank"], "played": len(v["played"]),
+                     "total": v["total"], "last_played": v["last_played"], "finished": bool(v["finished"])}
+    changed = save("listening.json", st)
+    print(f"spotify: {len(items)} new plays, changed={changed}")
+    return changed
+
+if __name__ == "__main__":
+    os.makedirs(DATA, exist_ok=True)
+    ok = True
+    for step in (sync_sheet, sync_spotify):
+        try:
+            step()
+        except Exception as e:  # one failing source shouldn't block the other
+            ok = False
+            print(f"{step.__name__} failed: {type(e).__name__}: {e}", file=sys.stderr)
+    sys.exit(0 if ok else 1)

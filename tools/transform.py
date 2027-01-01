@@ -170,6 +170,45 @@ assert old_card in js, 'card markup not found'
 js = js.replace(old_card, new_card, 1)
 body = body.replace('<p class="lgcount" id="lg-count" aria-live="polite"></p>', '<p class="lgcount" id="lg-count" aria-live="polite"></p>', 1)
 body = body.replace('<footer><span>© 2027 Alexis Lopez · Utah</span>', '<footer><span>© 2027 Alexis Lopez · Utah · LEGO set images via Brickset</span>', 1)
+
+# ---- Music page: live data from data/music.json (sheet) and data/listening.json (Spotify)
+m0 = js.index('  /* My listening status')
+m1 = js.index('\n', js.index('document.getElementById("nb-cover").setAttribute("style",coverStyle(nx));')) + 1
+block = js[m0:m1]
+LIVE = r"""
+  if(window.__MUSIC&&window.__MUSIC.albums){
+    var D=window.__MUSIC.albums; ST={}; RATE={};
+    Object.keys(D).forEach(function(k){var d=D[k],s=st(+k);
+      if(d.heard)s.heard=d.heard; if(d.heavy)s.heavy=true; if(d.kids)s.kids=d.kids; if(d.run)s.run=d.run;
+      if(d.review)s.review=d.review; if(d.fav)s.fav=d.fav; if(d.kid)s.kid=d.kid;
+      if(d.stars){s.stars=d.stars;RATE[+k]=d.stars}});
+  }
+  (function(){var nr=Object.keys(RATE).length,nh=0;Object.keys(ST).forEach(function(k){if(ST[k].heard==="Yes"||ST[k].heard==="Some")nh++});
+    var e=document.getElementById("m-rated");if(e)e.textContent=nr+" rated";
+    e=document.getElementById("m-heard");if(e)e.textContent=nh+" heard before";
+    var n=document.querySelectorAll(".nb-n");if(n[0])n[0].textContent=nr;
+    var t=document.querySelector(".nb-track");if(t){t.setAttribute("aria-valuenow",nr);t.firstElementChild.style.width=(nr/5)+"%"}})();
+"""
+NOW = r"""
+  (function(){var L=window.__LISTEN;if(!L||!L.now)return;var n=L.now;
+    if(!n.rank||!ALB[n.rank-1])return;
+    if(Date.now()-Date.parse(n.last_played)>3*864e5)return;
+    document.querySelector(".nb-k").textContent=n.finished?"Just finished on Spotify":"Now spinning on Spotify";
+    document.getElementById("nb-title").textContent=ALB[n.rank-1][1];
+    document.getElementById("nb-artist").textContent=ALB[n.rank-1][0]+" · #"+n.rank+" · "+n.played+" of "+n.total+" tracks";
+    document.getElementById("nb-cover").setAttribute("style",coverStyle(n.rank));})();
+"""
+anchor='  function esc(s)'
+block = block.replace(anchor, LIVE + anchor, 1)
+block = block + NOW
+h0 = block.index('  function esc(s)'); h1 = block.index('  /* Shelf of rated albums')
+helpers = block[h0:h1]; block = block[:h0] + block[h1:]
+wrapped = (helpers + '  function __music(){\n' + block + '  }\n'
+  '  (function(){function j(u){return fetch(u,{cache:"no-store"}).then(function(r){return r.ok?r.json():null}).catch(function(){return null})}\n'
+  '    var done=false,go=function(){if(!done){done=true;__music()}};setTimeout(go,2500);\n'
+  '    Promise.all([j("data/music.json"),j("data/listening.json")]).then(function(v){window.__MUSIC=v[0];window.__LISTEN=v[1];go()})})();\n')
+js = js[:m0] + wrapped + js[m1:]
+
 pathlib.Path(out/'assets/site.js').write_text(js.strip() + '\n')
 
 RACE = pathlib.Path('raceday.css').read_text()
