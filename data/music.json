@@ -2,7 +2,7 @@
  "albums": {
   "1": {
    "kid": "Yes",
-   "kids": "Yes",
+   "kids": "Kid approved",
    "review": "Feels like an album that has influenced many.",
    "stars": 5
   },
@@ -24,19 +24,19 @@
   },
   "15": {
    "kids": "Teens",
-   "run": "Yes",
+   "run": "Running",
    "stars": 4
   },
   "16": {
    "heard": "Yes",
-   "kids": "Yes",
+   "kids": "Kid approved",
    "stars": 3
   },
   "169": {
    "fav": "Vienna, Moving Out",
    "heavy": true,
    "kid": "All",
-   "kids": "Yes",
+   "kids": "Kid approved",
    "review": "There is a reason he is considered one of the greatest song writers. Also great hooks. Very of the time. Scenes from an Italian Restaurant - surprisingly fun",
    "stars": 5
   },
@@ -51,21 +51,21 @@
   },
   "2": {
    "heavy": true,
-   "kids": "Yes",
+   "kids": "Kid approved",
    "run": "Yes - Trails",
    "stars": 5
   },
   "20": {
    "heard": "Yes",
    "heavy": true,
-   "kids": "Yes",
+   "kids": "Kid approved",
    "stars": 5
   },
   "204": {
    "heard": "Yes"
   },
   "21": {
-   "kids": "Yes",
+   "kids": "Kid approved",
    "review": "Very American and understand his appeal but not for me. I'll listen to it a few times though."
   },
   "224": {
@@ -76,15 +76,15 @@
    "fav": "Feel The Earth Move",
    "heavy": true,
    "kid": "Yes",
-   "kids": "Yes",
+   "kids": "Kid approved",
    "review": "Every song is a hit",
    "run": "Yes - Trails",
    "stars": 5
   },
   "266": {
    "heavy": true,
-   "kids": "Yes",
-   "run": "Yes",
+   "kids": "Kid approved",
+   "run": "Running",
    "stars": 5
   },
   "277": {
@@ -99,11 +99,11 @@
   },
   "298": {
    "heavy": true,
-   "kids": "Yes"
+   "kids": "Kid approved"
   },
   "299": {
    "heavy": true,
-   "kids": "Yes"
+   "kids": "Kid approved"
   },
   "3": {
    "heavy": true,
@@ -125,7 +125,7 @@
   },
   "33": {
    "kids": "Teens",
-   "run": "Yes",
+   "run": "Running",
    "stars": 4
   },
   "331": {
@@ -160,7 +160,7 @@
   "460": {
    "heavy": true,
    "kids": "Maybe",
-   "run": "Yes",
+   "run": "Running",
    "stars": 4
   },
   "479": {
@@ -168,23 +168,23 @@
    "stars": 5
   },
   "494": {
-   "kids": "Yes",
+   "kids": "Kid approved",
    "stars": 5
   },
   "5": {
    "heavy": true,
-   "kids": "Yes",
+   "kids": "Kid approved",
    "stars": 5
   },
   "500": {
    "heard": "Some",
    "heavy": true,
-   "kids": "Yes",
+   "kids": "Kid approved",
    "stars": 5
   },
   "67": {
    "fav": "Dead Presidents (both of them), 22 Two's, Brooklyn's Finest",
-   "run": "Yes"
+   "run": "Running"
   },
   "69": {
    "heard": "Yes"
@@ -192,8 +192,8 @@
   "7": {
    "heard": "Yes",
    "heavy": true,
-   "kids": "Yes",
-   "run": "Yes",
+   "kids": "Kid approved",
+   "run": "Running",
    "stars": 5
   },
   "74": {
@@ -201,8 +201,8 @@
   },
   "8": {
    "heavy": true,
-   "kids": "Yes",
-   "run": "Yes",
+   "kids": "Kid approved",
+   "run": "Running",
    "stars": 5
   },
   "9": {
@@ -216,5 +216,5 @@
   }
  },
  "source": "Google Sheet",
- "updated": "2027-01-01T21:34:24Z"
+ "updated": "2027-01-01T21:51:20Z"
 }
