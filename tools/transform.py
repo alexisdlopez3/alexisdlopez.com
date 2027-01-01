@@ -179,7 +179,7 @@ LIVE = r"""
   if(window.__MUSIC&&window.__MUSIC.albums){
     var D=window.__MUSIC.albums; ST={}; RATE={};
     Object.keys(D).forEach(function(k){var d=D[k],s=st(+k);
-      if(d.heard)s.heard=d.heard; if(d.heavy)s.heavy=true; if(d.kids)s.kids=d.kids; if(d.run)s.run=d.run;
+      if(d.heard)s.heard=d.heard; if(d.heavy)s.heavy=true; if(d.kids)s.kids=(d.kids==="Yes"?"Kid approved":d.kids); if(d.run)s.run=(d.run==="Yes"?"Running":d.run);
       if(d.review)s.review=d.review; if(d.fav)s.fav=d.fav; if(d.kid)s.kid=d.kid;
       if(d.stars){s.stars=d.stars;RATE[+k]=d.stars}});
   }
@@ -202,7 +202,7 @@ anchor='  function esc(s)'
 block = block.replace(anchor, LIVE + anchor, 1)
 block = block + NOW
 h0 = block.index('  function esc(s)'); h1 = block.index('  /* Shelf of rated albums')
-helpers = block[h0:h1]; block = block[:h0] + block[h1:]
+helpers = block[h0:h1]; block = block[:h0] + pathlib.Path('room/room.js').read_text()  # v7: listening room replaces shelf/list/nowbar
 wrapped = (helpers + '  function __music(){\n' + block + '  }\n'
   '  (function(){function j(u){return fetch(u,{cache:"no-store"}).then(function(r){return r.ok?r.json():null}).catch(function(){return null})}\n'
   '    var done=false,go=function(){if(!done){done=true;__music()}};setTimeout(go,2500);\n'
@@ -211,7 +211,7 @@ js = js[:m0] + wrapped + js[m1:]
 
 pathlib.Path(out/'assets/site.js').write_text(js.strip() + '\n')
 
-RACE = pathlib.Path('raceday.css').read_text()
+RACE = pathlib.Path('raceday.css').read_text() + '\n' + pathlib.Path('room/room.css').read_text()
 pathlib.Path(out/'assets/site.css').write_text(css_main.strip() + '\n\n' + RACE)
 
 HEAD = '''<!doctype html>
@@ -235,6 +235,8 @@ HEAD = '''<!doctype html>
 </head>
 <body>
 '''
+_a = body.index('<section class="page" id="music"'); _b = body.index('</main>', _a)
+body = body[:_a] + pathlib.Path('room/room.html').read_text() + body[_b:]
 html = HEAD + body + '<script src="assets/site.js"></script>\n</body>\n</html>\n'
 pathlib.Path(out/'index.html').write_text(html)
 print('ok', len(html), len(js), len(css_main))

@@ -240,50 +240,101 @@
 
 <!-- MUSIC -->
 <section class="page" id="music" data-accent="green" aria-label="Music">
- <div class="player">
-  <header class="phead">
-    <div class="cover" aria-hidden="true"><span>500</span></div>
-    <div class="pmeta">
-      <p class="ptype">Public playlist · Listening project</p>
-      <h1 class="ptitle">The 500 Greatest Albums</h1>
-      <p class="pdesc">Every album on Rolling Stone's list, heard start to finish and reviewed in my own words.</p>
-      <p class="pstats"><b>Alexis Lopez</b><span>500 albums</span><span id="m-rated">33 rated</span><span id="m-heard">27 heard before</span></p>
-    </div>
-  </header>
+  <div class="pagehead"><span class="eyebrow">Music · Listening project</span><span class="pageno" id="m-count">33 of 500 reviewed</span></div>
+  <h1 class="title">The listening <span class="hl">room.</span></h1>
+  <p class="lede">Rolling Stone's 500 Greatest Albums, heard start to finish and reviewed in my own words. Pull any record off the shelf to put it on the turntable.</p>
 
-  <div class="pbody">
-    <section aria-labelledby="shelf-title">
-      <h2 class="shh" id="shelf-title">My verdicts so far</h2>
-      <div class="shelf2" id="shelf"></div>
-    </section>
+  <div class="room" id="room">
+    <div class="rm-lamp" aria-hidden="true"><i class="rm-cord"></i><i class="rm-shade"></i><i class="rm-glow"></i></div>
+    <div class="rm-frame" aria-hidden="true"><span class="rm-frame-k">Reviewed</span><b id="m-frame-n">33</b><span class="rm-frame-of">of 500</span><i class="rm-frame-bar"><i id="m-frame-bar" style="width:6.6%"></i></i></div>
+    <div class="rm-plant" aria-hidden="true"><i class="rm-leaf l1"></i><i class="rm-leaf l2"></i><i class="rm-leaf l3"></i><i class="rm-leaf l4"></i><i class="rm-pot"></i></div>
 
-    <section aria-labelledby="list-title" class="listwrap">
-      <div class="listbar">
-        <h2 class="shh" id="list-title">The list</h2>
-        <div class="chipsrow" role="group" aria-label="Filter the list">
-          <button type="button" class="mchip" data-f="all" aria-pressed="true">All</button>
-          <button type="button" class="mchip" data-f="rated" aria-pressed="false">Rated</button>
-          <button type="button" class="mchip" data-f="heavy" aria-pressed="false">Heavy rotation</button>
-          <button type="button" class="mchip" data-f="run" aria-pressed="false">Running</button>
-          <button type="button" class="mchip" data-f="heard" aria-pressed="false">Heard before</button>
+    <div class="rm-stage">
+      <div class="rm-console">
+        <svg class="tt" id="tt" viewBox="0 0 520 330" role="img" aria-label="A turntable">
+          <defs>
+            <linearGradient id="ttwood" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8A5530"/><stop offset=".55" stop-color="#6E3F22"/><stop offset="1" stop-color="#5A321B"/></linearGradient>
+            <radialGradient id="ttvinyl" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#2A2624"/><stop offset=".92" stop-color="#151312"/><stop offset="1" stop-color="#0B0A0A"/></radialGradient>
+            <linearGradient id="ttshine" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".0"/><stop offset=".45" stop-color="#fff" stop-opacity=".12"/><stop offset=".55" stop-color="#fff" stop-opacity=".0"/></linearGradient>
+          </defs>
+          <rect x="6" y="14" width="508" height="300" rx="22" fill="#3B2314"/>
+          <rect x="6" y="6" width="508" height="300" rx="22" fill="url(#ttwood)"/>
+          <rect x="20" y="20" width="480" height="272" rx="14" fill="none" stroke="#000" stroke-opacity=".12"/>
+          <circle cx="200" cy="156" r="134" fill="#1C1A19"/>
+          <circle cx="200" cy="156" r="130" fill="#C9C4BD"/>
+          <circle cx="200" cy="156" r="126" fill="#2B2826"/>
+          <g id="tt-rec" class="tt-rec">
+            <circle cx="200" cy="156" r="122" fill="url(#ttvinyl)"/>
+            <g fill="none" stroke="#fff" stroke-opacity=".06">
+              <circle cx="200" cy="156" r="112"/><circle cx="200" cy="156" r="104"/><circle cx="200" cy="156" r="96"/><circle cx="200" cy="156" r="88"/><circle cx="200" cy="156" r="80"/><circle cx="200" cy="156" r="72"/><circle cx="200" cy="156" r="64"/><circle cx="200" cy="156" r="56"/>
+            </g>
+            <circle cx="200" cy="156" r="122" fill="url(#ttshine)"/>
+            <circle id="tt-label" cx="200" cy="156" r="42" fill="#C2410C"/>
+            <text id="tt-rank" x="200" y="150" text-anchor="middle" class="tt-rank">#1</text>
+            <text id="tt-side" x="200" y="172" text-anchor="middle" class="tt-side">SIDE A · 33⅓</text>
+          </g>
+          <circle cx="200" cy="156" r="4" fill="#D9D4CC"/>
+          <g id="tt-arm" class="tt-arm">
+            <circle cx="430" cy="62" r="26" fill="#2A2624"/>
+            <circle cx="430" cy="62" r="16" fill="#C9C4BD"/>
+            <path d="M430 62 L418 196 L378 236" fill="none" stroke="#D9D4CC" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+            <rect x="362" y="226" width="30" height="16" rx="3" transform="rotate(-45 377 234)" fill="#2A2624"/>
+            <rect x="420" y="20" width="20" height="26" rx="4" fill="#2A2624"/>
+          </g>
+          <circle cx="462" cy="262" r="14" fill="#2A2624"/><circle cx="462" cy="262" r="6" fill="#C9C4BD"/>
+          <circle id="tt-led" cx="412" cy="262" r="5" fill="#5B3A22"/>
+          <text x="48" y="286" class="tt-brand">A · L · HI-FI</text>
+        </svg>
+        <div class="rm-credenza" aria-hidden="true"><i class="rm-door"></i><i class="rm-door"></i><i class="rm-leg l"></i><i class="rm-leg r"></i></div>
+      </div>
+
+      <article class="rm-note" id="rm-note" aria-live="polite">
+        <p class="rm-status" id="rm-status">On the turntable</p>
+        <div class="rm-now">
+          <div class="rm-cover" id="rm-cover" aria-hidden="true"><span id="rm-ini"></span><em id="rm-coverrank"></em></div>
+          <div class="rm-titles">
+            <h2 id="rm-title">Album</h2>
+            <p id="rm-artist">Artist</p>
+            <div id="rm-stars"></div>
+          </div>
         </div>
-        <label class="msearch"><span class="vh">Search the list</span><input id="m-q" type="search" placeholder="Search artists or albums" autocomplete="off"></label>
-      </div>
-      <div class="tracks" role="table" aria-label="The 500 Greatest Albums">
-        <div class="trow thead" role="row"><span role="columnheader">#</span><span role="columnheader">Album</span><span role="columnheader" class="c-yr">Year</span><span role="columnheader" class="c-rt">My rating</span></div>
-        <div id="m-rows"></div>
-      </div>
-      <button type="button" class="more" id="m-more">Show all 500</button>
-      <p class="mempty" id="m-empty" hidden>No albums match. Try a different search or filter.</p>
-    </section>
-  </div>
+        <blockquote class="rm-review" id="rm-review"></blockquote>
+        <dl class="rm-meta" id="rm-meta"></dl>
+        <div class="rm-tags" id="rm-tags"></div>
+        <div class="rm-nav">
+          <button type="button" class="rm-btn" id="rm-prev" aria-label="Previous album on the list">‹ Prev</button>
+          <button type="button" class="rm-btn" id="rm-rand">Surprise me</button>
+          <button type="button" class="rm-btn" id="rm-next" aria-label="Next album on the list">Next ›</button>
+        </div>
+      </article>
+    </div>
 
-  <div class="nowbar" aria-label="Next on the list">
-    <div class="nb-cover" id="nb-cover" aria-hidden="true"></div>
-    <div class="nb-txt"><span class="nb-k">Next unrated on the list</span><b id="nb-title"></b><span id="nb-artist"></span></div>
-    <div class="nb-prog"><span class="nb-n">33</span><div class="nb-track" role="progressbar" aria-valuemin="0" aria-valuemax="500" aria-valuenow="33" aria-label="Albums rated"><i style="width:6.6%"></i></div><span class="nb-n">500</span></div>
+    <section class="rm-crate" aria-labelledby="crate-h">
+      <h2 class="rm-h" id="crate-h">The crate: my verdicts, best first</h2>
+      <div class="crate" id="crate"></div>
+    </section>
+
+    <section class="rm-shelfwrap" aria-labelledby="shelf-h">
+      <div class="rm-shelfbar">
+        <h2 class="rm-h" id="shelf-h">The record wall · 1 to 500</h2>
+        <div class="rm-tools">
+          <label class="rm-search"><span class="sr">Find an album</span><input id="m-q" type="search" placeholder="Find an album or artist" autocomplete="off"></label>
+          <div class="rm-chips" role="group" aria-label="Highlight records">
+            <button type="button" class="rm-chip" data-f="all" aria-pressed="true">All</button>
+            <button type="button" class="rm-chip" data-f="rated" aria-pressed="false">Reviewed</button>
+            <button type="button" class="rm-chip" data-f="heavy" aria-pressed="false">Heavy rotation</button>
+            <button type="button" class="rm-chip" data-f="run" aria-pressed="false">Running</button>
+            <button type="button" class="rm-chip" data-f="kids" aria-pressed="false">Kid approved</button>
+          </div>
+        </div>
+        <p class="rm-hint" id="m-hint">Hover to read a spine. Click to play it. Use the arrow keys to browse.</p>
+      </div>
+      <div class="wall" id="wall" role="group" aria-label="Record wall: 500 albums in ranked order"></div>
+    </section>
+
+    <div class="rm-floor" aria-hidden="true"><i class="rm-rug"></i></div>
+    <div class="rm-tip" id="rm-tip" role="tooltip" hidden></div>
   </div>
- </div>
 </section>
 </main>
 

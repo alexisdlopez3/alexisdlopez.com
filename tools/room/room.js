@@ -1,0 +1,139 @@
+  /* ===== The listening room ===== */
+  (function(){
+    var room=document.getElementById("room"); if(!room)return;
+    var wall=document.getElementById("wall"), tip=document.getElementById("rm-tip"), q=document.getElementById("m-q");
+    var rec=document.getElementById("tt-rec");
+    var rated=Object.keys(RATE).map(Number);
+    var nr=rated.length;
+    /* counts */
+    document.getElementById("m-count").textContent=nr+" of 500 reviewed";
+    document.getElementById("m-frame-n").textContent=nr;
+    document.getElementById("m-frame-bar").style.width=(nr/5)+"%";
+    var homeNum=document.querySelector('a[href="#music"] .rd-num'); if(homeNum)homeNum.textContent=nr;
+
+    function hue(r){var a=ALB[r-1];return hash(a[0]+a[1])%360}
+    function spineBg(r){var h=hue(r),s=ST[r]||{};return s.stars?"linear-gradient(90deg,hsl("+h+" 52% 40%),hsl("+h+" 48% 30%))":"linear-gradient(90deg,hsl("+h+" 24% 38%),hsl("+h+" 22% 28%))"}
+
+    /* build the wall: 10 shelves x 50 */
+    var html="";
+    for(var row=0;row<10;row++){
+      html+='<div class="shelfrow"><span class="plate">'+(row*50+1)+'<br>–<br>'+(row*50+50)+'</span>';
+      for(var r=row*50+1;r<=row*50+50;r++){
+        var a=ALB[r-1], s=ST[r]||{};
+        html+='<button type="button" class="spine" data-r="'+r+'" tabindex="-1" style="background:'+spineBg(r)+'" aria-label="#'+r+" "+esc(a[1])+" by "+esc(a[0])+(s.stars?", "+s.stars+" stars":", not reviewed yet")+'">'+(s.stars?'<i class="st"></i>':'<i></i>')+'<span>'+r+'</span></button>';
+      }
+      html+='<i class="ledge"></i></div>';
+    }
+    wall.innerHTML=html;
+    var spines=wall.querySelectorAll(".spine");
+    function spine(r){return spines[r-1]}
+
+    /* crate of rated albums */
+    var crate=document.getElementById("crate");
+    crate.innerHTML=rated.sort(function(a,b){return RATE[b]-RATE[a]||a-b}).map(function(r){
+      var a=ALB[r-1];
+      return '<button type="button" data-r="'+r+'" aria-label="Play #'+r+" "+esc(a[1])+'"><i class="cc" style="'+coverStyle(r)+'">'+esc(initials(a[1]))+'</i><span class="cs">'+"★".repeat(RATE[r])+'</span><span class="ct">'+esc(a[1])+'</span></button>';
+    }).join("");
+    crate.addEventListener("click",function(e){var b=e.target.closest("button[data-r]");if(b)play(+b.dataset.r,{scroll:true})});
+
+    /* tooltip */
+    function showTip(el){
+      var r=+el.dataset.r,a=ALB[r-1],s=ST[r]||{};
+      tip.innerHTML='<b>#'+r+" · "+esc(a[1])+'</b>'+esc(a[0])+" · "+a[2]+(s.stars?'<br><em>'+"★".repeat(s.stars)+'</em>':"");
+      var rr=room.getBoundingClientRect(), er=el.getBoundingClientRect();
+      var x=Math.min(Math.max(er.left+er.width/2-rr.left,130),rr.width-130);
+      tip.style.left=x+"px"; tip.style.top=(er.top-rr.top-16)+"px"; tip.hidden=false;
+    }
+    function hideTip(){tip.hidden=true}
+    wall.addEventListener("mouseover",function(e){var b=e.target.closest(".spine");if(b)showTip(b)});
+    wall.addEventListener("mouseleave",hideTip);
+    wall.addEventListener("focusin",function(e){var b=e.target.closest(".spine");if(b)showTip(b)});
+    wall.addEventListener("focusout",hideTip);
+
+    /* roving focus across the wall */
+    var focusR=1;
+    function setFocus(r,move){r=Math.max(1,Math.min(500,r));spine(focusR).tabIndex=-1;focusR=r;var el=spine(r);el.tabIndex=0;if(move){el.focus({preventScroll:true});el.scrollIntoView({block:"nearest",inline:"nearest"})}}
+    wall.addEventListener("keydown",function(e){
+      var b=e.target.closest(".spine");if(!b)return;var r=+b.dataset.r,k=e.key;
+      if(k==="ArrowRight")r++;else if(k==="ArrowLeft")r--;else if(k==="ArrowDown")r+=50;else if(k==="ArrowUp")r-=50;else if(k==="Home")r=1;else if(k==="End")r=500;
+      else return;
+      e.preventDefault();setFocus(r,true);
+    });
+    wall.addEventListener("click",function(e){var b=e.target.closest(".spine");if(b){setFocus(+b.dataset.r,false);play(+b.dataset.r)}});
+
+    /* the turntable + liner note */
+    var cur=0, spinTimer=null;
+    function play(r,opt){
+      opt=opt||{};
+      if(cur)spine(cur).classList.remove("sel");
+      cur=r; spine(r).classList.add("sel");
+      var a=ALB[r-1], s=ST[r]||{}, h=hue(r);
+      function paint(){
+        document.getElementById("tt-label").setAttribute("fill","hsl("+h+" 55% 42%)");
+        document.getElementById("tt-rank").textContent="#"+r;
+      }
+      if(opt.instant){paint()}else{
+        rec.classList.remove("swap");void rec.getBBox();rec.classList.add("swap");
+        room.classList.remove("playing");
+        setTimeout(paint,230);
+        clearTimeout(spinTimer);spinTimer=setTimeout(function(){rec.classList.remove("swap");room.classList.add("playing")},520);
+      }
+      if(opt.instant)room.classList.add("playing");
+      var st=document.getElementById("rm-status");
+      st.className="rm-status"+(opt.live?" live":"");
+      st.textContent=opt.status||(s.stars?"On the turntable":"On the turntable · not reviewed yet");
+      document.getElementById("rm-cover").setAttribute("style",coverStyle(r));
+      document.getElementById("rm-ini").textContent=initials(a[1]);
+      document.getElementById("rm-coverrank").textContent="#"+r;
+      document.getElementById("rm-title").textContent=a[1];
+      document.getElementById("rm-artist").textContent=a[0]+" · "+a[2];
+      document.getElementById("rm-stars").innerHTML=s.stars?starsHtml(s.stars):'<span class="rm-unr">Not reviewed yet</span>';
+      var rv=document.getElementById("rm-review");
+      if(s.review){rv.className="rm-review";rv.textContent="“"+s.review+"”"}
+      else if(s.stars){rv.className="rm-review muted";rv.textContent="Rated, review coming soon."}
+      else{rv.className="rm-review muted";rv.textContent="I haven't reviewed this one yet. It's #"+r+" of 500, so it's on the way."}
+      var meta="";
+      if(s.fav)meta+="<dt>Favorite track</dt><dd>"+esc(s.fav)+"</dd>";
+      if(s.kid)meta+="<dt>Kid pass track</dt><dd>"+esc(s.kid)+"</dd>";
+      if(opt.progress)meta+="<dt>Spotify</dt><dd>"+esc(opt.progress)+"</dd>";
+      document.getElementById("rm-meta").innerHTML=meta;
+      document.getElementById("rm-tags").innerHTML=tags(s).map(function(t){return '<span class="rm-tag">'+esc(t)+'</span>'}).join("");
+      if(opt.scroll&&window.matchMedia("(max-width:900px)").matches)document.getElementById("rm-note").scrollIntoView({behavior:"smooth",block:"center"});
+    }
+    document.getElementById("rm-prev").addEventListener("click",function(){play(cur>1?cur-1:500)});
+    document.getElementById("rm-next").addEventListener("click",function(){play(cur<500?cur+1:1)});
+    document.getElementById("rm-rand").addEventListener("click",function(){var pool=rated.length&&Math.random()<.6?rated:null,r=pool?pool[Math.floor(Math.random()*pool.length)]:1+Math.floor(Math.random()*500);play(r,{scroll:true})});
+
+    /* highlight: search + chips */
+    var filt="all";
+    function match(r){
+      var s=ST[r]||{},a=ALB[r-1];
+      if(filt==="rated"&&!s.stars)return false;
+      if(filt==="heavy"&&!s.heavy)return false;
+      if(filt==="run"&&!s.run)return false;
+      if(filt==="kids"&&!(s.kids&&/approved/i.test(s.kids)))return false;
+      var t=q.value.trim().toLowerCase();
+      return !t||(a[0]+" "+a[1]).toLowerCase().indexOf(t)>=0||String(r)===t;
+    }
+    var hint=document.getElementById("m-hint"), hint0=hint.textContent;
+    function highlight(){
+      var on=filt!=="all"||q.value.trim(), n=0, first=0;
+      wall.classList.toggle("filtering",!!on);
+      for(var r=1;r<=500;r++){var m=on&&match(r);spine(r).classList.toggle("hit",m);if(m){n++;if(!first)first=r}}
+      hint.textContent=on?(n?n+" record"+(n===1?"":"s")+" lit up. Press Enter to play the first one.":"No records match."):hint0;
+      return first;
+    }
+    document.querySelectorAll(".rm-chip").forEach(function(b){b.addEventListener("click",function(){filt=b.dataset.f;document.querySelectorAll(".rm-chip").forEach(function(x){x.setAttribute("aria-pressed",String(x===b))});highlight()})});
+    q.addEventListener("input",highlight);
+    q.addEventListener("keydown",function(e){if(e.key==="Enter"){var f=highlight();if(f){play(f);setFocus(f,false);spine(f).scrollIntoView({block:"nearest",inline:"center",behavior:"smooth"})}}});
+
+    /* what's on the platter first: Spotify, else next unreviewed */
+    var L=window.__LISTEN, n=L&&L.now;
+    setFocus(1,false);
+    if(n&&n.rank&&ALB[n.rank-1]&&Date.now()-Date.parse(n.last_played)<3*864e5){
+      play(n.rank,{instant:true,live:true,status:n.finished?"Just finished on Spotify":"Now spinning on Spotify",progress:n.played+" of "+n.total+" tracks played"});
+    }else{
+      var nx=1;while(RATE[nx])nx++;
+      play(nx,{instant:true,status:"Up next on the list"});
+    }
+  })();
