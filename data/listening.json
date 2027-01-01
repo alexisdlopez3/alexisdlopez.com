@@ -1,0 +1,115 @@
+{
+ "albums": {
+  "0OeuSeP8wp8n8OuTqYb61C": {
+   "album": "Horses",
+   "artist": "Patti Smith",
+   "finished": "2027-01-01T20:31:12.842Z",
+   "first_played": "2027-01-01T08:29:06.671Z",
+   "last_played": "2027-01-01T20:32:58.069Z",
+   "played": [
+    "40P5fjk0H3Zo7yBW9zQbBR",
+    "14NLKVg17AHF8Xr7sfxpv3",
+    "0imH2Uj2Vbxjl8QekmZHE2",
+    "7pZvWuaxL2In8jeZ42zIho",
+    "7JeR5T5cdJmtZUZX6itEL1",
+    "5zE0J5kDTbcQeMYnxRj0QY",
+    "4YNXtRy0jVC3AX2hNjh0qh",
+    "2Vvck2UY0DMK6yjQkmwqff"
+   ],
+   "rank": 26,
+   "total": 8
+  },
+  "2YMhPW5BiI1HW1cZ9YdFO8": {
+   "album": "Reasonable Doubt",
+   "artist": "JAŸ-Z",
+   "finished": "2026-12-30T20:56:18.557Z",
+   "first_played": "2026-12-29T18:06:34.404Z",
+   "last_played": "2027-01-01T05:53:12.087Z",
+   "played": [
+    "6gniMhavwjJ63uJz5as7RF",
+    "22arDTFoSza8i3Pk4sNmVJ",
+    "4SBVpyASLj1E3DjtJR8GUc",
+    "4V4lcUOxhHLezNwnN0U9cF",
+    "3IWF118ntFH0iUY0mhguFV",
+    "6H3bkLo0lK2pOvOARj729l",
+    "0a09S2FnadxOX7mAxiMuig",
+    "6zgayHjzxEhxdVlXYmG0k3",
+    "4rgpYDh7sHQXPPHBasZFXl",
+    "2Z05Q78tW3cPUicrwBRuZR",
+    "1fUYvpJEKtzVYRrPtxudTf",
+    "4btY5LU37A3PrqSAlF02TM",
+    "3zqKThRz30vaV8CoxmplfF",
+    "6GrL8SSd7kn0V1icUdSHTh",
+    "099Q8DSXFSfrAnQrF2Ea2t",
+    "40rW9jYo5vLvv5v0cwg4oH",
+    "2JiVuK5tCDcFIKq7dhzORD"
+   ],
+   "rank": 67,
+   "total": 17
+  },
+  "43YIoHKSrEw2GJsWmhZIpu": {
+   "album": "Born To Run",
+   "artist": "Bruce Springsteen",
+   "finished": null,
+   "first_played": "2026-12-25T23:03:13.186Z",
+   "last_played": "2026-12-25T23:12:07.482Z",
+   "played": [
+    "4cKJsZuzbNBpdxeMC9pBQG",
+    "6hTcuIQa0sxrrByu9wTD7s",
+    "5St2IxnaIYOPflaomWB3Pz"
+   ],
+   "rank": 21,
+   "total": 8
+  },
+  "5WndWfzGwCkHzAbQXVkg2V": {
+   "album": "I Never Loved a Man the Way I Love You",
+   "artist": "Aretha Franklin",
+   "finished": null,
+   "first_played": "2027-01-01T05:55:46.924Z",
+   "last_played": "2027-01-01T06:21:41.309Z",
+   "played": [
+    "7s25THrKz86DM225dOYwnr",
+    "4ioNP12wZS8rcMZRf1vwko",
+    "1hES47PrbU8GPTI5A9lsr0",
+    "7JTOzgSUnVvn4RagIEJjDn",
+    "6Ku82QCBc2uC0yfl7GJVVj",
+    "3eK8ej1lXMTWNsfqL5hJRv",
+    "0xGcAq56TXf3RnSHkCiL9k",
+    "2B3p4UHHQ8i5elbErGgU6p",
+    "6cLEpgDcEldV1n9gusHQUX",
+    "7mvKpoeI6sq6osDtSb9xcF"
+   ],
+   "rank": 13,
+   "total": 14
+  }
+ },
+ "cursor": 1798835578001,
+ "finished": [
+  {
+   "album": "Reasonable Doubt",
+   "album_id": "2YMhPW5BiI1HW1cZ9YdFO8",
+   "artist": "JAŸ-Z",
+   "finished_at": "2026-12-30T20:56:18.557Z",
+   "rank": 67,
+   "seen_at": "2027-01-01T21:34:25Z"
+  },
+  {
+   "album": "Horses",
+   "album_id": "0OeuSeP8wp8n8OuTqYb61C",
+   "artist": "Patti Smith",
+   "finished_at": "2027-01-01T20:31:12.842Z",
+   "rank": 26,
+   "seen_at": "2027-01-01T21:34:25Z"
+  }
+ ],
+ "now": {
+  "album": "Horses",
+  "artist": "Patti Smith",
+  "finished": true,
+  "last_played": "2027-01-01T20:32:58.069Z",
+  "played": 8,
+  "rank": 26,
+  "total": 8
+ },
+ "updated": "2027-01-01T21:34:25Z"
+}
