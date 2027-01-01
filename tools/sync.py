@@ -157,6 +157,8 @@ def sync_spotify():
             rec = {"album": al.get("name", ""), "artist": artist, "total": al.get("total_tracks") or 0,
                    "rank": match_rank(index, artist, al.get("name", "")), "played": [], "first_played": t, "finished": None}
             st["albums"][aid] = rec
+        if al.get("images") and not rec.get("img"):
+            rec["img"] = pick_image(al["images"], 300)
         if tr["id"] not in rec["played"]:
             rec["played"].append(tr["id"])
         rec["last_played"] = t
@@ -172,7 +174,7 @@ def sync_spotify():
     st["finished"] = st["finished"][-100:]
     if st["albums"]:
         k, v = max(st["albums"].items(), key=lambda kv: kv[1]["last_played"])
-        st["now"] = {"album": v["album"], "artist": v["artist"], "rank": v["rank"], "played": len(v["played"]),
+        st["now"] = {"album": v["album"], "artist": v["artist"], "rank": v["rank"], "played": len(v["played"]), "img": v.get("img", ""),
                      "total": v["total"], "last_played": v["last_played"], "finished": bool(v["finished"])}
     changed = save("listening.json", st)
     print(f"spotify: {len(items)} new plays, changed={changed}")
@@ -185,6 +187,32 @@ def pick_image(images, want):
         if (i.get("width") or 0) >= want:
             return i["url"]
     return imgs[-1]["url"] if imgs else ""
+
+def add_colors(cv, limit=500):
+    """Average color of each cover (for record spines). Needs Pillow; skipped without it."""
+    try:
+        from PIL import Image
+    except ImportError:
+        print("covers: Pillow not installed, skipping colors"); return
+    n = 0
+    for k, c in cv["albums"].items():
+        if c.get("color") or not c.get("sm") or n >= limit:
+            continue
+        try:
+            req = urllib.request.Request(c["sm"])
+            with urllib.request.urlopen(req, timeout=20) as r:
+                im = Image.open(io.BytesIO(r.read())).convert("RGB").resize((24, 24))
+            px = list(im.getdata())
+            # favour the spine-side edge and overall mood: mean of all pixels, then of the left column
+            avg = [sum(p[i] for p in px) // len(px) for i in range(3)]
+            left = [p for j, p in enumerate(px) if j % 24 < 3]
+            edge = [sum(p[i] for p in left) // len(left) for i in range(3)]
+            c["color"] = "#%02x%02x%02x" % tuple(avg)
+            c["edge"] = "#%02x%02x%02x" % tuple(edge)
+            n += 1
+        except Exception:
+            continue
+    print(f"covers: colored {n}")
 
 def sync_covers(limit=500):
     token = spotify_token()
@@ -222,6 +250,7 @@ def sync_covers(limit=500):
         else:
             cv["miss"].append(rank)
         time.sleep(0.08)
+    add_colors(cv)
     changed = save("covers.json", cv)
     print(f"covers: looked up {len(todo)}, found {found}, total {len(cv['albums'])}, changed={changed}")
     return changed
