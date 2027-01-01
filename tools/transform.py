@@ -1,0 +1,161 @@
+"""Turn the single-file artifact into a real static site in the Race Day design."""
+import re, pathlib
+src = pathlib.Path('src/live.html').read_text()
+out = pathlib.Path('dist'); (out/'assets').mkdir(parents=True, exist_ok=True)
+
+# ---- split CSS / body / JS
+css_main = re.search(r'<style>\n/\* Layout: a LEGO.*?</style>', src, re.S).group(0)
+css_main = css_main[len('<style>\n'):-len('</style>')]
+# drop every dark-mode rule: the site is always light
+def strip_dark(css):
+    out=[];i=0
+    import re as _re
+    while True:
+        m=_re.search(r'@media\s*\(prefers-color-scheme:\s*dark\)|:root\[data-theme="dark"\][^{]*\{', css[i:])
+        if not m: out.append(css[i:]); break
+        st=i+m.start(); out.append(css[i:st])
+        j=css.index('{',st); depth=0; k=j
+        while True:
+            if css[k]=='{': depth+=1
+            elif css[k]=='}':
+                depth-=1
+                if depth==0: break
+            k+=1
+        i=k+1
+    return ''.join(out)
+css_main = strip_dark(css_main)
+assert 'prefers-color-scheme: dark' not in css_main and 'data-theme="dark"' not in css_main
+body = src[src.index('<div class="wrap">'):src.index('<script>')]
+js = src[src.index('<script>')+len('<script>'):src.rindex('</script>')]
+
+def sub1(pat, rep, s, flags=re.S, count=1):
+    new, n = re.subn(pat, rep, s, count=count, flags=flags)
+    assert n, f'pattern not found: {pat[:60]}'
+    return new
+
+# ---- header
+body = sub1(r'<header class="bar">.*?</header>', '''<header class="bar bleed">
+  <div class="barin">
+    <a class="mark" href="#home">Alexis Lopez</a>
+    <nav aria-label="Pages">
+      <a href="#work">Work</a>
+      <a href="#running">Running</a>
+      <a href="#lego">LEGO</a>
+      <a href="#music">Music</a>
+    </nav>
+  </div>
+</header>''', body)
+
+# ---- home
+HOME = '''<section class="page active" id="home" data-accent="red" aria-label="Home">
+  <div class="rd-hero bleed">
+    <div class="rd-collage" role="img" aria-label="A collage of 40 race photos: road races, trail ultras, finish lines, medals, and runDisney weekends"><img src="assets/img/races/r01.jpg" alt=""><img src="assets/img/races/r02.jpg" alt=""><img src="assets/img/races/r03.jpg" alt=""><img src="assets/img/races/r04.jpg" alt=""><img src="assets/img/races/r05.jpg" alt=""><img src="assets/img/races/r06.jpg" alt=""><img src="assets/img/races/r07.jpg" alt=""><img src="assets/img/races/r08.jpg" alt=""><img src="assets/img/races/r09.jpg" alt=""><img src="assets/img/races/r10.jpg" alt=""><img src="assets/img/races/r11.jpg" alt=""><img src="assets/img/races/r12.jpg" alt=""><img src="assets/img/races/r13.jpg" alt=""><img src="assets/img/races/r14.jpg" alt=""><img src="assets/img/races/r15.jpg" alt=""><img src="assets/img/races/r16.jpg" alt=""><img src="assets/img/races/r17.jpg" alt=""><img src="assets/img/races/r18.jpg" alt=""><img src="assets/img/races/r19.jpg" alt=""><img src="assets/img/races/r20.jpg" alt=""><img src="assets/img/races/r21.jpg" alt="" loading="lazy"><img src="assets/img/races/r22.jpg" alt="" loading="lazy"><img src="assets/img/races/r23.jpg" alt="" loading="lazy"><img src="assets/img/races/r24.jpg" alt="" loading="lazy"><img src="assets/img/races/r25.jpg" alt="" loading="lazy"><img src="assets/img/races/r26.jpg" alt="" loading="lazy"><img src="assets/img/races/r27.jpg" alt="" loading="lazy"><img src="assets/img/races/r28.jpg" alt="" loading="lazy"><img src="assets/img/races/r29.jpg" alt="" loading="lazy"><img src="assets/img/races/r30.jpg" alt="" loading="lazy"><img src="assets/img/races/r31.jpg" alt="" loading="lazy"><img src="assets/img/races/r32.jpg" alt="" loading="lazy"><img src="assets/img/races/r33.jpg" alt="" loading="lazy"><img src="assets/img/races/r34.jpg" alt="" loading="lazy"><img src="assets/img/races/r35.jpg" alt="" loading="lazy"><img src="assets/img/races/r36.jpg" alt="" loading="lazy"><img src="assets/img/races/r37.jpg" alt="" loading="lazy"><img src="assets/img/races/r38.jpg" alt="" loading="lazy"><img src="assets/img/races/r39.jpg" alt="" loading="lazy"><img src="assets/img/races/r40.jpg" alt="" loading="lazy"></div><script>(function(){var t=document.querySelectorAll(".rd-collage img"),n=Math.max(4,Math.round(t.length/8)),i=0,seen={};while(i<n){var k=Math.floor(Math.random()*t.length);if(!seen[k]){seen[k]=1;t[k].classList.add("color");i++}}})();</script>
+    <div class="rd-hero-in">
+      <h1 class="cond">Better every<br>single year</h1>
+      <p>People leader. Ultra finisher. Builder of very large LEGO ships. Same mindset everywhere: show up, get a little better, repeat.</p>
+      <div class="pills"><a class="pill light" href="#work">See the work</a><a class="pill light" href="#running">See the races</a></div>
+    </div>
+  </div>
+
+  <section class="rd-stats" aria-labelledby="stats-title">
+    <h2 id="stats-title">By the numbers</h2>
+    <div class="rd-grid4">
+      <a href="#work"><div class="rd-num cond">11</div><b>Work</b><span>Years building the People team at Qualtrics</span></a>
+      <a href="#running"><div class="rd-num cond">1:32:45</div><b>Running</b><span>Half marathon PR, 7:05 per mile</span></a>
+      <a href="#lego"><div class="rd-num cond">73</div><b>LEGO</b><span>Sets built, 120,231 pieces</span></a>
+      <a href="#music"><div class="rd-num cond">33</div><b>Music</b><span>Of the 500 greatest albums reviewed</span></a>
+    </div>
+  </section>
+
+  <section class="rd-tiles" aria-label="Explore">
+    <a href="#running" class="rd-tile"><img src="assets/img/trail.jpg" alt="Trail running through aspens in bib 3930" loading="lazy">
+      <div><span>Trail</span><b class="cond">From 5k<br>to 50k</b><em class="pill light">Race history</em></div></a>
+    <a href="#lego" class="rd-tile"><img src="assets/img/lego-titanic.jpg" alt="The LEGO Titanic displayed on a radiator in a navy room" loading="lazy">
+      <div><span>Off the clock</span><b class="cond">9,090 pieces<br>of Titanic</b><em class="pill light">The LEGO shelf</em></div></a>
+  </section>
+
+  <section class="rd-about" aria-labelledby="about-title">
+    <div>
+      <h2 id="about-title" class="cond">Regardless of the realm,<br>I strive for mastery</h2>
+      <p>I joined Qualtrics in 2015 as a compensation analyst and a founding member of the People team. Today I lead People Service Delivery &amp; Insights: the operations, systems, analytics, and listening programs behind how 6,400 employees get help and how leaders make people decisions.</p>
+      <p>Outside work, I started running in 2023 and haven't stopped, I build big LEGO sets, and I'm listening my way through the 500 greatest albums of all time.</p>
+      <a class="pill" href="#work">Career journey</a>
+    </div>
+    <img src="assets/img/finish.jpg" alt="Alexis at a trail race finish arch" loading="lazy">
+  </section>
+
+  <section class="rd-band bleed" aria-label="Next race">
+    <div class="rd-band-in">
+      <p class="cond">Next start line:<br><span>Dopey Challenge</span></p>
+      <p>5k, 10k, half, and full marathon on four straight days at Walt Disney World, January 2027.</p>
+    </div>
+  </section>
+</section>'''
+body = sub1(r'<!-- HOME -->\n<section class="page active" id="home".*?</section>\n\n<!-- WORK -->', '<!-- HOME -->\n' + HOME + '\n\n<!-- WORK -->', body)
+
+# ---- work: remove impact list
+body = sub1(r'\n  <section class="impact".*?</section>\n', '\n', body)
+
+# ---- running: photo strip under the lede, figures stay
+body = sub1(r'<div class="lanes" aria-hidden="true">.*?</div>',
+    '<div class="rd-strip bleed"><img src="assets/img/trail.jpg" alt="Trail running through aspens" loading="lazy"><img src="assets/img/dopey.jpg" alt="Alexis with Dopey at Walt Disney World, holding bib 20484" loading="lazy"><img src="assets/img/finish.jpg" alt="At a trail race finish arch" loading="lazy"></div>', body)
+body = body.replace('<span class="pageno">Bib 03</span>', '<span class="pageno">Est. 2023</span>')
+
+# ---- LEGO: photo instead of studs
+body = sub1(r'(<section class="page" id="lego".*?)<div class="studs" aria-hidden="true"></div>',
+    r'\1<figure class="rd-photo"><img src="assets/img/lego-titanic.jpg" alt="The LEGO Titanic, 9,090 pieces, on display at home" loading="lazy"><figcaption>The Titanic: 9,090 pieces, the biggest ship on the shelf.</figcaption></figure>', body)
+body = body.replace('<span class="eyebrow">Set 03 · Hobby</span><span class="pageno">4 / 5</span>', '<span class="eyebrow">LEGO · Since 1996</span><span class="pageno">73 sets</span>')
+body = body.replace('<span class="pageno">2 / 5</span>', '<span class="pageno">Qualtrics · 11 years</span>')
+
+# ---- footer
+body = sub1(r'<footer>.*?</footer>', '<footer><span>© 2027 Alexis Lopez · Utah</span><span>Built with Claude</span></footer>', body)
+assert 'studs' not in body.split('id="lego"')[1][:2000]
+
+# ---- JS content edits (approved public numbers)
+edits = [
+ ('"Engagement 43% \\u2192 68% (2023\\u20132025)"', '"Drove a 25-point increase in engagement"'),
+ ('"Engagement 43% → 68% (2023–2025)"', '"Drove a 25-point increase in engagement"'),
+ ('"Women at L8+: 9% → 23% (2018–2021)"', '"Monthly reports for every leader"'),
+ ('"Rolling attrition 15.6% → 12.4%"', '"Monthly to Qualtrics & SAP leaders"'),
+ ('"138 promoted of 224 · within budget"', '"Every cycle within budget"'),
+ ('"3 levels · OTE €35k–€46k"', '"3 new pay levels"'),
+]
+for a, b in edits:
+    js = js.replace(a, b)
+for bad in ['43%', '9% →', '15.6%', '138 promoted', '€35k']:
+    assert bad not in js, bad
+# accents: one orange accent everywhere
+js = sub1(r'el\.style\.setProperty\("--accent",.*?\);', 'el.style.setProperty("--accent","var(--brand)");', js)
+# "now" is today's date, not a fixed month
+js = sub1(r'var NOW="\d{4}-\d{2}";', 'var NOW=(function(d){return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")})(new Date());', js)
+# upcoming races: drop ones already run
+js = sub1(r'var NEXT=\[\["Oct \'26","Wine & Dine 10k and Half"\],\["Nov \'26","Turkey Trot"\],', 'var NEXT=[', js)
+pathlib.Path(out/'assets/site.js').write_text(js.strip() + '\n')
+
+RACE = pathlib.Path('raceday.css').read_text()
+pathlib.Path(out/'assets/site.css').write_text(css_main.strip() + '\n\n' + RACE)
+
+HEAD = '''<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Alexis Lopez · People leader, runner, builder</title>
+<meta name="description" content="Alexis Lopez: Global Head of People Service Delivery & Insights at Qualtrics, ultramarathon finisher, LEGO builder, and album reviewer.">
+<meta property="og:title" content="Alexis Lopez · Better every single year">
+<meta property="og:description" content="People leader. Ultra finisher. Builder of very large LEGO ships.">
+<meta property="og:image" content="assets/img/share.jpg">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#FFFFFF">\n<meta name="color-scheme" content="light only">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23111'/%3E%3Ctext x='32' y='44' font-family='Arial Narrow,Arial' font-weight='900' font-size='34' fill='%23FF5A1F' text-anchor='middle'%3EAL%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+'''
+html = HEAD + body + '<script src="assets/site.js"></script>\n</body>\n</html>\n'
+pathlib.Path(out/'index.html').write_text(html)
+print('ok', len(html), len(js), len(css_main))
