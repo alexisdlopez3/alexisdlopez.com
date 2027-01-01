@@ -76,6 +76,8 @@ def sync_sheet():
         for key, prefix in (("kids", "for the kids"), ("run", "for running")):
             v = col(row, prefix)
             if v and v.lower() not in ("no", "n", "false"):
+                if yes(v):  # a plain "Yes" gets the site's usual label
+                    v = "Kid approved" if key == "kids" else "Running"
                 d[key] = v
         for key, prefix in (("review", "overall vibe"), ("fav", "top favorite"), ("kid", "kid pass")):
             v = col(row, prefix)
@@ -162,7 +164,7 @@ def sync_spotify():
         if not rec["finished"] and len(rec["played"]) >= need:
             rec["finished"] = t
             st["finished"].append({"album_id": aid, "album": rec["album"], "artist": rec["artist"],
-                                   "rank": rec["rank"], "finished_at": t})
+                                   "rank": rec["rank"], "finished_at": t, "seen_at": now_iso()})
         st["cursor"] = max(st["cursor"], int(parse_t(t).timestamp() * 1000) + 1)
     # keep the file small: drop albums untouched for 60 days, keep the last 100 finishes
     cutoff = datetime.now(timezone.utc) - timedelta(days=60)
