@@ -5,6 +5,7 @@
    "artist": "Patti Smith",
    "finished": "2027-01-01T20:31:12.842Z",
    "first_played": "2027-01-01T08:29:06.671Z",
+   "img": "https://i.scdn.co/image/ab67616d00001e028b9cf42f267a8c162b9594b1",
    "last_played": "2027-01-01T20:32:58.069Z",
    "played": [
     "40P5fjk0H3Zo7yBW9zQbBR",
@@ -106,10 +107,11 @@
   "album": "Horses",
   "artist": "Patti Smith",
   "finished": true,
+  "img": "https://i.scdn.co/image/ab67616d00001e028b9cf42f267a8c162b9594b1",
   "last_played": "2027-01-01T20:32:58.069Z",
   "played": 8,
   "rank": 26,
   "total": 8
  },
- "updated": "2027-01-01T21:34:25Z"
+ "updated": "2027-01-01T22:37:45Z"
 }

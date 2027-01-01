@@ -1,0 +1,3506 @@
+{
+ "albums": {
+  "1": {
+   "color": "#623930",
+   "edge": "#550f0d",
+   "img": "https://i.scdn.co/image/ab67616d0000b2730fde9257ab1bc7e3f8e19ade",
+   "sm": "https://i.scdn.co/image/ab67616d00001e020fde9257ab1bc7e3f8e19ade",
+   "url": "https://open.spotify.com/album/5Wrf1VUIYJXvuE3pvIOAYA"
+  },
+  "10": {
+   "color": "#b2785a",
+   "edge": "#d39f74",
+   "img": "https://i.scdn.co/image/ab67616d0000b273e08b1250db5f75643f1508c9",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02e08b1250db5f75643f1508c9",
+   "url": "https://open.spotify.com/album/1BZoqf8Zje5nGdwZhOjAtD"
+  },
+  "100": {
+   "color": "#7d5b4b",
+   "edge": "#695246",
+   "img": "https://i.scdn.co/image/ab67616d0000b27320bbceac6950d3fe13fa13c3",
+   "sm": "https://i.scdn.co/image/ab67616d00001e0220bbceac6950d3fe13fa13c3",
+   "url": "https://open.spotify.com/album/0ky5kdvfPxSmSpj03hpSAE"
+  },
+  "101": {
+   "color": "#a6a298",
+   "edge": "#d6d0c2",
+   "img": "https://i.scdn.co/image/ab67616d0000b2736f2f499c1df1f210c9b34b32",
+   "sm": "https://i.scdn.co/image/ab67616d00001e026f2f499c1df1f210c9b34b32",
+   "url": "https://open.spotify.com/album/3ycjBixZf7S3WpC5WZhhUK"
+  },
+  "102": {
+   "color": "#534e4a",
+   "edge": "#2d3228",
+   "img": "https://i.scdn.co/image/ab67616d0000b273dbd7d610e18d9abfc9ea602c",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02dbd7d610e18d9abfc9ea602c",
+   "url": "https://open.spotify.com/album/49kzgMsxHU5CTeb2XmFHjo"
+  },
+  "103": {
+   "color": "#8b8e45",
+   "edge": "#8f9d3c",
+   "img": "https://i.scdn.co/image/ab67616d0000b27343693c2f01ae89613c880ed5",
+   "sm": "https://i.scdn.co/image/ab67616d00001e0243693c2f01ae89613c880ed5",
+   "url": "https://open.spotify.com/album/34LxHI9x14qXUOS8AWRrYD"
+  },
+  "104": {
+   "color": "#433e3e",
+   "edge": "#dcc6c6",
+   "img": "https://i.scdn.co/image/ab67616d0000b273a1d9c9969f2a7ed27e449a3c",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02a1d9c9969f2a7ed27e449a3c",
+   "url": "https://open.spotify.com/album/29m6DinzdaD0OPqWKGyMdz"
+  },
+  "105": {
+   "color": "#5a5a5c",
+   "edge": "#4a4b4d",
+   "img": "https://i.scdn.co/image/ab67616d0000b2730e18e033b73488ca08a89b5b",
+   "sm": "https://i.scdn.co/image/ab67616d00001e020e18e033b73488ca08a89b5b",
+   "url": "https://open.spotify.com/album/0Y5Wlv2OJKaW0uDJ5HnUfy"
+  },
+  "106": {
+   "color": "#8a6953",
+   "edge": "#5b3c29",
+   "img": "https://i.scdn.co/image/ab67616d0000b273be245e5b673371e6f95b19e2",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02be245e5b673371e6f95b19e2",
+   "url": "https://open.spotify.com/album/2Rwf2nPYZQ9aIe4QXACTC7"
+  },
+  "107": {
+   "color": "#2d3237",
+   "edge": "#050505",
+   "img": "https://i.scdn.co/image/ab67616d0000b27318b36d985b0ae01163ca9cf6",
+   "sm": "https://i.scdn.co/image/ab67616d00001e0218b36d985b0ae01163ca9cf6",
+   "url": "https://open.spotify.com/album/630o1rKTDsLeIPreOY1jqP"
+  },
+  "108": {
+   "color": "#650705",
+   "edge": "#270101",
+   "img": "https://i.scdn.co/image/ab67616d0000b27370622da427271b0203d7ce79",
+   "sm": "https://i.scdn.co/image/ab67616d00001e0270622da427271b0203d7ce79",
+   "url": "https://open.spotify.com/album/3o5EnVZNJXtfPV8tCoagjI"
+  },
+  "109": {
+   "color": "#46402f",
+   "edge": "#373220",
+   "img": "https://i.scdn.co/image/ab67616d0000b273fe5213edd4f8550a8030efcf",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02fe5213edd4f8550a8030efcf",
+   "url": "https://open.spotify.com/album/5SqbMEyAt8332ISGiLX0St"
+  },
+  "11": {
+   "color": "#b8b8b8",
+   "edge": "#d6d6d6",
+   "img": "https://i.scdn.co/image/ab67616d0000b27328b8b9b46428896e6491e97a",
+   "sm": "https://i.scdn.co/image/ab67616d00001e0228b8b9b46428896e6491e97a",
+   "url": "https://open.spotify.com/album/3PRoXYsngSwjEQWR5PsHWR"
+  },
+  "110": {
+   "color": "#f6c178",
+   "edge": "#f8bf74",
+   "img": "https://i.scdn.co/image/ab67616d0000b2739569f3e5cca8dce07cc7e5a7",
+   "sm": "https://i.scdn.co/image/ab67616d00001e029569f3e5cca8dce07cc7e5a7",
+   "url": "https://open.spotify.com/album/2akjxkzFolkeV72Yyv5KrM"
+  },
+  "111": {
+   "color": "#9d2a3d",
+   "edge": "#bb1e38",
+   "img": "https://i.scdn.co/image/ab67616d0000b273d43ed38753792fe6606568f2",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02d43ed38753792fe6606568f2",
+   "url": "https://open.spotify.com/album/7GWkceE5McMVfffd1RGL6Y"
+  },
+  "112": {
+   "color": "#c7b48f",
+   "edge": "#b69379",
+   "img": "https://i.scdn.co/image/ab67616d0000b273f72f1e38e9bd48f18a17ed9b",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02f72f1e38e9bd48f18a17ed9b",
+   "url": "https://open.spotify.com/album/5WupqgR68HfuHt3BMJtgun"
+  },
+  "113": {
+   "color": "#445347",
+   "edge": "#425246",
+   "img": "https://i.scdn.co/image/ab67616d0000b2736236778a208a15eb71079601",
+   "sm": "https://i.scdn.co/image/ab67616d00001e026236778a208a15eb71079601",
+   "url": "https://open.spotify.com/album/5Y0p2XCgRRIjna91aQE8q7"
+  },
+  "114": {
+   "color": "#828f6b",
+   "edge": "#b39657",
+   "img": "https://i.scdn.co/image/ab67616d0000b27313f2466b83507515291acce4",
+   "sm": "https://i.scdn.co/image/ab67616d00001e0213f2466b83507515291acce4",
+   "url": "https://open.spotify.com/album/2k8KgmDp9oHrmu0MIj4XDE"
+  },
+  "115": {
+   "color": "#6c848b",
+   "edge": "#93a7aa",
+   "img": "https://i.scdn.co/image/ab67616d0000b273d58e537cea05c2156792c53d",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02d58e537cea05c2156792c53d",
+   "url": "https://open.spotify.com/album/3DGQ1iZ9XKUQxAUWjfC34w"
+  },
+  "116": {
+   "color": "#48443f",
+   "edge": "#4a473f",
+   "img": "https://i.scdn.co/image/ab67616d0000b273641c33269d4aad8c9e77eae5",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02641c33269d4aad8c9e77eae5",
+   "url": "https://open.spotify.com/album/0A13JySVHzBoRZFk2o89Wl"
+  },
+  "117": {
+   "color": "#2c221c",
+   "edge": "#0e0e0b",
+   "img": "https://i.scdn.co/image/ab67616d0000b273cdcd1e0c30e10686af48baad",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02cdcd1e0c30e10686af48baad",
+   "url": "https://open.spotify.com/album/4yJqrqT2BpuXLj5BMJlAXR"
+  },
+  "118": {
+   "color": "#6a5d56",
+   "edge": "#615949",
+   "img": "https://i.scdn.co/image/ab67616d0000b2734637341b9f507521afa9a778",
+   "sm": "https://i.scdn.co/image/ab67616d00001e024637341b9f507521afa9a778",
+   "url": "https://open.spotify.com/album/2widuo17g5CEC66IbzveRu"
+  },
+  "119": {
+   "color": "#654947",
+   "edge": "#613d36",
+   "img": "https://i.scdn.co/image/ab67616d0000b273147e35fd67f22f92cb587c3b",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02147e35fd67f22f92cb587c3b",
+   "url": "https://open.spotify.com/album/7iwS1r6JHYJe9xpPjzmWqD"
+  },
+  "12": {
+   "color": "#74746c",
+   "edge": "#8b928d",
+   "img": "https://i.scdn.co/image/ab67616d0000b27332a7d87248d1b75463483df5",
+   "sm": "https://i.scdn.co/image/ab67616d00001e0232a7d87248d1b75463483df5",
+   "url": "https://open.spotify.com/album/2ANVost0y2y52ema1E9xAZ"
+  },
+  "120": {
+   "color": "#ae8f7b",
+   "edge": "#8c655b",
+   "img": "https://i.scdn.co/image/ab67616d0000b273d828b182ee9b7193a0f8b5d6",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02d828b182ee9b7193a0f8b5d6",
+   "url": "https://open.spotify.com/album/5PfnCqRbdfIDMb1x3MPQam"
+  },
+  "121": {
+   "color": "#614935",
+   "edge": "#876442",
+   "img": "https://i.scdn.co/image/ab67616d0000b273c39aa62b10cea6cd2c2c1ed8",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02c39aa62b10cea6cd2c2c1ed8",
+   "url": "https://open.spotify.com/album/4RLIesiAVONV4fOUlOSmr4"
+  },
+  "122": {
+   "color": "#d7c093",
+   "edge": "#d7c49f",
+   "img": "https://i.scdn.co/image/ab67616d0000b273786dc008f4d6fcf34ca8fd7e",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02786dc008f4d6fcf34ca8fd7e",
+   "url": "https://open.spotify.com/album/7a7arAXDE0BiaMgHLhdjGF"
+  },
+  "123": {
+   "color": "#34343b",
+   "edge": "#22252c",
+   "img": "https://i.scdn.co/image/ab67616d0000b2734f08944b5cb3be8ca14ba705",
+   "sm": "https://i.scdn.co/image/ab67616d00001e024f08944b5cb3be8ca14ba705",
+   "url": "https://open.spotify.com/album/4xGEiQ7La4japmGrREeLlw"
+  },
+  "124": {
+   "color": "#676364",
+   "edge": "#7e635c",
+   "img": "https://i.scdn.co/image/ab67616d0000b273831c51426c89ade9bf275a77",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02831c51426c89ade9bf275a77",
+   "url": "https://open.spotify.com/album/5n52kyQKeUZs5ObZJejLQd"
+  },
+  "125": {
+   "color": "#3c3636",
+   "edge": "#4a4a4e",
+   "img": "https://i.scdn.co/image/ab67616d0000b2732288f4cd4bf3a8764624a0d2",
+   "sm": "https://i.scdn.co/image/ab67616d00001e022288f4cd4bf3a8764624a0d2",
+   "url": "https://open.spotify.com/album/1kmyirVya5fRxdjsPFDM05"
+  },
+  "126": {
+   "color": "#2c3849",
+   "edge": "#1f2939",
+   "img": "https://i.scdn.co/image/ab67616d0000b273bb50577fe673ce16374ac275",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02bb50577fe673ce16374ac275",
+   "url": "https://open.spotify.com/album/4jovLVRCu6H0Ce6NHR4eTZ"
+  },
+  "127": {
+   "color": "#953b2e",
+   "edge": "#52211d",
+   "img": "https://i.scdn.co/image/ab67616d0000b2730ae30006dceee5bb851de0d6",
+   "sm": "https://i.scdn.co/image/ab67616d00001e020ae30006dceee5bb851de0d6",
+   "url": "https://open.spotify.com/album/3Oa2U8zWMYXgyjWpFLtK6N"
+  },
+  "128": {
+   "color": "#ebe6e3",
+   "edge": "#ffffff",
+   "img": "https://i.scdn.co/image/ab67616d0000b273fdab4a163ab9f6db72c952ee",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02fdab4a163ab9f6db72c952ee",
+   "url": "https://open.spotify.com/album/1TkbyIkf6GSrO5e7gWS4AM"
+  },
+  "129": {
+   "color": "#f7f3f4",
+   "edge": "#f7f9fb",
+   "img": "https://i.scdn.co/image/ab67616d0000b273b694e89ba937dd2631ff584c",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02b694e89ba937dd2631ff584c",
+   "url": "https://open.spotify.com/album/5Dbax7G8SWrP9xyzkOvy2F"
+  },
+  "13": {
+   "color": "#98868c",
+   "edge": "#988c93",
+   "img": "https://i.scdn.co/image/ab67616d0000b2736aa9314b7ddfbd8f036ba3ac",
+   "sm": "https://i.scdn.co/image/ab67616d00001e026aa9314b7ddfbd8f036ba3ac",
+   "url": "https://open.spotify.com/album/5WndWfzGwCkHzAbQXVkg2V"
+  },
+  "130": {
+   "color": "#7662a7",
+   "edge": "#604e9e",
+   "img": "https://i.scdn.co/image/ab67616d0000b273f77655a4b8fc5644fe09b134",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02f77655a4b8fc5644fe09b134",
+   "url": "https://open.spotify.com/album/34MHuXONazzgSxI0cThpAg"
+  },
+  "131": {
+   "color": "#122e64",
+   "edge": "#15326a",
+   "img": "https://i.scdn.co/image/ab67616d0000b273dc20397b139223620af148f6",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02dc20397b139223620af148f6",
+   "url": "https://open.spotify.com/album/3539EbNgIdEDGBKkUf4wno"
+  },
+  "132": {
+   "color": "#958c69",
+   "edge": "#c8c179",
+   "img": "https://i.scdn.co/image/ab67616d0000b273bf7de449bfd768b5a1e3bdd0",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02bf7de449bfd768b5a1e3bdd0",
+   "url": "https://open.spotify.com/album/6zIYEv6soMoaZiypsHB5dd"
+  },
+  "133": {
+   "color": "#a5a195",
+   "edge": "#cdc8bb",
+   "img": "https://i.scdn.co/image/ab67616d0000b27340a59e27df19f31576774900",
+   "sm": "https://i.scdn.co/image/ab67616d00001e0240a59e27df19f31576774900",
+   "url": "https://open.spotify.com/album/3Z0qQc09rmk4JYtIaxEx2J"
+  },
+  "134": {
+   "color": "#2a1d19",
+   "edge": "#181412",
+   "img": "https://i.scdn.co/image/ab67616d0000b273970c54109c747d26b56636eb",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02970c54109c747d26b56636eb",
+   "url": "https://open.spotify.com/album/4z6F5s3RVaOsekuaegbLfD"
+  },
+  "135": {
+   "color": "#403f3e",
+   "edge": "#323130",
+   "img": "https://i.scdn.co/image/ab67616d0000b273f8996a3f97e80d9d700635c3",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02f8996a3f97e80d9d700635c3",
+   "url": "https://open.spotify.com/album/5vBZRYu2GLA65nfxBvG1a7"
+  },
+  "136": {
+   "color": "#312627",
+   "edge": "#2e272a",
+   "img": "https://i.scdn.co/image/ab67616d0000b27352573463beeda67fe242cab5",
+   "sm": "https://i.scdn.co/image/ab67616d00001e0252573463beeda67fe242cab5",
+   "url": "https://open.spotify.com/album/3ywVzrwMQ3Kq43N9zBdBQm"
+  },
+  "137": {
+   "color": "#3b3c3e",
+   "edge": "#3f4043",
+   "img": "https://i.scdn.co/image/ab67616d0000b2737e7e5dd9d1ab19fcded8a17f",
+   "sm": "https://i.scdn.co/image/ab67616d00001e027e7e5dd9d1ab19fcded8a17f",
+   "url": "https://open.spotify.com/album/0Lg1uZvI312TPqxNWShFXL"
+  },
+  "138": {
+   "color": "#8ba4aa",
+   "edge": "#8ab8d6",
+   "img": "https://i.scdn.co/image/ab67616d0000b273e275f1fbda1c7bc82f9c386b",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02e275f1fbda1c7bc82f9c386b",
+   "url": "https://open.spotify.com/album/5MzwGwnO9gkh0z6Nl4FF8h"
+  },
+  "139": {
+   "color": "#151a1b",
+   "edge": "#050608",
+   "img": "https://i.scdn.co/image/ab67616d0000b273743e2ddc45dfa79006232905",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02743e2ddc45dfa79006232905",
+   "url": "https://open.spotify.com/album/2QvqaTjVmicka51msx67kQ"
+  },
+  "14": {
+   "color": "#7c7270",
+   "edge": "#79726e",
+   "img": "https://i.scdn.co/image/ab67616d0000b273ba42bfcfeed19018b1f8cab8",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02ba42bfcfeed19018b1f8cab8",
+   "url": "https://open.spotify.com/album/5U4dnRZsfW8NmwBBkELFPh"
+  },
+  "140": {
+   "color": "#6e655c",
+   "edge": "#6e655d",
+   "img": "https://i.scdn.co/image/ab67616d0000b27387ef6dae7545173089c68f34",
+   "sm": "https://i.scdn.co/image/ab67616d00001e0287ef6dae7545173089c68f34",
+   "url": "https://open.spotify.com/album/39kLAVdcgW7jbMcTEaY2qy"
+  },
+  "141": {
+   "color": "#665f46",
+   "edge": "#5f462b",
+   "img": "https://i.scdn.co/image/ab67616d0000b273e1b208a8d3229b61263899d1",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02e1b208a8d3229b61263899d1",
+   "url": "https://open.spotify.com/album/0DQyTVcDhK9wm0f6RaErWO"
+  },
+  "142": {
+   "color": "#8a6365",
+   "edge": "#c3776e",
+   "img": "https://i.scdn.co/image/ab67616d0000b273a43a6482e327d623bb0c0f77",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02a43a6482e327d623bb0c0f77",
+   "url": "https://open.spotify.com/album/0PMasrHdpaoIRuHuhHp72O"
+  },
+  "143": {
+   "color": "#e7e5cc",
+   "edge": "#ffffff",
+   "img": "https://i.scdn.co/image/ab67616d0000b27398260c528e6eec9dd431c1d7",
+   "sm": "https://i.scdn.co/image/ab67616d00001e0298260c528e6eec9dd431c1d7",
+   "url": "https://open.spotify.com/album/4xwx0x7k6c5VuThz5qVqmV"
+  },
+  "144": {
+   "color": "#776d57",
+   "edge": "#877d66",
+   "img": "https://i.scdn.co/image/ab67616d0000b2735273ac7ada6725bc36a2bcd0",
+   "sm": "https://i.scdn.co/image/ab67616d00001e025273ac7ada6725bc36a2bcd0",
+   "url": "https://open.spotify.com/album/4Q7cPyiP8cMIlUEHAqeYfd"
+  },
+  "145": {
+   "color": "#7a7775",
+   "edge": "#84817e",
+   "img": "https://i.scdn.co/image/ab67616d0000b273dbb3dd82da45b7d7f31b1b42",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02dbb3dd82da45b7d7f31b1b42",
+   "url": "https://open.spotify.com/album/6t7956yu5zYf5A829XRiHC"
+  },
+  "146": {
+   "color": "#605555",
+   "edge": "#323131",
+   "img": "https://i.scdn.co/image/ab67616d0000b273ace2bedb8e6cfa04207d5c0f",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02ace2bedb8e6cfa04207d5c0f",
+   "url": "https://open.spotify.com/album/4M6s2jbhKWEcOdXZ8WiHts"
+  },
+  "147": {
+   "color": "#5d4b4e",
+   "edge": "#2e2827",
+   "img": "https://i.scdn.co/image/ab67616d0000b273afc2d1d2c8703a10aeded0af",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02afc2d1d2c8703a10aeded0af",
+   "url": "https://open.spotify.com/album/7yQtjAjhtNi76KRu05XWFS"
+  },
+  "148": {
+   "color": "#f17625",
+   "edge": "#f37521",
+   "img": "https://i.scdn.co/image/ab67616d0000b2737aede4855f6d0d738012e2e5",
+   "sm": "https://i.scdn.co/image/ab67616d00001e027aede4855f6d0d738012e2e5",
+   "url": "https://open.spotify.com/album/392p3shh2jkxUxY2VHvlH8"
+  },
+  "149": {
+   "color": "#604e45",
+   "edge": "#8c8385",
+   "img": "https://i.scdn.co/image/ab67616d0000b273b190c3479aedf6a29340847d",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02b190c3479aedf6a29340847d",
+   "url": "https://open.spotify.com/album/5t4FHrIAHI8nolSAOBRgPp"
+  },
+  "15": {
+   "color": "#6c4638",
+   "edge": "#8d4543",
+   "img": "https://i.scdn.co/image/ab67616d0000b273c3cb4969e8a8e9c9d604bf89",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02c3cb4969e8a8e9c9d604bf89",
+   "url": "https://open.spotify.com/album/3PxXiYU3PjymOEE22PewGZ"
+  },
+  "150": {
+   "color": "#634a4e",
+   "edge": "#4a3b3d",
+   "img": "https://i.scdn.co/image/ab67616d0000b2731e7af3a709aeac0c796ab542",
+   "sm": "https://i.scdn.co/image/ab67616d00001e021e7af3a709aeac0c796ab542",
+   "url": "https://open.spotify.com/album/6yskFQZNlLYhkchAxELHi6"
+  },
+  "151": {
+   "color": "#4f423d",
+   "edge": "#3b4952",
+   "img": "https://i.scdn.co/image/ab67616d0000b273b7a9a6a2bf311630d3fc6956",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02b7a9a6a2bf311630d3fc6956",
+   "url": "https://open.spotify.com/album/34K1Kvskt9arWy8E1Gz3Lw"
+  },
+  "152": {
+   "color": "#671e53",
+   "edge": "#3f0b40",
+   "img": "https://i.scdn.co/image/ab67616d0000b273fbec1321c0e81fb89651131c",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02fbec1321c0e81fb89651131c",
+   "url": "https://open.spotify.com/album/3OkWTwwHgFEYsVKujJcXWu"
+  },
+  "153": {
+   "color": "#adadad",
+   "edge": "#f6f5f5",
+   "img": "https://i.scdn.co/image/ab67616d0000b2735950e19534bed4e25b6048f1",
+   "sm": "https://i.scdn.co/image/ab67616d00001e025950e19534bed4e25b6048f1",
+   "url": "https://open.spotify.com/album/2fDJpBJhtloxzUENHlU9JB"
+  },
+  "154": {
+   "color": "#83756d",
+   "edge": "#c1bba7",
+   "img": "https://i.scdn.co/image/ab67616d0000b273d489504728cbd9938743495c",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02d489504728cbd9938743495c",
+   "url": "https://open.spotify.com/album/5pIUimaQ6XePPXbMUi3te0"
+  },
+  "155": {
+   "color": "#0d0e0f",
+   "edge": "#090b0c",
+   "img": "https://i.scdn.co/image/ab67616d0000b2736e50681312bba94c89212653",
+   "sm": "https://i.scdn.co/image/ab67616d00001e026e50681312bba94c89212653",
+   "url": "https://open.spotify.com/album/2ROptx2K5R4YYqlQQRpT7k"
+  },
+  "156": {
+   "color": "#686476",
+   "edge": "#787280",
+   "img": "https://i.scdn.co/image/ab67616d0000b273827c73f85e4c50dfdbeef711",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02827c73f85e4c50dfdbeef711",
+   "url": "https://open.spotify.com/album/2sOLW5TSgXiLZBacdHxO6m"
+  },
+  "157": {
+   "color": "#8a8a86",
+   "edge": "#6a685f",
+   "img": "https://i.scdn.co/image/ab67616d0000b2732f2eeee9b405f4d00428d84c",
+   "sm": "https://i.scdn.co/image/ab67616d00001e022f2eeee9b405f4d00428d84c",
+   "url": "https://open.spotify.com/album/2u30gztZTylY4RG7IvfXs8"
+  },
+  "158": {
+   "color": "#825c2a",
+   "edge": "#8a6f2d",
+   "img": "https://i.scdn.co/image/ab67616d0000b2730d934cb462fae5a26f829efb",
+   "sm": "https://i.scdn.co/image/ab67616d00001e020d934cb462fae5a26f829efb",
+   "url": "https://open.spotify.com/album/3cADvHRdKniF9ELCn1zbGH"
+  },
+  "159": {
+   "color": "#847c74",
+   "edge": "#a19b91",
+   "img": "https://i.scdn.co/image/ab67616d0000b273c8e97cafeb2acb85b21a777e",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02c8e97cafeb2acb85b21a777e",
+   "url": "https://open.spotify.com/album/5W9OT0a5iZlBr83a9WMKFY"
+  },
+  "16": {
+   "color": "#7c7c6e",
+   "edge": "#805e59",
+   "img": "https://i.scdn.co/image/ab67616d0000b273628103d0e62602f00408345d",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02628103d0e62602f00408345d",
+   "url": "https://open.spotify.com/album/6FCzvataOZh68j8OKzOt9a"
+  },
+  "160": {
+   "color": "#844858",
+   "edge": "#aa4b64",
+   "img": "https://i.scdn.co/image/ab67616d0000b2732d0e5ab5bd2e234fbcffa3e0",
+   "sm": "https://i.scdn.co/image/ab67616d00001e022d0e5ab5bd2e234fbcffa3e0",
+   "url": "https://open.spotify.com/album/5B4PYA7wNN4WdEXdIJu58a"
+  },
+  "161": {
+   "color": "#866b71",
+   "edge": "#807485",
+   "img": "https://i.scdn.co/image/ab67616d0000b273a32339b8818323380682a889",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02a32339b8818323380682a889",
+   "url": "https://open.spotify.com/album/6vUWpE8qciYHOhf7mgaGny"
+  },
+  "162": {
+   "color": "#434e49",
+   "edge": "#254042",
+   "img": "https://i.scdn.co/image/ab67616d0000b273fd952bece8f049dbcd7df93f",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02fd952bece8f049dbcd7df93f",
+   "url": "https://open.spotify.com/album/3ly9T2L4pqTZijFgQssd3x"
+  },
+  "163": {
+   "color": "#666965",
+   "edge": "#979896",
+   "img": "https://i.scdn.co/image/ab67616d0000b273c129b7e46bb0d8b054dae51f",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02c129b7e46bb0d8b054dae51f",
+   "url": "https://open.spotify.com/album/3xaCKtqadm4KnviPFKEjs7"
+  },
+  "164": {
+   "color": "#695442",
+   "edge": "#5d513e",
+   "img": "https://i.scdn.co/image/ab67616d0000b273b7e5f0fd9df7a811984a96d6",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02b7e5f0fd9df7a811984a96d6",
+   "url": "https://open.spotify.com/album/4TJIdlY9hGSSTO1kUs1neh"
+  },
+  "165": {
+   "color": "#5d6265",
+   "edge": "#636363",
+   "img": "https://i.scdn.co/image/ab67616d0000b273fe05afa9ef05c2ba87e0e860",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02fe05afa9ef05c2ba87e0e860",
+   "url": "https://open.spotify.com/album/4Mw9Gcu1LT7JaipXdwrq1Q"
+  },
+  "166": {
+   "color": "#b2bebb",
+   "edge": "#b8c4c4",
+   "img": "https://i.scdn.co/image/ab67616d0000b2733f8b8919271b77776fdb09e8",
+   "sm": "https://i.scdn.co/image/ab67616d00001e023f8b8919271b77776fdb09e8",
+   "url": "https://open.spotify.com/album/2MwhKwYfaGXfCMNKJQr6VA"
+  },
+  "167": {
+   "color": "#10080d",
+   "edge": "#010006",
+   "img": "https://i.scdn.co/image/ab67616d0000b273e2b1de6eadee18a2022e1dd0",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02e2b1de6eadee18a2022e1dd0",
+   "url": "https://open.spotify.com/album/45YmvYK4hB4CgQgTMuNRm8"
+  },
+  "168": {
+   "color": "#c69d69",
+   "edge": "#d0b06d",
+   "img": "https://i.scdn.co/image/ab67616d0000b2730ddd7e736f870994f4707947",
+   "sm": "https://i.scdn.co/image/ab67616d00001e020ddd7e736f870994f4707947",
+   "url": "https://open.spotify.com/album/6DlSUW5gmq6Byc3osKDJ2p"
+  },
+  "169": {
+   "color": "#6c6b6c",
+   "edge": "#b0b0b0",
+   "img": "https://i.scdn.co/image/ab67616d0000b273f2107925b186dbf4b4578edb",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02f2107925b186dbf4b4578edb",
+   "url": "https://open.spotify.com/album/3IILMjMMnoN2sKzgesX8KV"
+  },
+  "17": {
+   "color": "#db3146",
+   "edge": "#ec233f",
+   "img": "https://i.scdn.co/image/ab67616d0000b273d9194aa18fa4c9362b47464f",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02d9194aa18fa4c9362b47464f",
+   "url": "https://open.spotify.com/album/20r762YmB5HeofjMCiPMLv"
+  },
+  "170": {
+   "color": "#973f36",
+   "edge": "#953c2c",
+   "img": "https://i.scdn.co/image/ab67616d0000b273f7d3ba2473d4452b83ba61c4",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02f7d3ba2473d4452b83ba61c4",
+   "url": "https://open.spotify.com/album/6fRqzJT070Kp9RWlSXmKcY"
+  },
+  "171": {
+   "color": "#353f32",
+   "edge": "#0c1515",
+   "img": "https://i.scdn.co/image/ab67616d0000b27320f51363b9e2cbd207f158ba",
+   "sm": "https://i.scdn.co/image/ab67616d00001e0220f51363b9e2cbd207f158ba",
+   "url": "https://open.spotify.com/album/23O4F21GDWiGd33tFN3ZgI"
+  },
+  "172": {
+   "color": "#757a6c",
+   "edge": "#7b8f8a",
+   "img": "https://i.scdn.co/image/ab67616d0000b2738453b853c2cc9c077828eefb",
+   "sm": "https://i.scdn.co/image/ab67616d00001e028453b853c2cc9c077828eefb",
+   "url": "https://open.spotify.com/album/0JwHz5SSvpYWuuCNbtYZoV"
+  },
+  "173": {
+   "color": "#e7dbad",
+   "edge": "#ede6b3",
+   "img": "https://i.scdn.co/image/ab67616d0000b273c4f52ef8782f0e8ede4c1aaf",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02c4f52ef8782f0e8ede4c1aaf",
+   "url": "https://open.spotify.com/album/7wOOA7l306K8HfBKfPoafr"
+  },
+  "174": {
+   "color": "#ad8d80",
+   "edge": "#e0cecb",
+   "img": "https://i.scdn.co/image/ab67616d0000b2736033eb0ca150f7d26d897581",
+   "sm": "https://i.scdn.co/image/ab67616d00001e026033eb0ca150f7d26d897581",
+   "url": "https://open.spotify.com/album/4oxdKcC9epGo9viy1j8fN7"
+  },
+  "175": {
+   "color": "#94707c",
+   "edge": "#815660",
+   "img": "https://i.scdn.co/image/ab67616d0000b2732171b967bef683ab0eaf12e9",
+   "sm": "https://i.scdn.co/image/ab67616d00001e022171b967bef683ab0eaf12e9",
+   "url": "https://open.spotify.com/album/0bLXUfNT34mna9aXq8ex68"
+  },
+  "176": {
+   "color": "#434652",
+   "edge": "#10182e",
+   "img": "https://i.scdn.co/image/ab67616d0000b2732e3d1de8b2f61a477ae1ed6c",
+   "sm": "https://i.scdn.co/image/ab67616d00001e022e3d1de8b2f61a477ae1ed6c",
+   "url": "https://open.spotify.com/album/0aFNb4RDk2hmKKLa0bzXNz"
+  },
+  "177": {
+   "color": "#a88e74",
+   "edge": "#d5bb9e",
+   "img": "https://i.scdn.co/image/ab67616d0000b273f20825485137abccd82b9665",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02f20825485137abccd82b9665",
+   "url": "https://open.spotify.com/album/4VykjLwkyfKMZVLrJJVrYh"
+  },
+  "178": {
+   "color": "#3f484d",
+   "edge": "#2f6e89",
+   "img": "https://i.scdn.co/image/ab67616d0000b27324f0c2f7b98deaf178f769f5",
+   "sm": "https://i.scdn.co/image/ab67616d00001e0224f0c2f7b98deaf178f769f5",
+   "url": "https://open.spotify.com/album/2P0TLZSGxpDmYdp16bI4hv"
+  },
+  "179": {
+   "color": "#7a6c68",
+   "edge": "#afa7a4",
+   "img": "https://i.scdn.co/image/ab67616d0000b273fde79b88e2a659c394c5ae30",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02fde79b88e2a659c394c5ae30",
+   "url": "https://open.spotify.com/album/7dRdaGSxgcBdJnrOviQRuB"
+  },
+  "18": {
+   "color": "#9d938b",
+   "edge": "#e6e3df",
+   "img": "https://i.scdn.co/image/ab67616d0000b2730cb0884829c5503b2e242541",
+   "sm": "https://i.scdn.co/image/ab67616d00001e020cb0884829c5503b2e242541",
+   "url": "https://open.spotify.com/album/6YabPKtZAjxwyWbuO9p4ZD"
+  },
+  "180": {
+   "color": "#cdcbcd",
+   "edge": "#f9f6f6",
+   "img": "https://i.scdn.co/image/ab67616d0000b273d97781dd24c1d9bbff9df244",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02d97781dd24c1d9bbff9df244",
+   "url": "https://open.spotify.com/album/2amHBpP8C0EUy6yBNy6nN6"
+  },
+  "181": {
+   "color": "#beb4ad",
+   "edge": "#fcfcfc",
+   "img": "https://i.scdn.co/image/ab67616d0000b273017ebe3583ccc27baf4b9eeb",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02017ebe3583ccc27baf4b9eeb",
+   "url": "https://open.spotify.com/album/1lPoRKSgZHQAYXxzBsOQ7v"
+  },
+  "182": {
+   "color": "#344752",
+   "edge": "#233741",
+   "img": "https://i.scdn.co/image/ab67616d0000b2736d6b57d4fb4ebea58c7ea97e",
+   "sm": "https://i.scdn.co/image/ab67616d00001e026d6b57d4fb4ebea58c7ea97e",
+   "url": "https://open.spotify.com/album/1HiG0ukRmFPN13EVcf98Jx"
+  },
+  "183": {
+   "color": "#967772",
+   "edge": "#9e8988",
+   "img": "https://i.scdn.co/image/ab67616d0000b273f6465d4b8cdd34ed4d7853e2",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02f6465d4b8cdd34ed4d7853e2",
+   "url": "https://open.spotify.com/album/4HTVABUq8amDUxBv3zJbX4"
+  },
+  "184": {
+   "color": "#5f5956",
+   "edge": "#5d5c58",
+   "img": "https://i.scdn.co/image/ab67616d0000b273ce023ce7dfdd5199bcdfd5a1",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02ce023ce7dfdd5199bcdfd5a1",
+   "url": "https://open.spotify.com/album/1FvdZ1oizXwF9bxogujoF0"
+  },
+  "185": {
+   "color": "#f8f5de",
+   "edge": "#f8f3d5",
+   "img": "https://i.scdn.co/image/ab67616d0000b27344934a06d21864415376f5f2",
+   "sm": "https://i.scdn.co/image/ab67616d00001e0244934a06d21864415376f5f2",
+   "url": "https://open.spotify.com/album/6OHri5qNxwCdVSdyCslspd"
+  },
+  "186": {
+   "color": "#9c9696",
+   "edge": "#8e7877",
+   "img": "https://i.scdn.co/image/ab67616d0000b273153d79816d853f2694b2cc70",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02153d79816d853f2694b2cc70",
+   "url": "https://open.spotify.com/album/30Perjew8HyGkdSmqguYyg"
+  },
+  "187": {
+   "color": "#3f3836",
+   "edge": "#5b4f48",
+   "img": "https://i.scdn.co/image/ab67616d0000b2737579fb3388d72153c49375e9",
+   "sm": "https://i.scdn.co/image/ab67616d00001e027579fb3388d72153c49375e9",
+   "url": "https://open.spotify.com/album/3AI5kAUjgNtZBwFRi6opDc"
+  },
+  "188": {
+   "color": "#0b0905",
+   "edge": "#000000",
+   "img": "https://i.scdn.co/image/ab67616d0000b2737762663eeab308df9d240cd0",
+   "sm": "https://i.scdn.co/image/ab67616d00001e027762663eeab308df9d240cd0",
+   "url": "https://open.spotify.com/album/6k1iylSzWOs7SgavxlJ8kt"
+  },
+  "189": {
+   "color": "#a4a2a0",
+   "edge": "#c7c2bf",
+   "img": "https://i.scdn.co/image/ab67616d0000b273f10a3124e2043c4238e92065",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02f10a3124e2043c4238e92065",
+   "url": "https://open.spotify.com/album/3tshnNFNhHrO6NUQ0BHw42"
+  },
+  "19": {
+   "color": "#939191",
+   "edge": "#a2a0a0",
+   "img": "https://i.scdn.co/image/ab67616d0000b273cdb645498cd3d8a2db4d05e1",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02cdb645498cd3d8a2db4d05e1",
+   "url": "https://open.spotify.com/album/7ycBtnsMtyVbbwTfJwRjSP"
+  },
+  "190": {
+   "color": "#387f94",
+   "edge": "#1f5767",
+   "img": "https://i.scdn.co/image/ab67616d0000b27374ecb94bc3e5d851a39a0334",
+   "sm": "https://i.scdn.co/image/ab67616d00001e0274ecb94bc3e5d851a39a0334",
+   "url": "https://open.spotify.com/album/5cT7ee1sy2oEbFalP4asS4"
+  },
+  "191": {
+   "color": "#cc9954",
+   "edge": "#d5a54f",
+   "img": "https://i.scdn.co/image/ab67616d0000b273b2229a8fdf377abaf3652624",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02b2229a8fdf377abaf3652624",
+   "url": "https://open.spotify.com/album/7rd4PorIOPjPTy7qdUeeCt"
+  },
+  "192": {
+   "color": "#cac1ab",
+   "edge": "#ccc2ac",
+   "img": "https://i.scdn.co/image/ab67616d0000b273a7ea08ab3914c5fb2084a8ac",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02a7ea08ab3914c5fb2084a8ac",
+   "url": "https://open.spotify.com/album/11oR0ZuqB3ucZwb5TGbZxb"
+  },
+  "193": {
+   "color": "#656d5c",
+   "edge": "#3c4236",
+   "img": "https://i.scdn.co/image/ab67616d0000b273a5af8963833cb8e7c88d16fc",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02a5af8963833cb8e7c88d16fc",
+   "url": "https://open.spotify.com/album/5hW8vgOySUKEglHdGmNALK"
+  },
+  "194": {
+   "color": "#8f8887",
+   "edge": "#c9c9c9",
+   "img": "https://i.scdn.co/image/ab67616d0000b273eb2087dcd1eb61f833bdedff",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02eb2087dcd1eb61f833bdedff",
+   "url": "https://open.spotify.com/album/3Us57CjssWnHjTUIXBuIeH"
+  },
+  "195": {
+   "color": "#413326",
+   "edge": "#000000",
+   "img": "https://i.scdn.co/image/ab67616d0000b273456d608be39a97751dd39e2d",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02456d608be39a97751dd39e2d",
+   "url": "https://open.spotify.com/album/6EcqWi6PA9CbvtulGbEsPN"
+  },
+  "196": {
+   "color": "#d3d4d6",
+   "edge": "#d8d5d5",
+   "img": "https://i.scdn.co/image/ab67616d0000b273b4375effb23372cc8cff5045",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02b4375effb23372cc8cff5045",
+   "url": "https://open.spotify.com/album/0Rzg7fqyWE39G6wKipxrns"
+  },
+  "197": {
+   "color": "#4a4a4b",
+   "edge": "#606061",
+   "img": "https://i.scdn.co/image/ab67616d0000b273608a63ad5b18e99da94a3f73",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02608a63ad5b18e99da94a3f73",
+   "url": "https://open.spotify.com/album/1aYdiJk6XKeHWGO3FzHHTr"
+  },
+  "198": {
+   "color": "#afa942",
+   "edge": "#b8bb58",
+   "img": "https://i.scdn.co/image/ab67616d0000b2739e2d3bc7ecb09e5124cd3f97",
+   "sm": "https://i.scdn.co/image/ab67616d00001e029e2d3bc7ecb09e5124cd3f97",
+   "url": "https://open.spotify.com/album/3eXETk1esvZPRluDCWH3GN"
+  },
+  "199": {
+   "color": "#9a6c64",
+   "edge": "#a35f52",
+   "img": "https://i.scdn.co/image/ab67616d0000b27390f9b2a0016f80531e1c087c",
+   "sm": "https://i.scdn.co/image/ab67616d00001e0290f9b2a0016f80531e1c087c",
+   "url": "https://open.spotify.com/album/7o14zVcXSRk7clV6QCEdOD"
+  },
+  "2": {
+   "color": "#878665",
+   "edge": "#9c8e62",
+   "img": "https://i.scdn.co/image/ab67616d0000b27350eb0c521d2d3b2f599bff04",
+   "sm": "https://i.scdn.co/image/ab67616d00001e0250eb0c521d2d3b2f599bff04",
+   "url": "https://open.spotify.com/album/2CNEkSE8TADXRT2AzcEt1b"
+  },
+  "20": {
+   "color": "#7c7d7d",
+   "edge": "#4e5960",
+   "img": "https://i.scdn.co/image/ab67616d0000b2736c7112082b63beefffe40151",
+   "sm": "https://i.scdn.co/image/ab67616d00001e026c7112082b63beefffe40151",
+   "url": "https://open.spotify.com/album/6GjwtEZcfenmOf6l18N7T7"
+  },
+  "200": {
+   "color": "#2f3938",
+   "edge": "#303b3a",
+   "img": "https://i.scdn.co/image/ab67616d0000b273ad27e16c5f844ea1ad6797cd",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02ad27e16c5f844ea1ad6797cd",
+   "url": "https://open.spotify.com/album/3JcNnjMVSKiNpqhErZarW0"
+  },
+  "201": {
+   "color": "#665848",
+   "edge": "#706b5c",
+   "img": "https://i.scdn.co/image/ab67616d0000b273f306af1dae08f81f9d6f1f9f",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02f306af1dae08f81f9d6f1f9f",
+   "url": "https://open.spotify.com/album/4v5x3Oo3UjQ9YmF3hRAip5"
+  },
+  "202": {
+   "color": "#8e8c9a",
+   "edge": "#98a1b2",
+   "img": "https://i.scdn.co/image/ab67616d0000b27361340a8868455be0d958fb39",
+   "sm": "https://i.scdn.co/image/ab67616d00001e0261340a8868455be0d958fb39",
+   "url": "https://open.spotify.com/album/0HMsmYvoT1h2x1C4di5faf"
+  },
+  "203": {
+   "color": "#485654",
+   "edge": "#365754",
+   "img": "https://i.scdn.co/image/ab67616d0000b273e369195caf5d169bf5e9eafc",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02e369195caf5d169bf5e9eafc",
+   "url": "https://open.spotify.com/album/5mwOo1zikswhmfHvtqVSXg"
+  },
+  "204": {
+   "color": "#995e80",
+   "edge": "#ac627b",
+   "img": "https://i.scdn.co/image/ab67616d0000b27326f7f19c7f0381e56156c94a",
+   "sm": "https://i.scdn.co/image/ab67616d00001e0226f7f19c7f0381e56156c94a",
+   "url": "https://open.spotify.com/album/4SZko61aMnmgvNhfhgTuD3"
+  },
+  "205": {
+   "color": "#bfc2b1",
+   "edge": "#c4cdc3",
+   "img": "https://i.scdn.co/image/ab67616d0000b273e7248738c2f7ce3b5584b15d",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02e7248738c2f7ce3b5584b15d",
+   "url": "https://open.spotify.com/album/44VxbAytHpVi3Rq8hRhild"
+  },
+  "206": {
+   "color": "#90582a",
+   "edge": "#a5652e",
+   "img": "https://i.scdn.co/image/ab67616d0000b273481e219b2d0a0218681ad612",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02481e219b2d0a0218681ad612",
+   "url": "https://open.spotify.com/album/2de6LD7eOW8zrlorbS28na"
+  },
+  "207": {
+   "color": "#723135",
+   "edge": "#5d2b33",
+   "img": "https://i.scdn.co/image/ab67616d0000b2730d9a30b55722073f883562b6",
+   "sm": "https://i.scdn.co/image/ab67616d00001e020d9a30b55722073f883562b6",
+   "url": "https://open.spotify.com/album/04ZCu8OHFUgbf9Ko0bOSZ2"
+  },
+  "208": {
+   "color": "#58524a",
+   "edge": "#525753",
+   "img": "https://i.scdn.co/image/ab67616d0000b27333ebdffaa447ff19ce9f24bb",
+   "sm": "https://i.scdn.co/image/ab67616d00001e0233ebdffaa447ff19ce9f24bb",
+   "url": "https://open.spotify.com/album/5BGzOpea6At0Nd7tYtYZOP"
+  },
+  "209": {
+   "color": "#836f92",
+   "edge": "#7b9d7e",
+   "img": "https://i.scdn.co/image/ab67616d0000b2738eba18f886ca46ae6f948c54",
+   "sm": "https://i.scdn.co/image/ab67616d00001e028eba18f886ca46ae6f948c54",
+   "url": "https://open.spotify.com/album/7AFsTiojVaB2I58oZ1tMRg"
+  },
+  "21": {
+   "color": "#bdbfbe",
+   "edge": "#9a9d9c",
+   "img": "https://i.scdn.co/image/ab67616d0000b2738c5b6f7dcdc5817dc5050b2a",
+   "sm": "https://i.scdn.co/image/ab67616d00001e028c5b6f7dcdc5817dc5050b2a",
+   "url": "https://open.spotify.com/album/43YIoHKSrEw2GJsWmhZIpu"
+  },
+  "210": {
+   "color": "#877856",
+   "edge": "#8e8f4b",
+   "img": "https://i.scdn.co/image/ab67616d0000b273f3dfc2e52ef3206e4f3e41f6",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02f3dfc2e52ef3206e4f3e41f6",
+   "url": "https://open.spotify.com/album/3RPMCDSd1yj37hlqbizmeT"
+  },
+  "211": {
+   "color": "#10202b",
+   "edge": "#00121e",
+   "img": "https://i.scdn.co/image/ab67616d0000b27327cc8b0ed297111f53009772",
+   "sm": "https://i.scdn.co/image/ab67616d00001e0227cc8b0ed297111f53009772",
+   "url": "https://open.spotify.com/album/5Dgqy4bBg09Rdw7CQM545s"
+  },
+  "212": {
+   "color": "#c90c62",
+   "edge": "#d40e68",
+   "img": "https://i.scdn.co/image/ab67616d0000b273f94461acebee60775ea22e77",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02f94461acebee60775ea22e77",
+   "url": "https://open.spotify.com/album/2EYVXfypcucR62WMKJl6Mr"
+  },
+  "213": {
+   "color": "#ab9271",
+   "edge": "#ac8d6c",
+   "img": "https://i.scdn.co/image/ab67616d0000b2731443bd487a471868735f050b",
+   "sm": "https://i.scdn.co/image/ab67616d00001e021443bd487a471868735f050b",
+   "url": "https://open.spotify.com/album/6B5favhKTShFTjRLsKIUfa"
+  },
+  "214": {
+   "color": "#7c5846",
+   "edge": "#9e664e",
+   "img": "https://i.scdn.co/image/ab67616d0000b27341be6d9cf0ec0067d095a072",
+   "sm": "https://i.scdn.co/image/ab67616d00001e0241be6d9cf0ec0067d095a072",
+   "url": "https://open.spotify.com/album/3ZGUBwDiY5HPOcWv4SBPQg"
+  },
+  "215": {
+   "color": "#816c51",
+   "edge": "#795540",
+   "img": "https://i.scdn.co/image/ab67616d0000b2732088112ea9cf2508ff950559",
+   "sm": "https://i.scdn.co/image/ab67616d00001e022088112ea9cf2508ff950559",
+   "url": "https://open.spotify.com/album/7rqgm1BnAZ8I4d6hukpkdg"
+  },
+  "216": {
+   "color": "#75604c",
+   "edge": "#6b6052",
+   "img": "https://i.scdn.co/image/ab67616d0000b2732f3552dc6f9e4e2748c5b8ba",
+   "sm": "https://i.scdn.co/image/ab67616d00001e022f3552dc6f9e4e2748c5b8ba",
+   "url": "https://open.spotify.com/album/5bmpvyP7UGqB4VuXmrJUMy"
+  },
+  "217": {
+   "color": "#949381",
+   "edge": "#91856c",
+   "img": "https://i.scdn.co/image/ab67616d0000b2737c8f18614002cc5542f6c7aa",
+   "sm": "https://i.scdn.co/image/ab67616d00001e027c8f18614002cc5542f6c7aa",
+   "url": "https://open.spotify.com/album/3LzKUdUTdJb6P7xGN6SotC"
+  },
+  "218": {
+   "color": "#b1461f",
+   "edge": "#c4461a",
+   "img": "https://i.scdn.co/image/ab67616d0000b2733ae63e3e2d9da8366e33fdab",
+   "sm": "https://i.scdn.co/image/ab67616d00001e023ae63e3e2d9da8366e33fdab",
+   "url": "https://open.spotify.com/album/5eg56dCpFn32neJak2vk0f"
+  },
+  "219": {
+   "color": "#53495d",
+   "edge": "#453a59",
+   "img": "https://i.scdn.co/image/ab67616d0000b27368e6ab59e09425da21acccb9",
+   "sm": "https://i.scdn.co/image/ab67616d00001e0268e6ab59e09425da21acccb9",
+   "url": "https://open.spotify.com/album/5QpSt1QtT7MaCKZNQE82fv"
+  },
+  "22": {
+   "color": "#b29a87",
+   "edge": "#c89e84",
+   "img": "https://i.scdn.co/image/ab67616d0000b27321abd86856294979ce64f891",
+   "sm": "https://i.scdn.co/image/ab67616d00001e0221abd86856294979ce64f891",
+   "url": "https://open.spotify.com/album/2IQzzV7DUGS2BqMYeEDkc4"
+  },
+  "220": {
+   "color": "#4f2f25",
+   "edge": "#3b1814",
+   "img": "https://i.scdn.co/image/ab67616d0000b2738d67b98f3afbcd35bf2c90bf",
+   "sm": "https://i.scdn.co/image/ab67616d00001e028d67b98f3afbcd35bf2c90bf",
+   "url": "https://open.spotify.com/album/3W2YH6i1ioXaS46nUkS7lB"
+  },
+  "221": {
+   "color": "#90a4a5",
+   "edge": "#81918f",
+   "img": "https://i.scdn.co/image/ab67616d0000b273ee4644e12bef70636167c6bd",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02ee4644e12bef70636167c6bd",
+   "url": "https://open.spotify.com/album/4LaRYkT4oy47wEuQgkLBul"
+  },
+  "222": {
+   "color": "#72857d",
+   "edge": "#7b7b61",
+   "img": "https://i.scdn.co/image/ab67616d0000b27391d080c66f2425c23c6eadf8",
+   "sm": "https://i.scdn.co/image/ab67616d00001e0291d080c66f2425c23c6eadf8",
+   "url": "https://open.spotify.com/album/6cuNyrSmRjBeekioLdLkvI"
+  },
+  "223": {
+   "color": "#8ea598",
+   "edge": "#647b6e",
+   "img": "https://i.scdn.co/image/ab67616d0000b27399581550ef9746ca582bb3cc",
+   "sm": "https://i.scdn.co/image/ab67616d00001e0299581550ef9746ca582bb3cc",
+   "url": "https://open.spotify.com/album/0xzaemKucrJpYhyl7TltAk"
+  },
+  "224": {
+   "color": "#41462b",
+   "edge": "#4c4643",
+   "img": "https://i.scdn.co/image/ab67616d0000b2732edac608e0f7779f0ab55c06",
+   "sm": "https://i.scdn.co/image/ab67616d00001e022edac608e0f7779f0ab55c06",
+   "url": "https://open.spotify.com/album/2VxwJ7h3SyfqPmuTz6yKcy"
+  },
+  "225": {
+   "color": "#a6957b",
+   "edge": "#cab596",
+   "img": "https://i.scdn.co/image/ab67616d0000b27327f0b3e25bfd979d8ae1d54b",
+   "sm": "https://i.scdn.co/image/ab67616d00001e0227f0b3e25bfd979d8ae1d54b",
+   "url": "https://open.spotify.com/album/0rPtXOMN42nsLDiShvGamv"
+  },
+  "226": {
+   "color": "#9da18d",
+   "edge": "#a87f61",
+   "img": "https://i.scdn.co/image/ab67616d0000b273fbcaf7402f38faac27610efc",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02fbcaf7402f38faac27610efc",
+   "url": "https://open.spotify.com/album/5iIWnMgvSM8uEBwXKsPcXM"
+  },
+  "227": {
+   "color": "#c0954b",
+   "edge": "#cc9843",
+   "img": "https://i.scdn.co/image/ab67616d0000b2738a22827b01e5d68d3736d58b",
+   "sm": "https://i.scdn.co/image/ab67616d00001e028a22827b01e5d68d3736d58b",
+   "url": "https://open.spotify.com/album/18tV6PLXYvVjsdOVk0S7M8"
+  },
+  "228": {
+   "color": "#b7afaa",
+   "edge": "#a7a7a7",
+   "img": "https://i.scdn.co/image/ab67616d0000b273ee3e86f9a12e311701f5fcda",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02ee3e86f9a12e311701f5fcda",
+   "url": "https://open.spotify.com/album/5F3GEttPPR58Gg15BKUsTd"
+  },
+  "229": {
+   "color": "#787266",
+   "edge": "#443f35",
+   "img": "https://i.scdn.co/image/ab67616d0000b2731cbe12ef2db07031c4d822c0",
+   "sm": "https://i.scdn.co/image/ab67616d00001e021cbe12ef2db07031c4d822c0",
+   "url": "https://open.spotify.com/album/3g5uyAp8sS8LnnCxh9y2em"
+  },
+  "23": {
+   "color": "#e7e5cc",
+   "edge": "#ffffff",
+   "img": "https://i.scdn.co/image/ab67616d0000b27398260c528e6eec9dd431c1d7",
+   "sm": "https://i.scdn.co/image/ab67616d00001e0298260c528e6eec9dd431c1d7",
+   "url": "https://open.spotify.com/album/4xwx0x7k6c5VuThz5qVqmV"
+  },
+  "230": {
+   "color": "#ca8184",
+   "edge": "#e78186",
+   "img": "https://i.scdn.co/image/ab67616d0000b2737b688587a6754481c53f6bb7",
+   "sm": "https://i.scdn.co/image/ab67616d00001e027b688587a6754481c53f6bb7",
+   "url": "https://open.spotify.com/album/48i37aZTC1prDr4EcpQeEa"
+  },
+  "231": {
+   "color": "#923546",
+   "edge": "#7a1b33",
+   "img": "https://i.scdn.co/image/ab67616d0000b27341790be98b0b04beed520b34",
+   "sm": "https://i.scdn.co/image/ab67616d00001e0241790be98b0b04beed520b34",
+   "url": "https://open.spotify.com/album/0qKA3aqubD47jfFVoPfsiy"
+  },
+  "232": {
+   "color": "#968282",
+   "edge": "#efcecf",
+   "img": "https://i.scdn.co/image/ab67616d0000b273a9a18f0b01663fdf745a7234",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02a9a18f0b01663fdf745a7234",
+   "url": "https://open.spotify.com/album/6NkgPYCMAzttRIKDpuJrFp"
+  },
+  "233": {
+   "color": "#c8c3c0",
+   "edge": "#f9f6f4",
+   "img": "https://i.scdn.co/image/ab67616d0000b27340602591730e7ee2ba04933d",
+   "sm": "https://i.scdn.co/image/ab67616d00001e0240602591730e7ee2ba04933d",
+   "url": "https://open.spotify.com/album/1pFUGy3ABpLRRE3oNMPbDb"
+  },
+  "234": {
+   "color": "#685662",
+   "edge": "#3a3f39",
+   "img": "https://i.scdn.co/image/ab67616d0000b273c199494ba9ea2b73e9208f91",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02c199494ba9ea2b73e9208f91",
+   "url": "https://open.spotify.com/album/7pGb2cOGVz6vLyaZaKOQ7D"
+  },
+  "235": {
+   "color": "#222222",
+   "edge": "#131313",
+   "img": "https://i.scdn.co/image/ab67616d0000b273db84e728d3237d517c40a1e5",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02db84e728d3237d517c40a1e5",
+   "url": "https://open.spotify.com/album/73pUIoNvoi8m51Vg97CAKX"
+  },
+  "236": {
+   "color": "#1b1d1c",
+   "edge": "#040604",
+   "img": "https://i.scdn.co/image/ab67616d0000b2731e81bff9807a9e629fce5ade",
+   "sm": "https://i.scdn.co/image/ab67616d00001e021e81bff9807a9e629fce5ade",
+   "url": "https://open.spotify.com/album/2noRn2Aes5aoNVsU6iWThc"
+  },
+  "237": {
+   "color": "#ba9776",
+   "edge": "#c79f81",
+   "img": "https://i.scdn.co/image/ab67616d0000b273bd6c73967aa419618f87fb5c",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02bd6c73967aa419618f87fb5c",
+   "url": "https://open.spotify.com/album/5aEtg4dxdBk4pj6SJ3hNsM"
+  },
+  "238": {
+   "color": "#202020",
+   "edge": "#020202",
+   "img": "https://i.scdn.co/image/ab67616d0000b2737cf7be893131178035b2a3cb",
+   "sm": "https://i.scdn.co/image/ab67616d00001e027cf7be893131178035b2a3cb",
+   "url": "https://open.spotify.com/album/0HHRIVjvBcnTepfeRVgS2f"
+  },
+  "239": {
+   "color": "#41241f",
+   "edge": "#270c0a",
+   "img": "https://i.scdn.co/image/ab67616d0000b27387ae0dea70411de33e75fb05",
+   "sm": "https://i.scdn.co/image/ab67616d00001e0287ae0dea70411de33e75fb05",
+   "url": "https://open.spotify.com/album/3AJ15ysr4Hz5p0N2tnNb1F"
+  },
+  "24": {
+   "color": "#796f68",
+   "edge": "#757271",
+   "img": "https://i.scdn.co/image/ab67616d0000b27334ef8f7d06cf2fc2146f420a",
+   "sm": "https://i.scdn.co/image/ab67616d00001e0234ef8f7d06cf2fc2146f420a",
+   "url": "https://open.spotify.com/album/6QaVfG1pHYl1z15ZxkvVDW"
+  },
+  "240": {
+   "color": "#2a2023",
+   "edge": "#0b0a0d",
+   "img": "https://i.scdn.co/image/ab67616d0000b2731b8cd64d555da3f0b6fbae99",
+   "sm": "https://i.scdn.co/image/ab67616d00001e021b8cd64d555da3f0b6fbae99",
+   "url": "https://open.spotify.com/album/3nTXqOEHr6AfTb1WSaB4Pm"
+  },
+  "241": {
+   "color": "#b66d57",
+   "edge": "#ce9065",
+   "img": "https://i.scdn.co/image/ab67616d0000b273af5beb00d940f5ede452d6b5",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02af5beb00d940f5ede452d6b5",
+   "url": "https://open.spotify.com/album/5mAPk4qeNqVLtNydaWbWlf"
+  },
+  "242": {
+   "color": "#bfaba8",
+   "edge": "#d9d8d7",
+   "img": "https://i.scdn.co/image/ab67616d0000b2735816a37263f88929907c2dbd",
+   "sm": "https://i.scdn.co/image/ab67616d00001e025816a37263f88929907c2dbd",
+   "url": "https://open.spotify.com/album/1jYzTZV1cQXE89zA9ZSUpE"
+  },
+  "243": {
+   "color": "#778081",
+   "edge": "#5b6365",
+   "img": "https://i.scdn.co/image/ab67616d0000b2731745b63f9866f75c76626a40",
+   "sm": "https://i.scdn.co/image/ab67616d00001e021745b63f9866f75c76626a40",
+   "url": "https://open.spotify.com/album/1Rad3I77vbl5L65DjbSIzJ"
+  },
+  "244": {
+   "color": "#c1c0be",
+   "edge": "#c3cbc9",
+   "img": "https://i.scdn.co/image/ab67616d0000b273346d77e155d854735410ed18",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02346d77e155d854735410ed18",
+   "url": "https://open.spotify.com/album/3WFTGIO6E3Xh4paEOBY9OU"
+  },
+  "245": {
+   "color": "#9b4140",
+   "edge": "#6b3f44",
+   "img": "https://i.scdn.co/image/ab67616d0000b273fe6211303e796f3d5b7a0e02",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02fe6211303e796f3d5b7a0e02",
+   "url": "https://open.spotify.com/album/5lEphbceIgaK1XxWeSrC9E"
+  },
+  "246": {
+   "color": "#40403b",
+   "edge": "#3a3c3c",
+   "img": "https://i.scdn.co/image/ab67616d0000b27372e7c3a80e177ea7275e3892",
+   "sm": "https://i.scdn.co/image/ab67616d00001e0272e7c3a80e177ea7275e3892",
+   "url": "https://open.spotify.com/album/0kjGkocJ92fxl3FSsDSQR7"
+  },
+  "247": {
+   "color": "#a1a097",
+   "edge": "#fdfcf0",
+   "img": "https://i.scdn.co/image/ab67616d0000b273ee65bbd54f993b5f01d5c511",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02ee65bbd54f993b5f01d5c511",
+   "url": "https://open.spotify.com/album/2PfGKHtqEX58bHtkQxJnWG"
+  },
+  "248": {
+   "color": "#56464f",
+   "edge": "#3d323b",
+   "img": "https://i.scdn.co/image/ab67616d0000b27308a1b1e0674086d3f1995e1b",
+   "sm": "https://i.scdn.co/image/ab67616d00001e0208a1b1e0674086d3f1995e1b",
+   "url": "https://open.spotify.com/album/5dN7F9DV0Qg1XRdIgW8rke"
+  },
+  "249": {
+   "color": "#b5725e",
+   "edge": "#e58968",
+   "img": "https://i.scdn.co/image/ab67616d0000b273350d160de3e3d3dc08af545d",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02350d160de3e3d3dc08af545d",
+   "url": "https://open.spotify.com/album/2MH37enG6IPvNK5QFLyKes"
+  },
+  "25": {
+   "color": "#615559",
+   "edge": "#20141a",
+   "img": "https://i.scdn.co/image/ab67616d0000b27308fe0c9b647742b06d3b9f87",
+   "sm": "https://i.scdn.co/image/ab67616d00001e0208fe0c9b647742b06d3b9f87",
+   "url": "https://open.spotify.com/album/12n11cgnpjXKLeqrnIERoS"
+  },
+  "250": {
+   "color": "#433a2d",
+   "edge": "#211d1e",
+   "img": "https://i.scdn.co/image/ab67616d0000b273ee89a285a9b6ec19328aa668",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02ee89a285a9b6ec19328aa668",
+   "url": "https://open.spotify.com/album/6TxgQwGrbG3XZLNPOEhg7E"
+  },
+  "251": {
+   "color": "#b8a787",
+   "edge": "#cab58d",
+   "img": "https://i.scdn.co/image/ab67616d0000b2733009007708ab5134936a58b3",
+   "sm": "https://i.scdn.co/image/ab67616d00001e023009007708ab5134936a58b3",
+   "url": "https://open.spotify.com/album/2ei2X6ghPnw7YRwQtAH075"
+  },
+  "252": {
+   "color": "#ceb376",
+   "edge": "#f3e85f",
+   "img": "https://i.scdn.co/image/ab67616d0000b273934f2515d6a4079ec4de04d2",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02934f2515d6a4079ec4de04d2",
+   "url": "https://open.spotify.com/album/1u2Qni8cVRptDTaA00fmBC"
+  },
+  "253": {
+   "color": "#66463b",
+   "edge": "#7d5442",
+   "img": "https://i.scdn.co/image/ab67616d0000b2738ea452b06164855e4d164235",
+   "sm": "https://i.scdn.co/image/ab67616d00001e028ea452b06164855e4d164235",
+   "url": "https://open.spotify.com/album/2Se4ZylF9NkFGD92yv1aZC"
+  },
+  "254": {
+   "color": "#4e3939",
+   "edge": "#261e3a",
+   "img": "https://i.scdn.co/image/ab67616d0000b273b170840d6fdbc754ba304058",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02b170840d6fdbc754ba304058",
+   "url": "https://open.spotify.com/album/5fmIolILp5NAtNYiRPjhzA"
+  },
+  "255": {
+   "color": "#645f54",
+   "edge": "#565247",
+   "img": "https://i.scdn.co/image/ab67616d0000b273c7f7596cd80cbd6436086f80",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02c7f7596cd80cbd6436086f80",
+   "url": "https://open.spotify.com/album/0o1uFxZ1VTviqvNaYkTJek"
+  },
+  "256": {
+   "color": "#765834",
+   "edge": "#956d3c",
+   "img": "https://i.scdn.co/image/ab67616d0000b27390b8a540137ee2a718a369f9",
+   "sm": "https://i.scdn.co/image/ab67616d00001e0290b8a540137ee2a718a369f9",
+   "url": "https://open.spotify.com/album/6hmmX5UP4rIvOpGSaPerV8"
+  },
+  "257": {
+   "color": "#aea8a3",
+   "edge": "#ffffff",
+   "img": "https://i.scdn.co/image/ab67616d0000b2737fad1327fda63bea0e059072",
+   "sm": "https://i.scdn.co/image/ab67616d00001e027fad1327fda63bea0e059072",
+   "url": "https://open.spotify.com/album/17CT6ru3CyDXAi6xVaSUzg"
+  },
+  "258": {
+   "color": "#748751",
+   "edge": "#788a58",
+   "img": "https://i.scdn.co/image/ab67616d0000b2730153ab9024b8545d6acdc999",
+   "sm": "https://i.scdn.co/image/ab67616d00001e020153ab9024b8545d6acdc999",
+   "url": "https://open.spotify.com/album/3gUlFM3azK6ZIkKz1zK7Nj"
+  },
+  "259": {
+   "color": "#35282f",
+   "edge": "#3a1b21",
+   "img": "https://i.scdn.co/image/ab67616d0000b273ecfff670e407b173c226b75c",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02ecfff670e407b173c226b75c",
+   "url": "https://open.spotify.com/album/6JltsW8Goc3cZQ0GOtTX2z"
+  },
+  "26": {
+   "color": "#c1c1c1",
+   "edge": "#f7f6f6",
+   "img": "https://i.scdn.co/image/ab67616d0000b2738b9cf42f267a8c162b9594b1",
+   "sm": "https://i.scdn.co/image/ab67616d00001e028b9cf42f267a8c162b9594b1",
+   "url": "https://open.spotify.com/album/0OeuSeP8wp8n8OuTqYb61C"
+  },
+  "260": {
+   "color": "#6e5565",
+   "edge": "#715670",
+   "img": "https://i.scdn.co/image/ab67616d0000b273be5221c8d3d3cbbf67d0c666",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02be5221c8d3d3cbbf67d0c666",
+   "url": "https://open.spotify.com/album/0TfUvdJAj5ggwaLihQQ5qs"
+  },
+  "261": {
+   "color": "#5c5856",
+   "edge": "#6a6564",
+   "img": "https://i.scdn.co/image/ab67616d0000b273d524bd8dd1ea53b9a0e1dd9e",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02d524bd8dd1ea53b9a0e1dd9e",
+   "url": "https://open.spotify.com/album/7CSP7J60QKIBCqOV64qILq"
+  },
+  "262": {
+   "color": "#645f59",
+   "edge": "#646059",
+   "img": "https://i.scdn.co/image/ab67616d0000b273a0bb93884823982d57cb2004",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02a0bb93884823982d57cb2004",
+   "url": "https://open.spotify.com/album/6NTrwu1XJ56jBPx7HMksbZ"
+  },
+  "263": {
+   "color": "#63767c",
+   "edge": "#4d585d",
+   "img": "https://i.scdn.co/image/ab67616d0000b273b2d694fef8605260c17fbad3",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02b2d694fef8605260c17fbad3",
+   "url": "https://open.spotify.com/album/0ufQrANIzCe5IYGwRIMb4k"
+  },
+  "264": {
+   "color": "#d6d9db",
+   "edge": "#ffffff",
+   "img": "https://i.scdn.co/image/ab67616d0000b273828e52cfb7bf22869349799e",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02828e52cfb7bf22869349799e",
+   "url": "https://open.spotify.com/album/0bCAjiUamIFqKJsekOYuRw"
+  },
+  "265": {
+   "color": "#809593",
+   "edge": "#8ea8a3",
+   "img": "https://i.scdn.co/image/ab67616d0000b273d6bece75d38e73fb78085b3b",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02d6bece75d38e73fb78085b3b",
+   "url": "https://open.spotify.com/album/0OHDiDMyxzWJfwtoeHNCf4"
+  },
+  "266": {
+   "color": "#d9e1e7",
+   "edge": "#f0f1f3",
+   "img": "https://i.scdn.co/image/ab67616d0000b273e3e3b64cea45265469d4cafa",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02e3e3b64cea45265469d4cafa",
+   "url": "https://open.spotify.com/album/0PT5m6hwPRrpBwIHVnvbFX"
+  },
+  "267": {
+   "color": "#726466",
+   "edge": "#3b2f32",
+   "img": "https://i.scdn.co/image/ab67616d0000b2732355a03528a6707c35365b1e",
+   "sm": "https://i.scdn.co/image/ab67616d00001e022355a03528a6707c35365b1e",
+   "url": "https://open.spotify.com/album/5viZ5HyYtV0wafK7DoXmgF"
+  },
+  "268": {
+   "color": "#521f34",
+   "edge": "#441f2c",
+   "img": "https://i.scdn.co/image/ab67616d0000b273f761183d5e7c7721c0daf87a",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02f761183d5e7c7721c0daf87a",
+   "url": "https://open.spotify.com/album/7ojNQckNp7Tj2BkLJCiiUL"
+  },
+  "269": {
+   "color": "#baabac",
+   "edge": "#e8e8ed",
+   "img": "https://i.scdn.co/image/ab67616d0000b2731dacfbc31cc873d132958af9",
+   "sm": "https://i.scdn.co/image/ab67616d00001e021dacfbc31cc873d132958af9",
+   "url": "https://open.spotify.com/album/7D2NdGvBHIavgLhmcwhluK"
+  },
+  "27": {
+   "color": "#71594a",
+   "edge": "#533d39",
+   "img": "https://i.scdn.co/image/ab67616d0000b2730f0b0557b1583e219357783c",
+   "sm": "https://i.scdn.co/image/ab67616d00001e020f0b0557b1583e219357783c",
+   "url": "https://open.spotify.com/album/7otEvlhYLzpqiaxq3dT4Lg"
+  },
+  "270": {
+   "color": "#5788a3",
+   "edge": "#158fbe",
+   "img": "https://i.scdn.co/image/ab67616d0000b2732e35d25eb7288830d5540484",
+   "sm": "https://i.scdn.co/image/ab67616d00001e022e35d25eb7288830d5540484",
+   "url": "https://open.spotify.com/album/7f6xPqyaolTiziKf5R5Z0c"
+  },
+  "271": {
+   "color": "#6f645e",
+   "edge": "#6c6059",
+   "img": "https://i.scdn.co/image/ab67616d0000b27321110eef2bacdfe409af6903",
+   "sm": "https://i.scdn.co/image/ab67616d00001e0221110eef2bacdfe409af6903",
+   "url": "https://open.spotify.com/album/5Q3xLiKnY4ShDuQda7qfg2"
+  },
+  "272": {
+   "color": "#111f1f",
+   "edge": "#101d1e",
+   "img": "https://i.scdn.co/image/ab67616d0000b2737195c4f5f2f4a8236748baaf",
+   "sm": "https://i.scdn.co/image/ab67616d00001e027195c4f5f2f4a8236748baaf",
+   "url": "https://open.spotify.com/album/0HHmJpwOXXRJu9HI9iQiEO"
+  },
+  "273": {
+   "color": "#bb3f26",
+   "edge": "#c9331e",
+   "img": "https://i.scdn.co/image/ab67616d0000b2730bc24b6400fb40a0a034e215",
+   "sm": "https://i.scdn.co/image/ab67616d00001e020bc24b6400fb40a0a034e215",
+   "url": "https://open.spotify.com/album/7LMOo068Ndv0wjTGUDtYqK"
+  },
+  "274": {
+   "color": "#464823",
+   "edge": "#3a3b1e",
+   "img": "https://i.scdn.co/image/ab67616d0000b2730412a1a5731436dcad75a770",
+   "sm": "https://i.scdn.co/image/ab67616d00001e020412a1a5731436dcad75a770",
+   "url": "https://open.spotify.com/album/02XyFDfvHfIwtqOC3o0PcK"
+  },
+  "275": {
+   "color": "#543125",
+   "edge": "#442b23",
+   "img": "https://i.scdn.co/image/ab67616d0000b273b68b90592e0bafebd0f1836e",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02b68b90592e0bafebd0f1836e",
+   "url": "https://open.spotify.com/album/688Kh9FEef2uaJOXFtOtXp"
+  },
+  "276": {
+   "color": "#a07863",
+   "edge": "#45352a",
+   "img": "https://i.scdn.co/image/ab67616d0000b2739293c743fa542094336c5e12",
+   "sm": "https://i.scdn.co/image/ab67616d00001e029293c743fa542094336c5e12",
+   "url": "https://open.spotify.com/album/35UJLpClj5EDrhpNIi4DFg"
+  },
+  "277": {
+   "color": "#937663",
+   "edge": "#675347",
+   "img": "https://i.scdn.co/image/ab67616d0000b27356ff19308ebeb48e2ba6094b",
+   "sm": "https://i.scdn.co/image/ab67616d00001e0256ff19308ebeb48e2ba6094b",
+   "url": "https://open.spotify.com/album/6TqRKHLjDu5QZuC8u5Woij"
+  },
+  "278": {
+   "color": "#a6866d",
+   "edge": "#958571",
+   "img": "https://i.scdn.co/image/ab67616d0000b2731aa47e71c4edfeaddb65cd54",
+   "sm": "https://i.scdn.co/image/ab67616d00001e021aa47e71c4edfeaddb65cd54",
+   "url": "https://open.spotify.com/album/0GqpoHJREPp0iuXK3HzrHk"
+  },
+  "279": {
+   "color": "#726467",
+   "edge": "#9c999b",
+   "img": "https://i.scdn.co/image/ab67616d0000b27336c5417732e53e23cb219246",
+   "sm": "https://i.scdn.co/image/ab67616d00001e0236c5417732e53e23cb219246",
+   "url": "https://open.spotify.com/album/1To7kv722A8SpZF789MZy7"
+  },
+  "28": {
+   "color": "#564d4e",
+   "edge": "#875454",
+   "img": "https://i.scdn.co/image/ab67616d0000b2732b3dc336a7a69293c25d9ade",
+   "sm": "https://i.scdn.co/image/ab67616d00001e022b3dc336a7a69293c25d9ade",
+   "url": "https://open.spotify.com/album/2lO9yuuIDgBpSJzxTh3ai8"
+  },
+  "280": {
+   "color": "#7f4838",
+   "edge": "#9b2724",
+   "img": "https://i.scdn.co/image/ab67616d0000b27329765de86d2978eec43d0b4e",
+   "sm": "https://i.scdn.co/image/ab67616d00001e0229765de86d2978eec43d0b4e",
+   "url": "https://open.spotify.com/album/3LtIWfN1EITld1LloQwl2O"
+  },
+  "281": {
+   "color": "#655a52",
+   "edge": "#473b34",
+   "img": "https://i.scdn.co/image/ab67616d0000b273b0eab1f14835fd46184ef69e",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02b0eab1f14835fd46184ef69e",
+   "url": "https://open.spotify.com/album/3EfpOFKjotrMQTFTnxrXaB"
+  },
+  "282": {
+   "color": "#5c7875",
+   "edge": "#5d7e7a",
+   "img": "https://i.scdn.co/image/ab67616d0000b273d4f8a582c0c3a3d67f395c6d",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02d4f8a582c0c3a3d67f395c6d",
+   "url": "https://open.spotify.com/album/3GmwKB1tgPZgXeRJZSm9WX"
+  },
+  "283": {
+   "color": "#555b70",
+   "edge": "#34578c",
+   "img": "https://i.scdn.co/image/ab67616d0000b273a1331447bd02b5c91c3ae726",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02a1331447bd02b5c91c3ae726",
+   "url": "https://open.spotify.com/album/7jPxUYCpfMdqzwW4qGLFBD"
+  },
+  "284": {
+   "color": "#b6b1b4",
+   "edge": "#ffffff",
+   "img": "https://i.scdn.co/image/ab67616d0000b2735b0e7f4396a021ace28ee393",
+   "sm": "https://i.scdn.co/image/ab67616d00001e025b0e7f4396a021ace28ee393",
+   "url": "https://open.spotify.com/album/40Wi0Ej08sw9B4URIOabOI"
+  },
+  "285": {
+   "color": "#6f6b69",
+   "edge": "#525350",
+   "img": "https://i.scdn.co/image/ab67616d0000b273ec6f447ace9a740d47b060bd",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02ec6f447ace9a740d47b060bd",
+   "url": "https://open.spotify.com/album/0NJYYhhvOATAkUipSJEBDb"
+  },
+  "286": {
+   "color": "#74686b",
+   "edge": "#6b6f78",
+   "img": "https://i.scdn.co/image/ab67616d0000b273a9249ebb15ca7a5b75f16a90",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02a9249ebb15ca7a5b75f16a90",
+   "url": "https://open.spotify.com/album/0fLhefnjlIV3pGNF9Wo8CD"
+  },
+  "287": {
+   "color": "#515859",
+   "edge": "#151c24",
+   "img": "https://i.scdn.co/image/ab67616d0000b273576fccf9a91d9f7c808b8abd",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02576fccf9a91d9f7c808b8abd",
+   "url": "https://open.spotify.com/album/0pkrqPjeq9K5KD0hFqAKNa"
+  },
+  "288": {
+   "color": "#22272a",
+   "edge": "#1a1b1c",
+   "img": "https://i.scdn.co/image/ab67616d0000b273b44ebe6e50148bca8bce584d",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02b44ebe6e50148bca8bce584d",
+   "url": "https://open.spotify.com/album/7ro1W6lc4tuTaRyA8rnVm1"
+  },
+  "289": {
+   "color": "#63575e",
+   "edge": "#444443",
+   "img": "https://i.scdn.co/image/ab67616d0000b273317d4752cf8ca5b9696b10cc",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02317d4752cf8ca5b9696b10cc",
+   "url": "https://open.spotify.com/album/2UiSBbAcLbEjibuhXwX9YJ"
+  },
+  "29": {
+   "color": "#fefefe",
+   "edge": "#ffffff",
+   "img": "https://i.scdn.co/image/ab67616d0000b2735078cc61b6523a4a1846365b",
+   "sm": "https://i.scdn.co/image/ab67616d00001e025078cc61b6523a4a1846365b",
+   "url": "https://open.spotify.com/album/2kgmS70ErVkjft03EC2DfH"
+  },
+  "290": {
+   "color": "#8c6e6a",
+   "edge": "#aa837a",
+   "img": "https://i.scdn.co/image/ab67616d0000b27315b62abc4b14254c4ad8621d",
+   "sm": "https://i.scdn.co/image/ab67616d00001e0215b62abc4b14254c4ad8621d",
+   "url": "https://open.spotify.com/album/11ScOUVhEgmsqSDhs7Ymt0"
+  },
+  "291": {
+   "color": "#b7afab",
+   "edge": "#c9c2bc",
+   "img": "https://i.scdn.co/image/ab67616d0000b2733718df75b57340c1947747e8",
+   "sm": "https://i.scdn.co/image/ab67616d00001e023718df75b57340c1947747e8",
+   "url": "https://open.spotify.com/album/283NWqNsCA9GwVHrJk59CG"
+  },
+  "292": {
+   "color": "#92836d",
+   "edge": "#73614c",
+   "img": "https://i.scdn.co/image/ab67616d0000b273145bae1bfc8e15ab5d252196",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02145bae1bfc8e15ab5d252196",
+   "url": "https://open.spotify.com/album/61mBoFyJYFvz1liCNwR6j7"
+  },
+  "293": {
+   "color": "#7b502d",
+   "edge": "#847d36",
+   "img": "https://i.scdn.co/image/ab67616d0000b273fbf772eed6abce36ddf9233c",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02fbf772eed6abce36ddf9233c",
+   "url": "https://open.spotify.com/album/57F44c0MTziVzHPEuJtH9A"
+  },
+  "294": {
+   "color": "#2a7c9d",
+   "edge": "#3587a4",
+   "img": "https://i.scdn.co/image/ab67616d0000b273345536847e60f622ee0eae96",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02345536847e60f622ee0eae96",
+   "url": "https://open.spotify.com/album/1xpGyKyV26uPstk1Elgp9Q"
+  },
+  "295": {
+   "color": "#262828",
+   "edge": "#0d0f0e",
+   "img": "https://i.scdn.co/image/ab67616d0000b2739b9b36b0e22870b9f542d937",
+   "sm": "https://i.scdn.co/image/ab67616d00001e029b9b36b0e22870b9f542d937",
+   "url": "https://open.spotify.com/album/4m2880jivSbbyEGAKfITCa"
+  },
+  "296": {
+   "color": "#231e20",
+   "edge": "#1b1515",
+   "img": "https://i.scdn.co/image/ab67616d0000b273db0caaa2b01471d6068053a8",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02db0caaa2b01471d6068053a8",
+   "url": "https://open.spotify.com/album/2QqocFdpBkxOBLcIRo6UuJ"
+  },
+  "297": {
+   "color": "#727375",
+   "edge": "#8e8e91",
+   "img": "https://i.scdn.co/image/ab67616d0000b2735f9ba54794c9fb8bfc466384",
+   "sm": "https://i.scdn.co/image/ab67616d00001e025f9ba54794c9fb8bfc466384",
+   "url": "https://open.spotify.com/album/2ikq6LspaBbUG2qyiV5qdx"
+  },
+  "298": {
+   "color": "#a39c8f",
+   "edge": "#f3f0ef",
+   "img": "https://i.scdn.co/image/ab67616d0000b27336572e6726714544f5bed456",
+   "sm": "https://i.scdn.co/image/ab67616d00001e0236572e6726714544f5bed456",
+   "url": "https://open.spotify.com/album/5d71Imt5CIb7LpQwDMQ093"
+  },
+  "299": {
+   "color": "#743127",
+   "edge": "#a33b32",
+   "img": "https://i.scdn.co/image/ab67616d0000b273bf373fb956297a3c0aa3a9a0",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02bf373fb956297a3c0aa3a9a0",
+   "url": "https://open.spotify.com/album/7njGz7ZeDXL6cH3VnflcQ2"
+  },
+  "3": {
+   "color": "#0f2c6a",
+   "edge": "#041f61",
+   "img": "https://i.scdn.co/image/ab67616d0000b273e79dc1438d650f426b5e99a7",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02e79dc1438d650f426b5e99a7",
+   "url": "https://open.spotify.com/album/1vz94WpXDVYIEGja8cjFNa"
+  },
+  "30": {
+   "color": "#bda244",
+   "edge": "#cdb725",
+   "img": "https://i.scdn.co/image/ab67616d0000b273c9adfbd773852e286faed040",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02c9adfbd773852e286faed040",
+   "url": "https://open.spotify.com/album/7rSZXXHHvIhF4yUFdaOCy9"
+  },
+  "300": {
+   "color": "#ae8883",
+   "edge": "#c79098",
+   "img": "https://i.scdn.co/image/ab67616d0000b273aaf012d56b8c72658da6c45f",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02aaf012d56b8c72658da6c45f",
+   "url": "https://open.spotify.com/album/4UMe0Ods7kygK6OISasZe9"
+  },
+  "301": {
+   "color": "#626466",
+   "edge": "#737174",
+   "img": "https://i.scdn.co/image/ab67616d0000b273802255bd535533c0e2ba5ad2",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02802255bd535533c0e2ba5ad2",
+   "url": "https://open.spotify.com/album/2xbTV0Awe4Qm5caUVuPbMr"
+  },
+  "302": {
+   "color": "#4b4c4d",
+   "edge": "#3c3e3f",
+   "img": "https://i.scdn.co/image/ab67616d0000b273026754d7481c0ea80d88c7a5",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02026754d7481c0ea80d88c7a5",
+   "url": "https://open.spotify.com/album/2wjrhhAibIUwC40oFMALtr"
+  },
+  "303": {
+   "color": "#5a4023",
+   "edge": "#3e2814",
+   "img": "https://i.scdn.co/image/ab67616d0000b2739e447b59bd3e2cbefaa31d91",
+   "sm": "https://i.scdn.co/image/ab67616d00001e029e447b59bd3e2cbefaa31d91",
+   "url": "https://open.spotify.com/album/4E1itnJOhTMRSATNaxh0Sq"
+  },
+  "304": {
+   "color": "#85644e",
+   "edge": "#4b3936",
+   "img": "https://i.scdn.co/image/ab67616d0000b273f64b9ea8a8a409c6af86134f",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02f64b9ea8a8a409c6af86134f",
+   "url": "https://open.spotify.com/album/6N8uPmDqbgXD3ztkCCfxoo"
+  },
+  "305": {
+   "color": "#585754",
+   "edge": "#3a3f43",
+   "img": "https://i.scdn.co/image/ab67616d0000b273f97963071ee7e63db15fcbc6",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02f97963071ee7e63db15fcbc6",
+   "url": "https://open.spotify.com/album/4aynXNvoBtUONO1n9MWael"
+  },
+  "306": {
+   "color": "#e3e2d0",
+   "edge": "#ecead7",
+   "img": "https://i.scdn.co/image/ab67616d0000b2735bba82fc0d047f6f23177767",
+   "sm": "https://i.scdn.co/image/ab67616d00001e025bba82fc0d047f6f23177767",
+   "url": "https://open.spotify.com/album/7hI0QCwcx9GB8MZK24IfTT"
+  },
+  "307": {
+   "color": "#5a6d77",
+   "edge": "#505a5f",
+   "img": "https://i.scdn.co/image/ab67616d0000b273efe9054001b265d7252f9b97",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02efe9054001b265d7252f9b97",
+   "url": "https://open.spotify.com/album/6QGm9AGR7l5YYQPb66FGdc"
+  },
+  "308": {
+   "color": "#8b897b",
+   "edge": "#c8c3b1",
+   "img": "https://i.scdn.co/image/ab67616d0000b273da85b0f131c23ccf6b631aad",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02da85b0f131c23ccf6b631aad",
+   "url": "https://open.spotify.com/album/74jn28Kr29iyh8eZXSvnwi"
+  },
+  "309": {
+   "color": "#b6b6b6",
+   "edge": "#f5f5f5",
+   "img": "https://i.scdn.co/image/ab67616d0000b2732a6822eba903a21913896ab1",
+   "sm": "https://i.scdn.co/image/ab67616d00001e022a6822eba903a21913896ab1",
+   "url": "https://open.spotify.com/album/0KBdfMTMxi0oD1oVqApTjr"
+  },
+  "31": {
+   "color": "#2a2b2c",
+   "edge": "#2c3030",
+   "img": "https://i.scdn.co/image/ab67616d0000b273387a29c90de3b2398c29c34f",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02387a29c90de3b2398c29c34f",
+   "url": "https://open.spotify.com/album/1weenld61qoidwYuZ1GESA"
+  },
+  "310": {
+   "color": "#a7b7ce",
+   "edge": "#aab8cb",
+   "img": "https://i.scdn.co/image/ab67616d0000b27321faee05f3c4d648d971f1b0",
+   "sm": "https://i.scdn.co/image/ab67616d00001e0221faee05f3c4d648d971f1b0",
+   "url": "https://open.spotify.com/album/4WXqZZ28geJSPtqLcCF56L"
+  },
+  "311": {
+   "color": "#b5b8b4",
+   "edge": "#b7c0c7",
+   "img": "https://i.scdn.co/image/ab67616d0000b2734a2a86e7c278ae6c70bbc744",
+   "sm": "https://i.scdn.co/image/ab67616d00001e024a2a86e7c278ae6c70bbc744",
+   "url": "https://open.spotify.com/album/3w5Hok05AFjCLy269xXM7e"
+  },
+  "312": {
+   "color": "#7b8384",
+   "edge": "#acac99",
+   "img": "https://i.scdn.co/image/ab67616d0000b2735fbf6306df238e6b7356ac03",
+   "sm": "https://i.scdn.co/image/ab67616d00001e025fbf6306df238e6b7356ac03",
+   "url": "https://open.spotify.com/album/3Yko2SxDk4hc6fncIBQlcM"
+  },
+  "313": {
+   "color": "#574d46",
+   "edge": "#55423a",
+   "img": "https://i.scdn.co/image/ab67616d0000b27309e4ac9a68d9ea5ef0ad9b05",
+   "sm": "https://i.scdn.co/image/ab67616d00001e0209e4ac9a68d9ea5ef0ad9b05",
+   "url": "https://open.spotify.com/album/0hBWhJEmVyNPG2Jq71CJXz"
+  },
+  "314": {
+   "color": "#393636",
+   "edge": "#473e39",
+   "img": "https://i.scdn.co/image/ab67616d0000b27398cd43a5e15ef95b67661cde",
+   "sm": "https://i.scdn.co/image/ab67616d00001e0298cd43a5e15ef95b67661cde",
+   "url": "https://open.spotify.com/album/5VT7ND2Rq0MhfqxkAzBNz3"
+  },
+  "315": {
+   "color": "#ccc9c3",
+   "edge": "#beb8af",
+   "img": "https://i.scdn.co/image/ab67616d0000b273b115d8632e69edce1a1da7d8",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02b115d8632e69edce1a1da7d8",
+   "url": "https://open.spotify.com/album/355bjCHzRJztCzaG5Za4gq"
+  },
+  "316": {
+   "color": "#d3afa0",
+   "edge": "#e1cec5",
+   "img": "https://i.scdn.co/image/ab67616d0000b273d0a2a6aae7d2578ba74553a9",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02d0a2a6aae7d2578ba74553a9",
+   "url": "https://open.spotify.com/album/2nSduHVT17MPQCehfMRPG6"
+  },
+  "317": {
+   "color": "#6e6265",
+   "edge": "#494347",
+   "img": "https://i.scdn.co/image/ab67616d0000b2736b917d120363bb90f578cf02",
+   "sm": "https://i.scdn.co/image/ab67616d00001e026b917d120363bb90f578cf02",
+   "url": "https://open.spotify.com/album/4LrLP7DM1KBj8r2Sc098JA"
+  },
+  "318": {
+   "color": "#a76851",
+   "edge": "#824533",
+   "img": "https://i.scdn.co/image/ab67616d0000b2732416d363e4220c21c5454efe",
+   "sm": "https://i.scdn.co/image/ab67616d00001e022416d363e4220c21c5454efe",
+   "url": "https://open.spotify.com/album/1uFp52Q9EXLNA6DTRYnpTj"
+  },
+  "319": {
+   "color": "#839f74",
+   "edge": "#81a184",
+   "img": "https://i.scdn.co/image/ab67616d0000b273cf1f6466a493eb73d6d9d280",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02cf1f6466a493eb73d6d9d280",
+   "url": "https://open.spotify.com/album/0um9FI6BLBldL5POP4D4Cw"
+  },
+  "32": {
+   "color": "#3e4e45",
+   "edge": "#303b35",
+   "img": "https://i.scdn.co/image/ab67616d0000b2738db37bc9a58543471bee78c5",
+   "sm": "https://i.scdn.co/image/ab67616d00001e028db37bc9a58543471bee78c5",
+   "url": "https://open.spotify.com/album/7dK54iZuOxXFarGhXwEXfF"
+  },
+  "320": {
+   "color": "#222d36",
+   "edge": "#031120",
+   "img": "https://i.scdn.co/image/ab67616d0000b27311743a38227b7e53ea5ea683",
+   "sm": "https://i.scdn.co/image/ab67616d00001e0211743a38227b7e53ea5ea683",
+   "url": "https://open.spotify.com/album/1qs5rB2gsrAWDLrUlyjFUD"
+  },
+  "321": {
+   "color": "#7b7267",
+   "edge": "#7d8587",
+   "img": "https://i.scdn.co/image/ab67616d0000b273879e9318cb9f4e05ee552ac9",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02879e9318cb9f4e05ee552ac9",
+   "url": "https://open.spotify.com/album/5XpEKORZ4y6OrCZSKsi46A"
+  },
+  "322": {
+   "color": "#40221f",
+   "edge": "#5c2d28",
+   "img": "https://i.scdn.co/image/ab67616d0000b273b26c34d79e4cdaa73672a0b1",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02b26c34d79e4cdaa73672a0b1",
+   "url": "https://open.spotify.com/album/3ekkFrfotMsEAKc5g71GHk"
+  },
+  "323": {
+   "color": "#5b514e",
+   "edge": "#4f4849",
+   "img": "https://i.scdn.co/image/ab67616d0000b27312ca1cd8c311b02dd1d2b144",
+   "sm": "https://i.scdn.co/image/ab67616d00001e0212ca1cd8c311b02dd1d2b144",
+   "url": "https://open.spotify.com/album/2UxN3UKyS3Z5r0Sra8A5RF"
+  },
+  "324": {
+   "color": "#efefef",
+   "edge": "#ffffff",
+   "img": "https://i.scdn.co/image/ab67616d0000b273de09e02aa7febf30b7c02d82",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02de09e02aa7febf30b7c02d82",
+   "url": "https://open.spotify.com/album/0RHX9XECH8IVI3LNgWDpmQ"
+  },
+  "325": {
+   "color": "#807575",
+   "edge": "#827b7e",
+   "img": "https://i.scdn.co/image/ab67616d0000b2739a482180e6a306229bff49dc",
+   "sm": "https://i.scdn.co/image/ab67616d00001e029a482180e6a306229bff49dc",
+   "url": "https://open.spotify.com/album/2UCWsnmZEVg9HhnMeKTsim"
+  },
+  "326": {
+   "color": "#5c5e60",
+   "edge": "#575a5b",
+   "img": "https://i.scdn.co/image/ab67616d0000b2733d5eebdf65ca2ccb308df87d",
+   "sm": "https://i.scdn.co/image/ab67616d00001e023d5eebdf65ca2ccb308df87d",
+   "url": "https://open.spotify.com/album/4JsSbaggaprB1AfDylXnxO"
+  },
+  "327": {
+   "color": "#e0b39c",
+   "edge": "#deab90",
+   "img": "https://i.scdn.co/image/ab67616d0000b273692c12f604e384578a70272f",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02692c12f604e384578a70272f",
+   "url": "https://open.spotify.com/album/6W3aTLI4B5UsPpWMvhT2W4"
+  },
+  "328": {
+   "color": "#a2a2a2",
+   "edge": "#b9b9b9",
+   "img": "https://i.scdn.co/image/ab67616d0000b273bd5bca5a45474d8dc1e26588",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02bd5bca5a45474d8dc1e26588",
+   "url": "https://open.spotify.com/album/1GXMNFfoHF4sN7lG8gZq1j"
+  },
+  "329": {
+   "color": "#59574b",
+   "edge": "#625c4c",
+   "img": "https://i.scdn.co/image/ab67616d0000b273c02294cf9b5ec88cd939a8a6",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02c02294cf9b5ec88cd939a8a6",
+   "url": "https://open.spotify.com/album/4tUVkNYSFrrEqqrxBQW9PN"
+  },
+  "33": {
+   "color": "#313e47",
+   "edge": "#14191e",
+   "img": "https://i.scdn.co/image/ab67616d0000b273dc65d5638a3de4a0bdf3c05f",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02dc65d5638a3de4a0bdf3c05f",
+   "url": "https://open.spotify.com/album/097eYvf9NKjFnv4xA9s2oV"
+  },
+  "330": {
+   "color": "#3d464c",
+   "edge": "#4a5157",
+   "img": "https://i.scdn.co/image/ab67616d0000b273bad7062c3fd2f2d037989694",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02bad7062c3fd2f2d037989694",
+   "url": "https://open.spotify.com/album/72qrnM4yUNMDDlWiqKc8iY"
+  },
+  "331": {
+   "color": "#a4837b",
+   "edge": "#c6a79a",
+   "img": "https://i.scdn.co/image/ab67616d0000b273744ce5f9db16330eb4027f26",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02744ce5f9db16330eb4027f26",
+   "url": "https://open.spotify.com/album/48AGkmM7iO4jrELRnNZGPV"
+  },
+  "332": {
+   "color": "#5a6160",
+   "edge": "#8d5774",
+   "img": "https://i.scdn.co/image/ab67616d0000b273e93d2246d92c8dd3e3edef7f",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02e93d2246d92c8dd3e3edef7f",
+   "url": "https://open.spotify.com/album/7GXP5OhYyPVLmcVfO9Iqin"
+  },
+  "333": {
+   "color": "#332f2a",
+   "edge": "#02050a",
+   "img": "https://i.scdn.co/image/ab67616d0000b27372641ed682401fc46c18ac12",
+   "sm": "https://i.scdn.co/image/ab67616d00001e0272641ed682401fc46c18ac12",
+   "url": "https://open.spotify.com/album/0sFuW4rH5mFZUjNKnckO3v"
+  },
+  "334": {
+   "color": "#744746",
+   "edge": "#7d5251",
+   "img": "https://i.scdn.co/image/ab67616d0000b273283cccda1ee115b8f44f1c8b",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02283cccda1ee115b8f44f1c8b",
+   "url": "https://open.spotify.com/album/1CHUXwuge9A7L2KiA3vnR6"
+  },
+  "335": {
+   "color": "#482b1a",
+   "edge": "#321e12",
+   "img": "https://i.scdn.co/image/ab67616d0000b273cd5c1c3ca27371ffdcdc5783",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02cd5c1c3ca27371ffdcdc5783",
+   "url": "https://open.spotify.com/album/6BOlD6UGUg45IsUXPSplkY"
+  },
+  "336": {
+   "color": "#3f4141",
+   "edge": "#31363c",
+   "img": "https://i.scdn.co/image/ab67616d0000b273c7972702cff224328b39f8a6",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02c7972702cff224328b39f8a6",
+   "url": "https://open.spotify.com/album/3JXODSjT9mUz2lIb4YIErw"
+  },
+  "337": {
+   "color": "#90877a",
+   "edge": "#bbaf99",
+   "img": "https://i.scdn.co/image/ab67616d0000b273a0a235ab3ed661554ab786a7",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02a0a235ab3ed661554ab786a7",
+   "url": "https://open.spotify.com/album/2KzCDxKpgLqBffHu1IZ7Kn"
+  },
+  "338": {
+   "color": "#c5c8ba",
+   "edge": "#ffffff",
+   "img": "https://i.scdn.co/image/ab67616d0000b27384d9788915697efd5cbf56f4",
+   "sm": "https://i.scdn.co/image/ab67616d00001e0284d9788915697efd5cbf56f4",
+   "url": "https://open.spotify.com/album/6uoeezh45SYEb8lcT8gDTY"
+  },
+  "339": {
+   "color": "#1a2225",
+   "edge": "#0b1315",
+   "img": "https://i.scdn.co/image/ab67616d0000b27371511473d9e34fcdc13d90ef",
+   "sm": "https://i.scdn.co/image/ab67616d00001e0271511473d9e34fcdc13d90ef",
+   "url": "https://open.spotify.com/album/4OD3LU6001esAtFshDX46M"
+  },
+  "34": {
+   "color": "#d2b483",
+   "edge": "#cba456",
+   "img": "https://i.scdn.co/image/ab67616d0000b273ea8ab1a548312b79ac955266",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02ea8ab1a548312b79ac955266",
+   "url": "https://open.spotify.com/album/5jgI8Eminx9MmLBontDWq8"
+  },
+  "340": {
+   "color": "#7c5b4f",
+   "edge": "#865644",
+   "img": "https://i.scdn.co/image/ab67616d0000b273733af86f8dea9692a3f59d29",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02733af86f8dea9692a3f59d29",
+   "url": "https://open.spotify.com/album/5IFOummNcGXY3qCBWRchqP"
+  },
+  "341": {
+   "color": "#cfb496",
+   "edge": "#d5d3c8",
+   "img": "https://i.scdn.co/image/ab67616d0000b2732d6d46ea0c000c11083f2158",
+   "sm": "https://i.scdn.co/image/ab67616d00001e022d6d46ea0c000c11083f2158",
+   "url": "https://open.spotify.com/album/3YDm8Vu6IOjjVdLNHlJtj0"
+  },
+  "342": {
+   "color": "#7d7e7e",
+   "edge": "#abacad",
+   "img": "https://i.scdn.co/image/ab67616d0000b273b9dd63a105a5afe5d58a783b",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02b9dd63a105a5afe5d58a783b",
+   "url": "https://open.spotify.com/album/4KYcffwC5HgjJLdpQU9SjC"
+  },
+  "343": {
+   "color": "#a8a29b",
+   "edge": "#e1e3da",
+   "img": "https://i.scdn.co/image/ab67616d0000b2730639133400fd25de423ed993",
+   "sm": "https://i.scdn.co/image/ab67616d00001e020639133400fd25de423ed993",
+   "url": "https://open.spotify.com/album/0UM9SydcBtsklCTFgGLvcT"
+  },
+  "344": {
+   "color": "#7b6d7d",
+   "edge": "#978f97",
+   "img": "https://i.scdn.co/image/ab67616d0000b273c791c7423d7b3b9f02fb093a",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02c791c7423d7b3b9f02fb093a",
+   "url": "https://open.spotify.com/album/7a341nZsSfwyBsq1tMPETz"
+  },
+  "345": {
+   "color": "#4c382f",
+   "edge": "#130d10",
+   "img": "https://i.scdn.co/image/ab67616d0000b27342385a90dcc8800541937e76",
+   "sm": "https://i.scdn.co/image/ab67616d00001e0242385a90dcc8800541937e76",
+   "url": "https://open.spotify.com/album/1rmhti8uHw21LnaWMQy608"
+  },
+  "346": {
+   "color": "#1d2426",
+   "edge": "#161d1f",
+   "img": "https://i.scdn.co/image/ab67616d0000b2734ae1c4c5c45aabe565499163",
+   "sm": "https://i.scdn.co/image/ab67616d00001e024ae1c4c5c45aabe565499163",
+   "url": "https://open.spotify.com/album/78bpIziExqiI9qztvNFlQu"
+  },
+  "347": {
+   "color": "#313436",
+   "edge": "#3a5754",
+   "img": "https://i.scdn.co/image/ab67616d0000b27384b6abc19fb31fb382378bbc",
+   "sm": "https://i.scdn.co/image/ab67616d00001e0284b6abc19fb31fb382378bbc",
+   "url": "https://open.spotify.com/album/3k8xoyOXkGgZxUKgpmxz4P"
+  },
+  "348": {
+   "color": "#7f5848",
+   "edge": "#8c624f",
+   "img": "https://i.scdn.co/image/ab67616d0000b273e44e45c473ed851a9c3da07e",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02e44e45c473ed851a9c3da07e",
+   "url": "https://open.spotify.com/album/4MvnpOua97k2qtkvNIZYaA"
+  },
+  "349": {
+   "color": "#936651",
+   "edge": "#a97b64",
+   "img": "https://i.scdn.co/image/ab67616d0000b27336f68306b0c5babcd4235e45",
+   "sm": "https://i.scdn.co/image/ab67616d00001e0236f68306b0c5babcd4235e45",
+   "url": "https://open.spotify.com/album/0kT4F2mSpvTk3stwiaEStp"
+  },
+  "35": {
+   "color": "#433d26",
+   "edge": "#443b23",
+   "img": "https://i.scdn.co/image/ab67616d0000b2736033ede9f7ac45193e63b479",
+   "sm": "https://i.scdn.co/image/ab67616d00001e026033ede9f7ac45193e63b479",
+   "url": "https://open.spotify.com/album/1tz56fpDq8Smnksv0ABmCP"
+  },
+  "350": {
+   "color": "#574a48",
+   "edge": "#281016",
+   "img": "https://i.scdn.co/image/ab67616d0000b27317b2abaa44b6380506ad922c",
+   "sm": "https://i.scdn.co/image/ab67616d00001e0217b2abaa44b6380506ad922c",
+   "url": "https://open.spotify.com/album/7n0bcoRDylRw5PUKn2PlRJ"
+  },
+  "351": {
+   "color": "#132632",
+   "edge": "#0f222e",
+   "img": "https://i.scdn.co/image/ab67616d0000b273707a76900ebe2c7f5fad3615",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02707a76900ebe2c7f5fad3615",
+   "url": "https://open.spotify.com/album/6gKMWnGptVs6yT2MgCxw29"
+  },
+  "352": {
+   "color": "#6a687c",
+   "edge": "#6c6880",
+   "img": "https://i.scdn.co/image/ab67616d0000b2739bef45ee387f274ea3198c55",
+   "sm": "https://i.scdn.co/image/ab67616d00001e029bef45ee387f274ea3198c55",
+   "url": "https://open.spotify.com/album/0vE6mttRTBXRe9rKghyr1l"
+  },
+  "353": {
+   "color": "#584442",
+   "edge": "#383e3f",
+   "img": "https://i.scdn.co/image/ab67616d0000b273f725bc7907dcf15aa2c6e7b7",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02f725bc7907dcf15aa2c6e7b7",
+   "url": "https://open.spotify.com/album/4tJPWT4r4FSKwy784Qs1Fq"
+  },
+  "354": {
+   "color": "#bbb7a6",
+   "edge": "#b9b5a9",
+   "img": "https://i.scdn.co/image/ab67616d0000b273fd78a98986b1ec68f3010543",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02fd78a98986b1ec68f3010543",
+   "url": "https://open.spotify.com/album/6O0hDvYYCjEoOzJdXkiaXa"
+  },
+  "355": {
+   "color": "#60444a",
+   "edge": "#74595f",
+   "img": "https://i.scdn.co/image/ab67616d0000b273975ae67d8fb422586b8e2f83",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02975ae67d8fb422586b8e2f83",
+   "url": "https://open.spotify.com/album/4ZLy3U2q17Yjw7jkjXPJQj"
+  },
+  "356": {
+   "color": "#5d392b",
+   "edge": "#181d1b",
+   "img": "https://i.scdn.co/image/ab67616d0000b273b09b3db47d5bdca19e0e9db8",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02b09b3db47d5bdca19e0e9db8",
+   "url": "https://open.spotify.com/album/1yBoaVrgcup2hX2DCYUajs"
+  },
+  "357": {
+   "color": "#687067",
+   "edge": "#76756c",
+   "img": "https://i.scdn.co/image/ab67616d0000b273d4d4cd6954bd161fd3a8b4a5",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02d4d4cd6954bd161fd3a8b4a5",
+   "url": "https://open.spotify.com/album/51CvLH7MxsLuFgTwVvzApx"
+  },
+  "358": {
+   "color": "#9d9e9e",
+   "edge": "#929494",
+   "img": "https://i.scdn.co/image/ab67616d0000b273b690940b6544fb39bf3653d2",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02b690940b6544fb39bf3653d2",
+   "url": "https://open.spotify.com/album/5iYYQwB0oH9FVyVlaOXZdr"
+  },
+  "359": {
+   "color": "#dd999c",
+   "edge": "#e7bfc1",
+   "img": "https://i.scdn.co/image/ab67616d0000b273471e287a6c0dd5e063059c55",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02471e287a6c0dd5e063059c55",
+   "url": "https://open.spotify.com/album/3mtVgumHx6y9I2UvW4lUd5"
+  },
+  "36": {
+   "color": "#7d6e61",
+   "edge": "#9b7e65",
+   "img": "https://i.scdn.co/image/ab67616d0000b2732b74bf21c7e4f56758610949",
+   "sm": "https://i.scdn.co/image/ab67616d00001e022b74bf21c7e4f56758610949",
+   "url": "https://open.spotify.com/album/2ZytN2cY4Zjrr9ukb2rqTP"
+  },
+  "360": {
+   "color": "#917a64",
+   "edge": "#a89688",
+   "img": "https://i.scdn.co/image/ab67616d0000b273bb3a96081f36cbe60814b5ef",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02bb3a96081f36cbe60814b5ef",
+   "url": "https://open.spotify.com/album/3Wqa5okQnEdBdDufivaagT"
+  },
+  "361": {
+   "color": "#b3b0ad",
+   "edge": "#cdcbc8",
+   "img": "https://i.scdn.co/image/ab67616d0000b2733e03908e972480601f9b38f3",
+   "sm": "https://i.scdn.co/image/ab67616d00001e023e03908e972480601f9b38f3",
+   "url": "https://open.spotify.com/album/6DYr5hX4WcZj4TemWXVzgt"
+  },
+  "362": {
+   "color": "#776356",
+   "edge": "#907252",
+   "img": "https://i.scdn.co/image/ab67616d0000b273102bebc4807fc0952a754d0f",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02102bebc4807fc0952a754d0f",
+   "url": "https://open.spotify.com/album/1B4oPgG5ljWTRxsKcTHAYn"
+  },
+  "363": {
+   "color": "#555a50",
+   "edge": "#2d3833",
+   "img": "https://i.scdn.co/image/ab67616d0000b273777c5fdae315d921a3784f21",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02777c5fdae315d921a3784f21",
+   "url": "https://open.spotify.com/album/4q1HNSka8CzuLvC8ydcsD2"
+  },
+  "364": {
+   "color": "#9c6d65",
+   "edge": "#a67b6f",
+   "img": "https://i.scdn.co/image/ab67616d0000b27373b7ae45ced6901ebcf30e94",
+   "sm": "https://i.scdn.co/image/ab67616d00001e0273b7ae45ced6901ebcf30e94",
+   "url": "https://open.spotify.com/album/1zcBZh5ae9ycAtIV2Kh6Ho"
+  },
+  "365": {
+   "color": "#959392",
+   "edge": "#cfcfcf",
+   "img": "https://i.scdn.co/image/ab67616d0000b2733e3bb917af94bd82074c5d47",
+   "sm": "https://i.scdn.co/image/ab67616d00001e023e3bb917af94bd82074c5d47",
+   "url": "https://open.spotify.com/album/19bQiwEKhXUBJWY6oV3KZk"
+  },
+  "366": {
+   "color": "#1b1519",
+   "edge": "#030102",
+   "img": "https://i.scdn.co/image/ab67616d0000b273763da84add664535b418ffb7",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02763da84add664535b418ffb7",
+   "url": "https://open.spotify.com/album/4ldiyfqRvKiIasHHuDftuP"
+  },
+  "367": {
+   "color": "#ececec",
+   "edge": "#fdfdfd",
+   "img": "https://i.scdn.co/image/ab67616d0000b2732090f4f6cc406e6d3c306733",
+   "sm": "https://i.scdn.co/image/ab67616d00001e022090f4f6cc406e6d3c306733",
+   "url": "https://open.spotify.com/album/0ptlfJfwGTy0Yvrk14JK1I"
+  },
+  "368": {
+   "color": "#9fa697",
+   "edge": "#969d8f",
+   "img": "https://i.scdn.co/image/ab67616d0000b2736c6610322fc60bfb41481273",
+   "sm": "https://i.scdn.co/image/ab67616d00001e026c6610322fc60bfb41481273",
+   "url": "https://open.spotify.com/album/7j7lsExGJtBHLgDYzjclwk"
+  },
+  "369": {
+   "color": "#493b3d",
+   "edge": "#2e2329",
+   "img": "https://i.scdn.co/image/ab67616d0000b2733789f564b75140c1fd2228cc",
+   "sm": "https://i.scdn.co/image/ab67616d00001e023789f564b75140c1fd2228cc",
+   "url": "https://open.spotify.com/album/1cCAb1vN8uUsdfEylVmTLs"
+  },
+  "37": {
+   "color": "#d6d5d4",
+   "edge": "#f4f3f1",
+   "img": "https://i.scdn.co/image/ab67616d0000b2739710731c9d7baec635f1bab1",
+   "sm": "https://i.scdn.co/image/ab67616d00001e029710731c9d7baec635f1bab1",
+   "url": "https://open.spotify.com/album/2V5rhszUpCudPcb01zevOt"
+  },
+  "370": {
+   "color": "#78777a",
+   "edge": "#b0aeb2",
+   "img": "https://i.scdn.co/image/ab67616d0000b2732d1dcd542a31bb7c751cff28",
+   "sm": "https://i.scdn.co/image/ab67616d00001e022d1dcd542a31bb7c751cff28",
+   "url": "https://open.spotify.com/album/5qyUw6x9fjZPoQHUwuDu39"
+  },
+  "371": {
+   "color": "#77836d",
+   "edge": "#4e7d6e",
+   "img": "https://i.scdn.co/image/ab67616d0000b27329a91f82f1fb735d30b0316e",
+   "sm": "https://i.scdn.co/image/ab67616d00001e0229a91f82f1fb735d30b0316e",
+   "url": "https://open.spotify.com/album/6I2JnGSREqEgFPnSXkFxlW"
+  },
+  "372": {
+   "color": "#a48964",
+   "edge": "#b7a685",
+   "img": "https://i.scdn.co/image/ab67616d0000b273b6bd5786c0a512ec463f3cb7",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02b6bd5786c0a512ec463f3cb7",
+   "url": "https://open.spotify.com/album/2rogKfOpmCFuqNhtGKf2dX"
+  },
+  "373": {
+   "color": "#645841",
+   "edge": "#b6a37f",
+   "img": "https://i.scdn.co/image/ab67616d0000b2736c3db7e63a6f392a678635ba",
+   "sm": "https://i.scdn.co/image/ab67616d00001e026c3db7e63a6f392a678635ba",
+   "url": "https://open.spotify.com/album/71rxIr6MJYUzDG9ge6Jq3J"
+  },
+  "374": {
+   "color": "#8c3624",
+   "edge": "#a8412b",
+   "img": "https://i.scdn.co/image/ab67616d0000b27312549da864353c084cf0faa6",
+   "sm": "https://i.scdn.co/image/ab67616d00001e0212549da864353c084cf0faa6",
+   "url": "https://open.spotify.com/album/2IWaNq5o4tG1w6yxve5BMU"
+  },
+  "375": {
+   "color": "#aea59a",
+   "edge": "#b0ada7",
+   "img": "https://i.scdn.co/image/ab67616d0000b273db89b08034de626ebee6823d",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02db89b08034de626ebee6823d",
+   "url": "https://open.spotify.com/album/4uG8q3GPuWHQlRbswMIRS6"
+  },
+  "376": {
+   "color": "#a59c75",
+   "edge": "#adb28a",
+   "img": "https://i.scdn.co/image/ab67616d0000b273bc1e41eed3ddbdfff6f2d74b",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02bc1e41eed3ddbdfff6f2d74b",
+   "url": "https://open.spotify.com/album/17q5eeNk3HAjX1gzQnkTX7"
+  },
+  "377": {
+   "color": "#614636",
+   "edge": "#493a2e",
+   "img": "https://i.scdn.co/image/ab67616d0000b27368a3c69afbca8014ed4a80cd",
+   "sm": "https://i.scdn.co/image/ab67616d00001e0268a3c69afbca8014ed4a80cd",
+   "url": "https://open.spotify.com/album/0EabZMx74C2wyXhvMMO1eI"
+  },
+  "378": {
+   "color": "#7f6750",
+   "edge": "#9f947b",
+   "img": "https://i.scdn.co/image/ab67616d0000b2730c653d22500b21d83c6e2b82",
+   "sm": "https://i.scdn.co/image/ab67616d00001e020c653d22500b21d83c6e2b82",
+   "url": "https://open.spotify.com/album/5nK0vU32lSmcGrglfcOfg8"
+  },
+  "379": {
+   "color": "#271f1f",
+   "edge": "#110d0f",
+   "img": "https://i.scdn.co/image/ab67616d0000b27372833c1ae3343cbfb4617073",
+   "sm": "https://i.scdn.co/image/ab67616d00001e0272833c1ae3343cbfb4617073",
+   "url": "https://open.spotify.com/album/2xg7iIKoSqaDNpDbJnyCjY"
+  },
+  "38": {
+   "color": "#8b7354",
+   "edge": "#a4885d",
+   "img": "https://i.scdn.co/image/ab67616d0000b2738ca88d5178d1ac6f679f144f",
+   "sm": "https://i.scdn.co/image/ab67616d00001e028ca88d5178d1ac6f679f144f",
+   "url": "https://open.spotify.com/album/4NP1rhnsPdYpnyJP0p0k0L"
+  },
+  "380": {
+   "color": "#978276",
+   "edge": "#7f7767",
+   "img": "https://i.scdn.co/image/ab67616d0000b27394c40056445bf020b2a0e117",
+   "sm": "https://i.scdn.co/image/ab67616d00001e0294c40056445bf020b2a0e117",
+   "url": "https://open.spotify.com/album/4Z8nWz3dGybOP7lhMZpcOo"
+  },
+  "381": {
+   "color": "#6f6661",
+   "edge": "#474a4b",
+   "img": "https://i.scdn.co/image/ab67616d0000b273ed9531fd3add18804cd6d7c1",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02ed9531fd3add18804cd6d7c1",
+   "url": "https://open.spotify.com/album/3THuBNp86ScbTXwpTmAbdw"
+  },
+  "382": {
+   "color": "#5b485d",
+   "edge": "#5c4a5d",
+   "img": "https://i.scdn.co/image/ab67616d0000b2739e1cfc756886ac782e363d79",
+   "sm": "https://i.scdn.co/image/ab67616d00001e029e1cfc756886ac782e363d79",
+   "url": "https://open.spotify.com/album/79dL7FLiJFOO0EoehUHQBv"
+  },
+  "383": {
+   "color": "#908f8e",
+   "edge": "#6b6a69",
+   "img": "https://i.scdn.co/image/ab67616d0000b2732fcb0a3c7a66e516b11cd26e",
+   "sm": "https://i.scdn.co/image/ab67616d00001e022fcb0a3c7a66e516b11cd26e",
+   "url": "https://open.spotify.com/album/49MNmJhZQewjt06rpwp6QR"
+  },
+  "384": {
+   "color": "#754538",
+   "edge": "#513830",
+   "img": "https://i.scdn.co/image/ab67616d0000b273c53ffde2006f3c42a19fe247",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02c53ffde2006f3c42a19fe247",
+   "url": "https://open.spotify.com/album/6o0u4pbxrUai7aPkizuzCp"
+  },
+  "385": {
+   "color": "#72646c",
+   "edge": "#d3d3d3",
+   "img": "https://i.scdn.co/image/ab67616d0000b2739fa8d0e800691182a9d2d60e",
+   "sm": "https://i.scdn.co/image/ab67616d00001e029fa8d0e800691182a9d2d60e",
+   "url": "https://open.spotify.com/album/3SBh2kzao9z3gLCzOV45ho"
+  },
+  "386": {
+   "color": "#362f2a",
+   "edge": "#3b352b",
+   "img": "https://i.scdn.co/image/ab67616d0000b27383bb78285449998bb974da45",
+   "sm": "https://i.scdn.co/image/ab67616d00001e0283bb78285449998bb974da45",
+   "url": "https://open.spotify.com/album/5fMlysqhFE0itGn4KezMBW"
+  },
+  "387": {
+   "color": "#6e4b32",
+   "edge": "#3d3727",
+   "img": "https://i.scdn.co/image/ab67616d0000b273de3c04b5fc750b68899b20a9",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02de3c04b5fc750b68899b20a9",
+   "url": "https://open.spotify.com/album/5vkqYmiPBYLaalcmjujWxK"
+  },
+  "388": {
+   "color": "#251b19",
+   "edge": "#020202",
+   "img": "https://i.scdn.co/image/ab67616d0000b273ee5fcff519d1098aa5de990d",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02ee5fcff519d1098aa5de990d",
+   "url": "https://open.spotify.com/album/0k5C3Z7w7uQpyGFQEzl7yB"
+  },
+  "389": {
+   "color": "#2a231c",
+   "edge": "#100f0d",
+   "img": "https://i.scdn.co/image/ab67616d0000b273768bc8d9f078db929dfcfbd1",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02768bc8d9f078db929dfcfbd1",
+   "url": "https://open.spotify.com/album/43iBTEWECK7hSnE0p6GgNo"
+  },
+  "39": {
+   "color": "#804a4f",
+   "edge": "#684c59",
+   "img": "https://i.scdn.co/image/ab67616d0000b273e49a405217bda217816f7bf5",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02e49a405217bda217816f7bf5",
+   "url": "https://open.spotify.com/album/1JvXxLsm0PxlGH4LXzqMGq"
+  },
+  "390": {
+   "color": "#a69d94",
+   "edge": "#fdfdfd",
+   "img": "https://i.scdn.co/image/ab67616d0000b2738aa545a0ea869940cce358b5",
+   "sm": "https://i.scdn.co/image/ab67616d00001e028aa545a0ea869940cce358b5",
+   "url": "https://open.spotify.com/album/50j4Wm1b9hLpSpPIA39Vp9"
+  },
+  "391": {
+   "color": "#63534f",
+   "edge": "#303b44",
+   "img": "https://i.scdn.co/image/ab67616d0000b2736328db97e5c90e1acafff897",
+   "sm": "https://i.scdn.co/image/ab67616d00001e026328db97e5c90e1acafff897",
+   "url": "https://open.spotify.com/album/2QFua4q4idl0jgRavneYZ9"
+  },
+  "392": {
+   "color": "#514a22",
+   "edge": "#453e16",
+   "img": "https://i.scdn.co/image/ab67616d0000b27395ecc72ccdb16e981050b27b",
+   "sm": "https://i.scdn.co/image/ab67616d00001e0295ecc72ccdb16e981050b27b",
+   "url": "https://open.spotify.com/album/1D5mZ0kjmkAFz0Vyqk7ExX"
+  },
+  "393": {
+   "color": "#9e9fa0",
+   "edge": "#a0afb7",
+   "img": "https://i.scdn.co/image/ab67616d0000b273dc2bacae1dca83d26e2b1949",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02dc2bacae1dca83d26e2b1949",
+   "url": "https://open.spotify.com/album/1o59UpKw81iHR0HPiSkJR0"
+  },
+  "394": {
+   "color": "#b1b1b1",
+   "edge": "#777777",
+   "img": "https://i.scdn.co/image/ab67616d0000b2733e58082f362590e07334fbbd",
+   "sm": "https://i.scdn.co/image/ab67616d00001e023e58082f362590e07334fbbd",
+   "url": "https://open.spotify.com/album/2r05fWtfSBpLSj4L7V7Ix9"
+  },
+  "395": {
+   "color": "#313131",
+   "edge": "#232323",
+   "img": "https://i.scdn.co/image/ab67616d0000b273f3dcd9c800f6a4c110339ee2",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02f3dcd9c800f6a4c110339ee2",
+   "url": "https://open.spotify.com/album/5Hfbag0SsHxafx1SySFSX6"
+  },
+  "396": {
+   "color": "#865f6d",
+   "edge": "#82556c",
+   "img": "https://i.scdn.co/image/ab67616d0000b2738c7885bd63a5444944ffc031",
+   "sm": "https://i.scdn.co/image/ab67616d00001e028c7885bd63a5444944ffc031",
+   "url": "https://open.spotify.com/album/5pNzs0yJU8BU40iWoSszG1"
+  },
+  "397": {
+   "color": "#1f1d1a",
+   "edge": "#010101",
+   "img": "https://i.scdn.co/image/ab67616d0000b27350a3147b4edd7701a876c6ce",
+   "sm": "https://i.scdn.co/image/ab67616d00001e0250a3147b4edd7701a876c6ce",
+   "url": "https://open.spotify.com/album/0S0KGZnfBGSIssfF54WSJh"
+  },
+  "398": {
+   "color": "#c0a188",
+   "edge": "#d4c1b2",
+   "img": "https://i.scdn.co/image/ab67616d0000b27398b6d9a4e006f7e7bbe23769",
+   "sm": "https://i.scdn.co/image/ab67616d00001e0298b6d9a4e006f7e7bbe23769",
+   "url": "https://open.spotify.com/album/190Tx9jPHndq0qUlq79BJJ"
+  },
+  "399": {
+   "color": "#cadaca",
+   "edge": "#f3f3f3",
+   "img": "https://i.scdn.co/image/ab67616d0000b2730556474f37fc7010f9499166",
+   "sm": "https://i.scdn.co/image/ab67616d00001e020556474f37fc7010f9499166",
+   "url": "https://open.spotify.com/album/4Uc6YCjpfyjj02rZfg2EUv"
+  },
+  "4": {
+   "color": "#ce6a4b",
+   "edge": "#d56a3a",
+   "img": "https://i.scdn.co/image/ab67616d0000b2730f1fe539dd4b582349e39e4c",
+   "sm": "https://i.scdn.co/image/ab67616d00001e020f1fe539dd4b582349e39e4c",
+   "url": "https://open.spotify.com/album/4wC0XLEoaivBh8wFbYI6xx"
+  },
+  "40": {
+   "color": "#332c23",
+   "edge": "#3d3a2e",
+   "img": "https://i.scdn.co/image/ab67616d0000b273c41f4e1133b0e6c5fcf58680",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02c41f4e1133b0e6c5fcf58680",
+   "url": "https://open.spotify.com/album/48D1hRORqJq52qsnUYZX56"
+  },
+  "400": {
+   "color": "#d9d5ce",
+   "edge": "#e6d3c7",
+   "img": "https://i.scdn.co/image/ab67616d0000b2738a25755534e84d8a604e6b38",
+   "sm": "https://i.scdn.co/image/ab67616d00001e028a25755534e84d8a604e6b38",
+   "url": "https://open.spotify.com/album/1L4HE00En7eNK74voVZums"
+  },
+  "401": {
+   "color": "#675544",
+   "edge": "#6a6053",
+   "img": "https://i.scdn.co/image/ab67616d0000b273d377fa9b12ba09ee525b60a8",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02d377fa9b12ba09ee525b60a8",
+   "url": "https://open.spotify.com/album/54V45InMvJ6uVtRtO6h1Co"
+  },
+  "402": {
+   "color": "#59361d",
+   "edge": "#392113",
+   "img": "https://i.scdn.co/image/ab67616d0000b273a28ecdb6139267d945c3966f",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02a28ecdb6139267d945c3966f",
+   "url": "https://open.spotify.com/album/2hxVGSxWSPYlUc8oCnQaWp"
+  },
+  "403": {
+   "color": "#525361",
+   "edge": "#3b2522",
+   "img": "https://i.scdn.co/image/ab67616d0000b2733d58f24bac130db263b3e4ae",
+   "sm": "https://i.scdn.co/image/ab67616d00001e023d58f24bac130db263b3e4ae",
+   "url": "https://open.spotify.com/album/7eaQqVyq6xzAVgsxSzSP83"
+  },
+  "404": {
+   "color": "#809ba3",
+   "edge": "#7b929e",
+   "img": "https://i.scdn.co/image/ab67616d0000b273f48bced79610ab65c105be6a",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02f48bced79610ab65c105be6a",
+   "url": "https://open.spotify.com/album/1ZoxBBFwbHkmAucyiP8dk8"
+  },
+  "405": {
+   "color": "#b19479",
+   "edge": "#b98e6d",
+   "img": "https://i.scdn.co/image/ab67616d0000b273d45ee4e7f6ee683b9f4e9d16",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02d45ee4e7f6ee683b9f4e9d16",
+   "url": "https://open.spotify.com/album/0Jja7XXmSKODF2nOjICXvX"
+  },
+  "406": {
+   "color": "#737272",
+   "edge": "#241b1c",
+   "img": "https://i.scdn.co/image/ab67616d0000b273206de07d4ccc1b14fbcb45df",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02206de07d4ccc1b14fbcb45df",
+   "url": "https://open.spotify.com/album/0K5FvRzJl6iTKikI9tMdAB"
+  },
+  "407": {
+   "color": "#9e9585",
+   "edge": "#c5c6bd",
+   "img": "https://i.scdn.co/image/ab67616d0000b2732ca212f8f1480d8c291169da",
+   "sm": "https://i.scdn.co/image/ab67616d00001e022ca212f8f1480d8c291169da",
+   "url": "https://open.spotify.com/album/70Yl2w1p00whfnC7fj94ox"
+  },
+  "408": {
+   "color": "#8c8a86",
+   "edge": "#979a97",
+   "img": "https://i.scdn.co/image/ab67616d0000b27385b8f4de206d577a5eca8997",
+   "sm": "https://i.scdn.co/image/ab67616d00001e0285b8f4de206d577a5eca8997",
+   "url": "https://open.spotify.com/album/1LORPYoTiPGpJC37GqYSvC"
+  },
+  "409": {
+   "color": "#897e6d",
+   "edge": "#857b6a",
+   "img": "https://i.scdn.co/image/ab67616d0000b2739fc48a4df107c799b788b855",
+   "sm": "https://i.scdn.co/image/ab67616d00001e029fc48a4df107c799b788b855",
+   "url": "https://open.spotify.com/album/5C5SWfvEGPnbcasiePuPov"
+  },
+  "41": {
+   "color": "#b9ae97",
+   "edge": "#cdcab5",
+   "img": "https://i.scdn.co/image/ab67616d0000b2732af30c881bb23cfb82a8cf99",
+   "sm": "https://i.scdn.co/image/ab67616d00001e022af30c881bb23cfb82a8cf99",
+   "url": "https://open.spotify.com/album/4l4u9e9jSbotSXNjYfOugy"
+  },
+  "410": {
+   "color": "#98786b",
+   "edge": "#a17a5f",
+   "img": "https://i.scdn.co/image/ab67616d0000b273a4c1e55432782aad4cfd09fd",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02a4c1e55432782aad4cfd09fd",
+   "url": "https://open.spotify.com/album/01uTaEF0YlcBgNwaSS9iIl"
+  },
+  "411": {
+   "color": "#7c797a",
+   "edge": "#6e6163",
+   "img": "https://i.scdn.co/image/ab67616d0000b27300c0f2253d131b2095bbe030",
+   "sm": "https://i.scdn.co/image/ab67616d00001e0200c0f2253d131b2095bbe030",
+   "url": "https://open.spotify.com/album/4BcfuxQ4EO07Y53yr6YhAJ"
+  },
+  "412": {
+   "color": "#8d717e",
+   "edge": "#8d7991",
+   "img": "https://i.scdn.co/image/ab67616d0000b27396ebd8447b29307e31f95090",
+   "sm": "https://i.scdn.co/image/ab67616d00001e0296ebd8447b29307e31f95090",
+   "url": "https://open.spotify.com/album/2NT1Pc0MXlXORHLBkHyKQW"
+  },
+  "413": {
+   "color": "#684c48",
+   "edge": "#392224",
+   "img": "https://i.scdn.co/image/ab67616d0000b27361834aa14b97a7d9c693134f",
+   "sm": "https://i.scdn.co/image/ab67616d00001e0261834aa14b97a7d9c693134f",
+   "url": "https://open.spotify.com/album/4GLxEXWI3JiRKp6H7bfTIK"
+  },
+  "414": {
+   "color": "#645c54",
+   "edge": "#645a53",
+   "img": "https://i.scdn.co/image/ab67616d0000b273dbb735f620859d5be2073920",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02dbb735f620859d5be2073920",
+   "url": "https://open.spotify.com/album/7rAk4WPpYlYr0fElVfXTOF"
+  },
+  "415": {
+   "color": "#847e3e",
+   "edge": "#9dc13b",
+   "img": "https://i.scdn.co/image/ab67616d0000b2738630969630e7f44dc35546c1",
+   "sm": "https://i.scdn.co/image/ab67616d00001e028630969630e7f44dc35546c1",
+   "url": "https://open.spotify.com/album/6mGpQtwteyjKS4Up9tXuND"
+  },
+  "416": {
+   "color": "#585858",
+   "edge": "#3f3f3f",
+   "img": "https://i.scdn.co/image/ab67616d0000b273bac8015c7e47644fb86e27e2",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02bac8015c7e47644fb86e27e2",
+   "url": "https://open.spotify.com/album/0qbl8aNaCUOvX8HGsZYLfh"
+  },
+  "417": {
+   "color": "#bc9a93",
+   "edge": "#f9faf4",
+   "img": "https://i.scdn.co/image/ab67616d0000b273959b7b4e572bf761177ea534",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02959b7b4e572bf761177ea534",
+   "url": "https://open.spotify.com/album/2iPH3iUmpa9ufIpwY76keF"
+  },
+  "418": {
+   "color": "#94a3bd",
+   "edge": "#716571",
+   "img": "https://i.scdn.co/image/ab67616d0000b273fb995d2871f084b34afae3b3",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02fb995d2871f084b34afae3b3",
+   "url": "https://open.spotify.com/album/7jvcSnCnugLcisBCNBm60s"
+  },
+  "419": {
+   "color": "#4c4541",
+   "edge": "#55595d",
+   "img": "https://i.scdn.co/image/ab67616d0000b273c1bc36faa8afff2b5273490b",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02c1bc36faa8afff2b5273490b",
+   "url": "https://open.spotify.com/album/5dtw6CoMhbrSj01YUvdQOF"
+  },
+  "42": {
+   "color": "#d0dce4",
+   "edge": "#e7eff3",
+   "img": "https://i.scdn.co/image/ab67616d0000b273c8b444df094279e70d0ed856",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02c8b444df094279e70d0ed856",
+   "url": "https://open.spotify.com/album/6dVIqQ8qmQ5GBnJ9shOYGE"
+  },
+  "420": {
+   "color": "#a3a2a3",
+   "edge": "#b8b7b7",
+   "img": "https://i.scdn.co/image/ab67616d0000b2733e716266190c38e929f209cf",
+   "sm": "https://i.scdn.co/image/ab67616d00001e023e716266190c38e929f209cf",
+   "url": "https://open.spotify.com/album/5tXZfxvr2VaWibD74nw8VL"
+  },
+  "421": {
+   "color": "#716d54",
+   "edge": "#a2b08d",
+   "img": "https://i.scdn.co/image/ab67616d0000b273b9e1ffbc5f4ed5653422133e",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02b9e1ffbc5f4ed5653422133e",
+   "url": "https://open.spotify.com/album/7CzEknt9gJwe0QC89ir1JX"
+  },
+  "422": {
+   "color": "#503a32",
+   "edge": "#573532",
+   "img": "https://i.scdn.co/image/ab67616d0000b273f8f0a26e4100c490bc384003",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02f8f0a26e4100c490bc384003",
+   "url": "https://open.spotify.com/album/1oIICL75sMuInkEhX8jj3b"
+  },
+  "423": {
+   "color": "#d17f26",
+   "edge": "#db8c30",
+   "img": "https://i.scdn.co/image/ab67616d0000b2731f00d48ee488c62bc46d2418",
+   "sm": "https://i.scdn.co/image/ab67616d00001e021f00d48ee488c62bc46d2418",
+   "url": "https://open.spotify.com/album/3V18DIKvRuwdxc2LE4wuac"
+  },
+  "424": {
+   "color": "#b9b6ab",
+   "edge": "#aeb3a7",
+   "img": "https://i.scdn.co/image/ab67616d0000b2733eedff0a0202da69fe1078de",
+   "sm": "https://i.scdn.co/image/ab67616d00001e023eedff0a0202da69fe1078de",
+   "url": "https://open.spotify.com/album/1Pus5h1qGedCn4CtOuPVtp"
+  },
+  "425": {
+   "color": "#8b795d",
+   "edge": "#a09678",
+   "img": "https://i.scdn.co/image/ab67616d0000b273f6a9991ae31a858deb411cbf",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02f6a9991ae31a858deb411cbf",
+   "url": "https://open.spotify.com/album/7npBPiCHjPj8PVIGPuHXep"
+  },
+  "426": {
+   "color": "#c7c3c2",
+   "edge": "#eeeceb",
+   "img": "https://i.scdn.co/image/ab67616d0000b2731f6c78d44d7ad91aced1a177",
+   "sm": "https://i.scdn.co/image/ab67616d00001e021f6c78d44d7ad91aced1a177",
+   "url": "https://open.spotify.com/album/4BEDvBtVumNz9YaFQaNXDa"
+  },
+  "427": {
+   "color": "#4f3a32",
+   "edge": "#2d2222",
+   "img": "https://i.scdn.co/image/ab67616d0000b27374bf394db200791382590474",
+   "sm": "https://i.scdn.co/image/ab67616d00001e0274bf394db200791382590474",
+   "url": "https://open.spotify.com/album/1hryVGXoRLV9WAhO97xEDJ"
+  },
+  "428": {
+   "color": "#8a5c5e",
+   "edge": "#8f5c57",
+   "img": "https://i.scdn.co/image/7c944de91fbd3bb5fbf045fef44f6ad267ba517f",
+   "sm": "https://i.scdn.co/image/ad6f06b912da54d008de0bb7d8cd2bc7178d3ecf",
+   "url": "https://open.spotify.com/album/2eOu9QDLP2MoO04ZtII2Vm"
+  },
+  "429": {
+   "color": "#b2838a",
+   "edge": "#c9aab3",
+   "img": "https://i.scdn.co/image/ab67616d0000b27347d4f42187d70ddbaac864a2",
+   "sm": "https://i.scdn.co/image/ab67616d00001e0247d4f42187d70ddbaac864a2",
+   "url": "https://open.spotify.com/album/4Jw0RycAqlXeAoymbc0CYp"
+  },
+  "43": {
+   "color": "#27120f",
+   "edge": "#0c0605",
+   "img": "https://i.scdn.co/image/ab67616d0000b273f38c6b37a21334e22005b1f7",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02f38c6b37a21334e22005b1f7",
+   "url": "https://open.spotify.com/album/1p12OAWwudgMqfMzjMvl2a"
+  },
+  "430": {
+   "color": "#a79966",
+   "edge": "#9c9695",
+   "img": "https://i.scdn.co/image/ab67616d0000b273008a93d976cfd5a76ba06b9b",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02008a93d976cfd5a76ba06b9b",
+   "url": "https://open.spotify.com/album/1aucGNKimhgARC7iO2xLt2"
+  },
+  "431": {
+   "color": "#b0997c",
+   "edge": "#d0b588",
+   "img": "https://i.scdn.co/image/ab67616d0000b2735ec2e7f1a3043756968e8a29",
+   "sm": "https://i.scdn.co/image/ab67616d00001e025ec2e7f1a3043756968e8a29",
+   "url": "https://open.spotify.com/album/5dl01XDIMXrmjJ22obqfhQ"
+  },
+  "432": {
+   "color": "#3a2d24",
+   "edge": "#503f31",
+   "img": "https://i.scdn.co/image/ab67616d0000b273365b3fb800c19f7ff72602da",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02365b3fb800c19f7ff72602da",
+   "url": "https://open.spotify.com/album/1RM6MGv6bcl6NrAG8PGoZk"
+  },
+  "433": {
+   "color": "#c0beb6",
+   "edge": "#f6f6f6",
+   "img": "https://i.scdn.co/image/ab67616d0000b273e6272ad26e7a55bc342a6dd0",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02e6272ad26e7a55bc342a6dd0",
+   "url": "https://open.spotify.com/album/1R8kkopLT4IAxzMMkjic6X"
+  },
+  "434": {
+   "color": "#c0bbb4",
+   "edge": "#cec9c2",
+   "img": "https://i.scdn.co/image/ab67616d0000b273b893831d1a12d3d4024a5867",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02b893831d1a12d3d4024a5867",
+   "url": "https://open.spotify.com/album/1XFNz6KIvLyIsLFOiLRKqP"
+  },
+  "435": {
+   "color": "#bcbbb0",
+   "edge": "#b0afa2",
+   "img": "https://i.scdn.co/image/ab67616d0000b273641cb7ceb5887653bda8fa1a",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02641cb7ceb5887653bda8fa1a",
+   "url": "https://open.spotify.com/album/0p5QwhEke5P9mFY4CY9u4j"
+  },
+  "436": {
+   "color": "#1e1414",
+   "edge": "#1f1311",
+   "img": "https://i.scdn.co/image/ab67616d0000b273073aebff28f79959d2543596",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02073aebff28f79959d2543596",
+   "url": "https://open.spotify.com/album/78iX7tMceN0FsnmabAtlOC"
+  },
+  "437": {
+   "color": "#a65334",
+   "edge": "#a91815",
+   "img": "https://i.scdn.co/image/ab67616d0000b2734bd22ff5ca55d5fdab3345eb",
+   "sm": "https://i.scdn.co/image/ab67616d00001e024bd22ff5ca55d5fdab3345eb",
+   "url": "https://open.spotify.com/album/4TECsw2dFHZ1ULrT7OA3OL"
+  },
+  "438": {
+   "color": "#937c51",
+   "edge": "#9f8755",
+   "img": "https://i.scdn.co/image/ab67616d0000b2737f04eef099ddb5c34a1f3afc",
+   "sm": "https://i.scdn.co/image/ab67616d00001e027f04eef099ddb5c34a1f3afc",
+   "url": "https://open.spotify.com/album/0YS25Dr3hMtMFlVTfuvzl4"
+  },
+  "439": {
+   "color": "#302c33",
+   "edge": "#3c4556",
+   "img": "https://i.scdn.co/image/ab67616d0000b27373ff0735e70a50644d5b0e41",
+   "sm": "https://i.scdn.co/image/ab67616d00001e0273ff0735e70a50644d5b0e41",
+   "url": "https://open.spotify.com/album/3CVie3TkZ0VHgT6mlwy7cp"
+  },
+  "44": {
+   "color": "#705546",
+   "edge": "#715848",
+   "img": "https://i.scdn.co/image/ab67616d0000b27371d840defb002ed3b180f7cd",
+   "sm": "https://i.scdn.co/image/ab67616d00001e0271d840defb002ed3b180f7cd",
+   "url": "https://open.spotify.com/album/3kEtdS2pH6hKcMU9Wioob1"
+  },
+  "440": {
+   "color": "#4c3729",
+   "edge": "#3d271c",
+   "img": "https://i.scdn.co/image/ab67616d0000b2731419793e85b33a6fb6705368",
+   "sm": "https://i.scdn.co/image/ab67616d00001e021419793e85b33a6fb6705368",
+   "url": "https://open.spotify.com/album/11XBy309urGhiJu30pn8GU"
+  },
+  "441": {
+   "color": "#a38672",
+   "edge": "#c19d7f",
+   "img": "https://i.scdn.co/image/ab67616d0000b273d0a8bfe18f25429d76886b1e",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02d0a8bfe18f25429d76886b1e",
+   "url": "https://open.spotify.com/album/1ePkYcH5ZQCb1b4tQeiEDj"
+  },
+  "442": {
+   "color": "#383937",
+   "edge": "#191b1a",
+   "img": "https://i.scdn.co/image/ab67616d0000b2737fcead687e99583072cc217b",
+   "sm": "https://i.scdn.co/image/ab67616d00001e027fcead687e99583072cc217b",
+   "url": "https://open.spotify.com/album/0P3oVJBFOv3TDXlYRhGL7s"
+  },
+  "443": {
+   "color": "#b1aaa7",
+   "edge": "#cebfb7",
+   "img": "https://i.scdn.co/image/ab67616d0000b273b62b49cec67e610f6f3d1221",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02b62b49cec67e610f6f3d1221",
+   "url": "https://open.spotify.com/album/5fxvWHvIDPIALfTfRiwyB0"
+  },
+  "444": {
+   "color": "#809272",
+   "edge": "#a89b8b",
+   "img": "https://i.scdn.co/image/ab67616d0000b27385acb5e0d6230859ff978b79",
+   "sm": "https://i.scdn.co/image/ab67616d00001e0285acb5e0d6230859ff978b79",
+   "url": "https://open.spotify.com/album/1z0O8lKuQRs974S8wcRiAs"
+  },
+  "445": {
+   "color": "#3d6e31",
+   "edge": "#396b2d",
+   "img": "https://i.scdn.co/image/ab67616d0000b27303e402534d80a4aee949a950",
+   "sm": "https://i.scdn.co/image/ab67616d00001e0203e402534d80a4aee949a950",
+   "url": "https://open.spotify.com/album/252LyflX4wUeISSzgL392F"
+  },
+  "446": {
+   "color": "#b17368",
+   "edge": "#b87267",
+   "img": "https://i.scdn.co/image/ab67616d0000b27355c9b757d8d511d196350bfa",
+   "sm": "https://i.scdn.co/image/ab67616d00001e0255c9b757d8d511d196350bfa",
+   "url": "https://open.spotify.com/album/6zV55F6W8kh1qe8LHhqRbz"
+  },
+  "447": {
+   "color": "#1d1d1d",
+   "edge": "#1e1e1e",
+   "img": "https://i.scdn.co/image/ab67616d0000b273519266cd05491a5b5bc22d1e",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02519266cd05491a5b5bc22d1e",
+   "url": "https://open.spotify.com/album/7CjJb2mikwAWA1V6kewFBF"
+  },
+  "448": {
+   "color": "#958f70",
+   "edge": "#645957",
+   "img": "https://i.scdn.co/image/ab67616d0000b273ffffe932598090498459b77c",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02ffffe932598090498459b77c",
+   "url": "https://open.spotify.com/album/25uNcuL4dAoV62eKmr8Q0Y"
+  },
+  "449": {
+   "color": "#8c241b",
+   "edge": "#260704",
+   "img": "https://i.scdn.co/image/ab67616d0000b2737028981d09d2e5833c9c78ad",
+   "sm": "https://i.scdn.co/image/ab67616d00001e027028981d09d2e5833c9c78ad",
+   "url": "https://open.spotify.com/album/6D9urpsOWWKtYvF6PaorGE"
+  },
+  "45": {
+   "color": "#735834",
+   "edge": "#916e4c",
+   "img": "https://i.scdn.co/image/ab67616d0000b273f4201fb1469762761c6f16ee",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02f4201fb1469762761c6f16ee",
+   "url": "https://open.spotify.com/album/2QuHyvguNhl5kfdoE17RRe"
+  },
+  "450": {
+   "color": "#867562",
+   "edge": "#99836b",
+   "img": "https://i.scdn.co/image/ab67616d0000b273a7bc928b46a64878a803fe6c",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02a7bc928b46a64878a803fe6c",
+   "url": "https://open.spotify.com/album/4ZLVPyXVXeMbnxyhxvsF7m"
+  },
+  "451": {
+   "color": "#877254",
+   "edge": "#8c7e3a",
+   "img": "https://i.scdn.co/image/ab67616d0000b273685f8851f3be611c386c7cc0",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02685f8851f3be611c386c7cc0",
+   "url": "https://open.spotify.com/album/2ARWEOvaUgm4FSj25MpY6F"
+  },
+  "452": {
+   "color": "#242829",
+   "edge": "#05090a",
+   "img": "https://i.scdn.co/image/ab67616d0000b27315ce28386972806e354b483f",
+   "sm": "https://i.scdn.co/image/ab67616d00001e0215ce28386972806e354b483f",
+   "url": "https://open.spotify.com/album/5gX0Oedkr1IgRO8OXhUR5k"
+  },
+  "453": {
+   "color": "#625f7c",
+   "edge": "#75779d",
+   "img": "https://i.scdn.co/image/ab67616d0000b2739764c0993e45db213f0e359f",
+   "sm": "https://i.scdn.co/image/ab67616d00001e029764c0993e45db213f0e359f",
+   "url": "https://open.spotify.com/album/3umFHeEpc4yLXtrRcv9gLN"
+  },
+  "454": {
+   "color": "#545f42",
+   "edge": "#0b0b0d",
+   "img": "https://i.scdn.co/image/ab67616d0000b273416cc99a089bbe8db8ac1311",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02416cc99a089bbe8db8ac1311",
+   "url": "https://open.spotify.com/album/3Qa2CdymyGvXkqoqIZykmT"
+  },
+  "455": {
+   "color": "#b28a7c",
+   "edge": "#b7a898",
+   "img": "https://i.scdn.co/image/ab67616d0000b273b8179bbbb0fbcc3aa980cb6d",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02b8179bbbb0fbcc3aa980cb6d",
+   "url": "https://open.spotify.com/album/71lvfHjjLerIFN8ZNSrqIe"
+  },
+  "456": {
+   "color": "#703320",
+   "edge": "#5f1c09",
+   "img": "https://i.scdn.co/image/ab67616d0000b273400cef779a4cd24ebe742e9c",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02400cef779a4cd24ebe742e9c",
+   "url": "https://open.spotify.com/album/6W0V8B0fJItvOwC8v114rZ"
+  },
+  "457": {
+   "color": "#392e24",
+   "edge": "#040302",
+   "img": "https://i.scdn.co/image/ab67616d0000b273919c02d20d8634f96ccd75ae",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02919c02d20d8634f96ccd75ae",
+   "url": "https://open.spotify.com/album/0fV9DAddjwNZcmCP1Q8b01"
+  },
+  "458": {
+   "color": "#1d2122",
+   "edge": "#0b0e10",
+   "img": "https://i.scdn.co/image/ab67616d0000b273cadba04ee5fa8612182151c6",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02cadba04ee5fa8612182151c6",
+   "url": "https://open.spotify.com/album/1bg476ZQn7hmcXaU05SHV4"
+  },
+  "459": {
+   "color": "#b8716d",
+   "edge": "#b291a6",
+   "img": "https://i.scdn.co/image/ab67616d0000b273a487deeecb334b6619489d74",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02a487deeecb334b6619489d74",
+   "url": "https://open.spotify.com/album/2S8AWAM0nxyFy66YnUfIs3"
+  },
+  "46": {
+   "color": "#e7e3d2",
+   "edge": "#fffde8",
+   "img": "https://i.scdn.co/image/ab67616d0000b273dd83eef605c1ce2f27722ea1",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02dd83eef605c1ce2f27722ea1",
+   "url": "https://open.spotify.com/album/4WoQ94qzwQj28n3nlSOVLB"
+  },
+  "460": {
+   "color": "#3b5480",
+   "edge": "#32527f",
+   "img": "https://i.scdn.co/image/ab67616d0000b27334b24bc065105d1fa5df4fa6",
+   "sm": "https://i.scdn.co/image/ab67616d00001e0234b24bc065105d1fa5df4fa6",
+   "url": "https://open.spotify.com/album/0RprDFd8KN06rt0jyKXBsC"
+  },
+  "461": {
+   "color": "#88887e",
+   "edge": "#3c3b34",
+   "img": "https://i.scdn.co/image/ab67616d0000b273bf7c317a63c4f128b8823406",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02bf7c317a63c4f128b8823406",
+   "url": "https://open.spotify.com/album/7EJ0OT5ZqybXxcYRa6mccM"
+  },
+  "462": {
+   "color": "#84725c",
+   "edge": "#a8956e",
+   "img": "https://i.scdn.co/image/ab67616d0000b27353ba02e4c3b1b6a297002afa",
+   "sm": "https://i.scdn.co/image/ab67616d00001e0253ba02e4c3b1b6a297002afa",
+   "url": "https://open.spotify.com/album/6VWKy5o2OcdeWa7yolazjU"
+  },
+  "463": {
+   "color": "#1d1715",
+   "edge": "#000000",
+   "img": "https://i.scdn.co/image/ab67616d0000b27367e5ff01206a4e31dc9b97e8",
+   "sm": "https://i.scdn.co/image/ab67616d00001e0267e5ff01206a4e31dc9b97e8",
+   "url": "https://open.spotify.com/album/533zqKatpy90jse2K5IaiQ"
+  },
+  "464": {
+   "color": "#353231",
+   "edge": "#0a0c10",
+   "img": "https://i.scdn.co/image/ab67616d0000b2731fb6561916f64eed7e21f7e8",
+   "sm": "https://i.scdn.co/image/ab67616d00001e021fb6561916f64eed7e21f7e8",
+   "url": "https://open.spotify.com/album/27eI33obJuyKebMTxAJJam"
+  },
+  "465": {
+   "color": "#836145",
+   "edge": "#917965",
+   "img": "https://i.scdn.co/image/ab67616d0000b2731125d671571e304a2559ad09",
+   "sm": "https://i.scdn.co/image/ab67616d00001e021125d671571e304a2559ad09",
+   "url": "https://open.spotify.com/album/6Y5SoiYENbNuTBc6mTUKG9"
+  },
+  "466": {
+   "color": "#513d2a",
+   "edge": "#534731",
+   "img": "https://i.scdn.co/image/ab67616d0000b2737945f2293cda50453c1af2f9",
+   "sm": "https://i.scdn.co/image/ab67616d00001e027945f2293cda50453c1af2f9",
+   "url": "https://open.spotify.com/album/1xPtXzS5yCbDAqC7pxRCaF"
+  },
+  "467": {
+   "color": "#7e7f7e",
+   "edge": "#c3c3c3",
+   "img": "https://i.scdn.co/image/ab67616d0000b2733dc7720d9734bf59be7ddf0d",
+   "sm": "https://i.scdn.co/image/ab67616d00001e023dc7720d9734bf59be7ddf0d",
+   "url": "https://open.spotify.com/album/1cXFSOdjxmS13cOTtnNQAo"
+  },
+  "468": {
+   "color": "#5e6f56",
+   "edge": "#4f684a",
+   "img": "https://i.scdn.co/image/ab67616d0000b27305c7aec05eabf142cc33b936",
+   "sm": "https://i.scdn.co/image/ab67616d00001e0205c7aec05eabf142cc33b936",
+   "url": "https://open.spotify.com/album/1Jv2AqzhgsduUik2p4k3cS"
+  },
+  "469": {
+   "color": "#989275",
+   "edge": "#8d9d81",
+   "img": "https://i.scdn.co/image/ab67616d0000b27372c5875a8e4b49075978cd04",
+   "sm": "https://i.scdn.co/image/ab67616d00001e0272c5875a8e4b49075978cd04",
+   "url": "https://open.spotify.com/album/3xoAUqjKs7Ps7wR26VAMbq"
+  },
+  "47": {
+   "color": "#747271",
+   "edge": "#8b8888",
+   "img": "https://i.scdn.co/image/ab67616d0000b2730d7c0a6fdfce64964d26eda2",
+   "sm": "https://i.scdn.co/image/ab67616d00001e020d7c0a6fdfce64964d26eda2",
+   "url": "https://open.spotify.com/album/3ToX9inehiXTv17hpaOyie"
+  },
+  "470": {
+   "color": "#996a43",
+   "edge": "#886341",
+   "img": "https://i.scdn.co/image/ab67616d0000b273fb883e8fe6b70456c8e775e0",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02fb883e8fe6b70456c8e775e0",
+   "url": "https://open.spotify.com/album/5cmmp3AE7QRfJXkNVZcWdd"
+  },
+  "471": {
+   "color": "#7d5f63",
+   "edge": "#a38689",
+   "img": "https://i.scdn.co/image/ab67616d0000b2736a74089537c2dbd548c4a95e",
+   "sm": "https://i.scdn.co/image/ab67616d00001e026a74089537c2dbd548c4a95e",
+   "url": "https://open.spotify.com/album/6lPb7Eoon6QPbscWbMsk6a"
+  },
+  "472": {
+   "color": "#5f6553",
+   "edge": "#475d47",
+   "img": "https://i.scdn.co/image/ab67616d0000b27316d55cf62b59ad7f197b4760",
+   "sm": "https://i.scdn.co/image/ab67616d00001e0216d55cf62b59ad7f197b4760",
+   "url": "https://open.spotify.com/album/6OgQ8QxV9rrdtmRmzGvwiT"
+  },
+  "473": {
+   "color": "#79624f",
+   "edge": "#706156",
+   "img": "https://i.scdn.co/image/ab67616d0000b273f98b3d2d2e0c530ff1d43311",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02f98b3d2d2e0c530ff1d43311",
+   "url": "https://open.spotify.com/album/2rNUIqPFIbq5bSH46jHUZy"
+  },
+  "474": {
+   "color": "#2b2c30",
+   "edge": "#171820",
+   "img": "https://i.scdn.co/image/ab67616d0000b273ece578a226806ad05af7a03d",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02ece578a226806ad05af7a03d",
+   "url": "https://open.spotify.com/album/1BumwwIEw1EC3xAHyf1ive"
+  },
+  "475": {
+   "color": "#3c322c",
+   "edge": "#342923",
+   "img": "https://i.scdn.co/image/ab67616d0000b273b3ed19f9985ca08a7a30f6c4",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02b3ed19f9985ca08a7a30f6c4",
+   "url": "https://open.spotify.com/album/3w7TTi80vZApF0rQE5DMYb"
+  },
+  "476": {
+   "color": "#939170",
+   "edge": "#9fa465",
+   "img": "https://i.scdn.co/image/ab67616d0000b2737aebbd28dd4cfaca652008b7",
+   "sm": "https://i.scdn.co/image/ab67616d00001e027aebbd28dd4cfaca652008b7",
+   "url": "https://open.spotify.com/album/7KOmuu3cbJQEQYGt3XmLmY"
+  },
+  "477": {
+   "color": "#bcb498",
+   "edge": "#b5af96",
+   "img": "https://i.scdn.co/image/ab67616d0000b2736181b1ed45a906d5b2c89af3",
+   "sm": "https://i.scdn.co/image/ab67616d00001e026181b1ed45a906d5b2c89af3",
+   "url": "https://open.spotify.com/album/76MT4lqzC1oSvSYnHHjMam"
+  },
+  "478": {
+   "color": "#96928d",
+   "edge": "#bcbdc1",
+   "img": "https://i.scdn.co/image/ab67616d0000b273f37cd1c1883949b00eba5a3f",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02f37cd1c1883949b00eba5a3f",
+   "url": "https://open.spotify.com/album/65D4K5KKZqL4r0jxuaUR0M"
+  },
+  "479": {
+   "color": "#9d8d79",
+   "edge": "#818853",
+   "img": "https://i.scdn.co/image/ab67616d0000b2730990f85ec999f7b2f71458c0",
+   "sm": "https://i.scdn.co/image/ab67616d00001e020990f85ec999f7b2f71458c0",
+   "url": "https://open.spotify.com/album/3o1L0Wn7yVk7r0J1yxaRqA"
+  },
+  "48": {
+   "color": "#514034",
+   "edge": "#2c333b",
+   "img": "https://i.scdn.co/image/ab67616d0000b273413a6c2c7b296d98171e5e21",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02413a6c2c7b296d98171e5e21",
+   "url": "https://open.spotify.com/album/4jKeipwuUTjlx9USNYdhZn"
+  },
+  "480": {
+   "color": "#c3ae8a",
+   "edge": "#d2b27d",
+   "img": "https://i.scdn.co/image/ab67616d0000b273d97909659b9ba099ee874f8e",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02d97909659b9ba099ee874f8e",
+   "url": "https://open.spotify.com/album/563h536tB6n8Dn62jr4RZG"
+  },
+  "481": {
+   "color": "#822c25",
+   "edge": "#381615",
+   "img": "https://i.scdn.co/image/ab67616d0000b273dde0e9527845b973786166a7",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02dde0e9527845b973786166a7",
+   "url": "https://open.spotify.com/album/3e9VtbXnl6tqrFKrnNyxaI"
+  },
+  "482": {
+   "color": "#717161",
+   "edge": "#6c7569",
+   "img": "https://i.scdn.co/image/ab67616d0000b2739ec4abd35652fafe34ee7dfb",
+   "sm": "https://i.scdn.co/image/ab67616d00001e029ec4abd35652fafe34ee7dfb",
+   "url": "https://open.spotify.com/album/48kU5gP41TqZEw32Cwhsna"
+  },
+  "483": {
+   "color": "#7e7568",
+   "edge": "#9d9385",
+   "img": "https://i.scdn.co/image/ab67616d0000b2737efa4d4536799483c489a4b0",
+   "sm": "https://i.scdn.co/image/ab67616d00001e027efa4d4536799483c489a4b0",
+   "url": "https://open.spotify.com/album/0OdFUi5lSenjXrgy4dVAP8"
+  },
+  "484": {
+   "color": "#2d2f2f",
+   "edge": "#1c1f20",
+   "img": "https://i.scdn.co/image/ab67616d0000b2734ba15b951a5cff36133ca5bd",
+   "sm": "https://i.scdn.co/image/ab67616d00001e024ba15b951a5cff36133ca5bd",
+   "url": "https://open.spotify.com/album/2KkMVsxymoNR7hRmBcMttd"
+  },
+  "485": {
+   "color": "#bf9b70",
+   "edge": "#b2905f",
+   "img": "https://i.scdn.co/image/ab67616d0000b273da3702af5991136abca122ef",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02da3702af5991136abca122ef",
+   "url": "https://open.spotify.com/album/1K1Qdd60pW48wEgWGQLeRt"
+  },
+  "486": {
+   "color": "#808689",
+   "edge": "#828689",
+   "img": "https://i.scdn.co/image/ab67616d0000b273fa8e8cc9d6d0862b7033dbaa",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02fa8e8cc9d6d0862b7033dbaa",
+   "url": "https://open.spotify.com/album/2gR5VChCr7aKQ2Ybk6vpf3"
+  },
+  "487": {
+   "color": "#341a17",
+   "edge": "#48211c",
+   "img": "https://i.scdn.co/image/ab67616d0000b273ba9fff4147e9e1656a5c33e1",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02ba9fff4147e9e1656a5c33e1",
+   "url": "https://open.spotify.com/album/34aFnrFRBlErcbU6moRZR3"
+  },
+  "488": {
+   "color": "#603c29",
+   "edge": "#3e2b1d",
+   "img": "https://i.scdn.co/image/ab67616d0000b27305f68ca95a483823a8f5a676",
+   "sm": "https://i.scdn.co/image/ab67616d00001e0205f68ca95a483823a8f5a676",
+   "url": "https://open.spotify.com/album/3MANoCcmaHWeXSuWiO3iVo"
+  },
+  "489": {
+   "color": "#bba7a2",
+   "edge": "#d9d0cb",
+   "img": "https://i.scdn.co/image/ab67616d0000b2730899a5627109fbfd913f1727",
+   "sm": "https://i.scdn.co/image/ab67616d00001e020899a5627109fbfd913f1727",
+   "url": "https://open.spotify.com/album/2kzkwgOFAtRsDsas5Hi0Qu"
+  },
+  "49": {
+   "color": "#524c45",
+   "edge": "#161612",
+   "img": "https://i.scdn.co/image/ab67616d0000b273444eb38698797a212de72ab8",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02444eb38698797a212de72ab8",
+   "url": "https://open.spotify.com/album/2hSdT1p785kAMR4LDIicFC"
+  },
+  "490": {
+   "color": "#727170",
+   "edge": "#a0a09d",
+   "img": "https://i.scdn.co/image/ab67616d0000b273b67a2ac6906ba70b8af718a1",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02b67a2ac6906ba70b8af718a1",
+   "url": "https://open.spotify.com/album/7upKDUGJUjsvfIe6vuVB0b"
+  },
+  "491": {
+   "color": "#767781",
+   "edge": "#2e434b",
+   "img": "https://i.scdn.co/image/ab67616d0000b27325180571abce9472f61bd722",
+   "sm": "https://i.scdn.co/image/ab67616d00001e0225180571abce9472f61bd722",
+   "url": "https://open.spotify.com/album/7xV2TzoaVc0ycW7fwBwAml"
+  },
+  "492": {
+   "color": "#81736a",
+   "edge": "#625f5e",
+   "img": "https://i.scdn.co/image/ab67616d0000b273245c235e7ecf5e8c6969759f",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02245c235e7ecf5e8c6969759f",
+   "url": "https://open.spotify.com/album/6wxpS5o0ty5CLqyH5fIRln"
+  },
+  "493": {
+   "color": "#938978",
+   "edge": "#9f937c",
+   "img": "https://i.scdn.co/image/ab67616d0000b273d9e83bbcf06d8d39f0adbb8e",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02d9e83bbcf06d8d39f0adbb8e",
+   "url": "https://open.spotify.com/album/1iVf41qWHZsAk9DwY43WnV"
+  },
+  "494": {
+   "color": "#c0b6ad",
+   "edge": "#dbd1c4",
+   "img": "https://i.scdn.co/image/ab67616d0000b273b298efc29df3b69ec3f0d675",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02b298efc29df3b69ec3f0d675",
+   "url": "https://open.spotify.com/album/0CoNLgOwcZGBUSwd9fAZuy"
+  },
+  "495": {
+   "color": "#49586d",
+   "edge": "#4e6580",
+   "img": "https://i.scdn.co/image/ab67616d0000b2736b3b28022871bae1a5d0f057",
+   "sm": "https://i.scdn.co/image/ab67616d00001e026b3b28022871bae1a5d0f057",
+   "url": "https://open.spotify.com/album/1IWhZEOwEoXbOB4a40XaR3"
+  },
+  "496": {
+   "color": "#8d525a",
+   "edge": "#9f6171",
+   "img": "https://i.scdn.co/image/ab67616d0000b273bfcff1dd252b22bba16a2a5d",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02bfcff1dd252b22bba16a2a5d",
+   "url": "https://open.spotify.com/album/5hcKSTqKOLuzJgYIQileAe"
+  },
+  "497": {
+   "color": "#977d6f",
+   "edge": "#a89892",
+   "img": "https://i.scdn.co/image/ab67616d0000b273ff6e678ce3e1cd423fe4d4fe",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02ff6e678ce3e1cd423fe4d4fe",
+   "url": "https://open.spotify.com/album/1DIr8JMRBnm1cZMYIGKb8t"
+  },
+  "498": {
+   "color": "#dac6c3",
+   "edge": "#fbf9f9",
+   "img": "https://i.scdn.co/image/ab67616d0000b2739707d3e2f2406aab2282cf9e",
+   "sm": "https://i.scdn.co/image/ab67616d00001e029707d3e2f2406aab2282cf9e",
+   "url": "https://open.spotify.com/album/46kw5FsFdJhNRL8wfHM9Bp"
+  },
+  "499": {
+   "color": "#7e7677",
+   "edge": "#b3a9ab",
+   "img": "https://i.scdn.co/image/ab67616d0000b273d78534a335d02fdcff381c10",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02d78534a335d02fdcff381c10",
+   "url": "https://open.spotify.com/album/3ZJJdnvxztzpOvwvzUzUxC"
+  },
+  "5": {
+   "color": "#5b6c6a",
+   "edge": "#3c494c",
+   "img": "https://i.scdn.co/image/ab67616d0000b273dc30583ba717007b00cceb25",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02dc30583ba717007b00cceb25",
+   "url": "https://open.spotify.com/album/0ETFjACtuP2ADo6LFhL6HN"
+  },
+  "50": {
+   "color": "#6f7987",
+   "edge": "#647080",
+   "img": "https://i.scdn.co/image/ab67616d0000b2739992c5d2c010ccb3f6fa6bb6",
+   "sm": "https://i.scdn.co/image/ab67616d00001e029992c5d2c010ccb3f6fa6bb6",
+   "url": "https://open.spotify.com/album/54I5tDCMjnNVWSENHg8EDH"
+  },
+  "500": {
+   "color": "#ab6b59",
+   "edge": "#b96a57",
+   "img": "https://i.scdn.co/image/ab67616d0000b2737870762a58313ad6f981d664",
+   "sm": "https://i.scdn.co/image/ab67616d00001e027870762a58313ad6f981d664",
+   "url": "https://open.spotify.com/album/6ZB8qaR9JNuS0Q0bG1nbcH"
+  },
+  "51": {
+   "color": "#e1dacf",
+   "edge": "#f9f7eb",
+   "img": "https://i.scdn.co/image/ab67616d0000b273f7ab5fdf568fe1263dae814c",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02f7ab5fdf568fe1263dae814c",
+   "url": "https://open.spotify.com/album/2ZuKCxGEZsBByk0js4zfbx"
+  },
+  "52": {
+   "color": "#9a9592",
+   "edge": "#fdf8f8",
+   "img": "https://i.scdn.co/image/ab67616d0000b2738f3cdfeac0678371b16f601d",
+   "sm": "https://i.scdn.co/image/ab67616d00001e028f3cdfeac0678371b16f601d",
+   "url": "https://open.spotify.com/album/0MWrKayUshRuT8maG4ZAOU"
+  },
+  "53": {
+   "color": "#a35b45",
+   "edge": "#8a3733",
+   "img": "https://i.scdn.co/image/ab67616d0000b273522088789d49e216d9818292",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02522088789d49e216d9818292",
+   "url": "https://open.spotify.com/album/5z090LQztiqh13wYspQvKQ"
+  },
+  "54": {
+   "color": "#8f442d",
+   "edge": "#a74f35",
+   "img": "https://i.scdn.co/image/ab67616d0000b273818c45ca29446e7352ba187f",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02818c45ca29446e7352ba187f",
+   "url": "https://open.spotify.com/album/2yuTyv0L51qvYuI5RIktlA"
+  },
+  "55": {
+   "color": "#070705",
+   "edge": "#020202",
+   "img": "https://i.scdn.co/image/ab67616d0000b273db216ca805faf5fe35df4ee6",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02db216ca805faf5fe35df4ee6",
+   "url": "https://open.spotify.com/album/4LH4d3cOWNNsVw41Gqt2kv"
+  },
+  "56": {
+   "color": "#68646a",
+   "edge": "#4b484e",
+   "img": "https://i.scdn.co/image/ab67616d0000b273d000f90d69ac64b61dacfc14",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02d000f90d69ac64b61dacfc14",
+   "url": "https://open.spotify.com/album/7sCpW2cLGcRk1zf9zi0Yqd"
+  },
+  "57": {
+   "color": "#5d4e40",
+   "edge": "#493929",
+   "img": "https://i.scdn.co/image/ab67616d0000b2735726e327fd968a6fb5974350",
+   "sm": "https://i.scdn.co/image/ab67616d00001e025726e327fd968a6fb5974350",
+   "url": "https://open.spotify.com/album/3dASAcs9QOsmoSLhHjEhCu"
+  },
+  "58": {
+   "color": "#9d968f",
+   "edge": "#a89e90",
+   "img": "https://i.scdn.co/image/ab67616d0000b2734509204d0860cc0cc67e83dc",
+   "sm": "https://i.scdn.co/image/ab67616d00001e024509204d0860cc0cc67e83dc",
+   "url": "https://open.spotify.com/album/5EyIDBAqhnlkAHqvPRwdbX"
+  },
+  "59": {
+   "color": "#72483c",
+   "edge": "#5b372c",
+   "img": "https://i.scdn.co/image/ab67616d0000b273a14b08b9a6616e121df5e8b0",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02a14b08b9a6616e121df5e8b0",
+   "url": "https://open.spotify.com/album/3PResMqFgQYBfzTnqTKwQw"
+  },
+  "6": {
+   "color": "#378db3",
+   "edge": "#358db4",
+   "img": "https://i.scdn.co/image/ab67616d0000b273d27b5404a8aa5b94856e24cc",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02d27b5404a8aa5b94856e24cc",
+   "url": "https://open.spotify.com/album/6yaiubHHJy8N8QcHy3julo"
+  },
+  "60": {
+   "color": "#635e46",
+   "edge": "#131618",
+   "img": "https://i.scdn.co/image/ab67616d0000b273c849bc0a79a44105a4258662",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02c849bc0a79a44105a4258662",
+   "url": "https://open.spotify.com/album/4pG3bKkbmReDt5QTDn3JDz"
+  },
+  "61": {
+   "color": "#747d71",
+   "edge": "#708278",
+   "img": "https://i.scdn.co/image/ab67616d0000b273d9a71c225d94b8cb6638bb91",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02d9a71c225d94b8cb6638bb91",
+   "url": "https://open.spotify.com/album/3miZDfDnP7SmOXAJXWdFmz"
+  },
+  "62": {
+   "color": "#1f1513",
+   "edge": "#000000",
+   "img": "https://i.scdn.co/image/ab67616d0000b27321ebf49b3292c3f0f575f0f5",
+   "sm": "https://i.scdn.co/image/ab67616d00001e0221ebf49b3292c3f0f575f0f5",
+   "url": "https://open.spotify.com/album/28yHV3Gdg30AiB8h8em1eW"
+  },
+  "63": {
+   "color": "#080404",
+   "edge": "#000000",
+   "img": "https://i.scdn.co/image/ab67616d0000b273cf39e4261576717ff4737bb6",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02cf39e4261576717ff4737bb6",
+   "url": "https://open.spotify.com/album/1hOK2ey9W76x9GnftSRgrw"
+  },
+  "64": {
+   "color": "#827872",
+   "edge": "#85807c",
+   "img": "https://i.scdn.co/image/ab67616d0000b273f4192c90558b79e10438b30d",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02f4192c90558b79e10438b30d",
+   "url": "https://open.spotify.com/album/1biygtq2P5qJnRIrZtxvyf"
+  },
+  "65": {
+   "color": "#6f6545",
+   "edge": "#42461d",
+   "img": "https://i.scdn.co/image/ab67616d0000b273cb0fadc7cc611f12842a05d4",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02cb0fadc7cc611f12842a05d4",
+   "url": "https://open.spotify.com/album/4TEplPGuwcu3lU2iBYtiUq"
+  },
+  "66": {
+   "color": "#59585a",
+   "edge": "#5a595b",
+   "img": "https://i.scdn.co/image/ab67616d0000b273ea42191f549dce4d9c8ecd1a",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02ea42191f549dce4d9c8ecd1a",
+   "url": "https://open.spotify.com/album/7Eoz7hJvaX1eFkbpQxC5PA"
+  },
+  "67": {
+   "color": "#515154",
+   "edge": "#3f3e41",
+   "img": "https://i.scdn.co/image/ab67616d0000b27308f7d0ab92a14ca9b0720fce",
+   "sm": "https://i.scdn.co/image/ab67616d00001e0208f7d0ab92a14ca9b0720fce",
+   "url": "https://open.spotify.com/album/2YMhPW5BiI1HW1cZ9YdFO8"
+  },
+  "68": {
+   "color": "#d8cbd6",
+   "edge": "#ffffff",
+   "img": "https://i.scdn.co/image/ab67616d0000b273ad08f4b38efbff0c0da0f252",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02ad08f4b38efbff0c0da0f252",
+   "url": "https://open.spotify.com/album/5G5UwqPsxDKpxJLX4xsyuh"
+  },
+  "69": {
+   "color": "#c1b5a2",
+   "edge": "#c0b4a0",
+   "img": "https://i.scdn.co/image/ab67616d0000b273572eeb58e8ee977b3658b67f",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02572eeb58e8ee977b3658b67f",
+   "url": "https://open.spotify.com/album/0VrE5rgQmrasa6Kg7GKqKE"
+  },
+  "7": {
+   "color": "#cdccc0",
+   "edge": "#fdfbe9",
+   "img": "https://i.scdn.co/image/ab67616d0000b27357df7ce0eac715cf70e519a7",
+   "sm": "https://i.scdn.co/image/ab67616d00001e0257df7ce0eac715cf70e519a7",
+   "url": "https://open.spotify.com/album/1bt6q2SruMsBtcerNVtpZB"
+  },
+  "70": {
+   "color": "#545154",
+   "edge": "#313236",
+   "img": "https://i.scdn.co/image/ab67616d0000b273c79a70e8167cc1a4fab83781",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02c79a70e8167cc1a4fab83781",
+   "url": "https://open.spotify.com/album/0Y7qkJVZ06tS2GUCDptzyW"
+  },
+  "71": {
+   "color": "#a99162",
+   "edge": "#aa9b68",
+   "img": "https://i.scdn.co/image/ab67616d0000b273d7f3e4d143c198d3542a775d",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02d7f3e4d143c198d3542a775d",
+   "url": "https://open.spotify.com/album/655KljKIXl42fiNDMKivbY"
+  },
+  "72": {
+   "color": "#d0a974",
+   "edge": "#dcb57d",
+   "img": "https://i.scdn.co/image/ab67616d0000b27340007250b3b5624f2c63d050",
+   "sm": "https://i.scdn.co/image/ab67616d00001e0240007250b3b5624f2c63d050",
+   "url": "https://open.spotify.com/album/2l3QxNo4QubBNmVKxLeum0"
+  },
+  "73": {
+   "color": "#9e3358",
+   "edge": "#b3366a",
+   "img": "https://i.scdn.co/image/ab67616d0000b273c3e9c9fed4906712461a35ac",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02c3e9c9fed4906712461a35ac",
+   "url": "https://open.spotify.com/album/3USQKOw0se5pBNEndu82Rb"
+  },
+  "74": {
+   "color": "#c09c7c",
+   "edge": "#faf5ed",
+   "img": "https://i.scdn.co/image/ab67616d0000b27325b055377757b3cdd6f26b78",
+   "sm": "https://i.scdn.co/image/ab67616d00001e0225b055377757b3cdd6f26b78",
+   "url": "https://open.spotify.com/album/4Uv86qWpGTxf7fU7lG5X6F"
+  },
+  "75": {
+   "color": "#564962",
+   "edge": "#393458",
+   "img": "https://i.scdn.co/image/ab67616d0000b2739e5af96086574b76499dcf70",
+   "sm": "https://i.scdn.co/image/ab67616d00001e029e5af96086574b76499dcf70",
+   "url": "https://open.spotify.com/album/7lEOKZaOpqP70UYqdLPejG"
+  },
+  "76": {
+   "color": "#6a4628",
+   "edge": "#2b2214",
+   "img": "https://i.scdn.co/image/ab67616d0000b27312cf02516dc5de81b4815b24",
+   "sm": "https://i.scdn.co/image/ab67616d00001e0212cf02516dc5de81b4815b24",
+   "url": "https://open.spotify.com/album/295ykF5lEp4sZseuob1qTu"
+  },
+  "77": {
+   "color": "#828e98",
+   "edge": "#717b87",
+   "img": "https://i.scdn.co/image/ab67616d0000b273b738367ec6cdbd3e29d7efdf",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02b738367ec6cdbd3e29d7efdf",
+   "url": "https://open.spotify.com/album/4uehIELOvaBf8ZbhQGrhkd"
+  },
+  "78": {
+   "color": "#905a54",
+   "edge": "#a87b77",
+   "img": "https://i.scdn.co/image/ab67616d0000b2734d786025f2de787735adb7cc",
+   "sm": "https://i.scdn.co/image/ab67616d00001e024d786025f2de787735adb7cc",
+   "url": "https://open.spotify.com/album/3Jxbxc50mckc4xrw2dg4yD"
+  },
+  "79": {
+   "color": "#afa9a7",
+   "edge": "#e6e6e7",
+   "img": "https://i.scdn.co/image/ab67616d0000b273c5649add07ed3720be9d5526",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02c5649add07ed3720be9d5526",
+   "url": "https://open.spotify.com/album/3mH6qwIy9crq0I9YQbOuDf"
+  },
+  "8": {
+   "color": "#635659",
+   "edge": "#d0c1c1",
+   "img": "https://i.scdn.co/image/ab67616d0000b2738a2ce3f148f57584269c3782",
+   "sm": "https://i.scdn.co/image/ab67616d00001e028a2ce3f148f57584269c3782",
+   "url": "https://open.spotify.com/album/2umoqwMrmjBBPeaqgYu6J9"
+  },
+  "80": {
+   "color": "#c58c73",
+   "edge": "#d8957d",
+   "img": "https://i.scdn.co/image/ab67616d0000b273d0f19de33459c832e50d6ecd",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02d0f19de33459c832e50d6ecd",
+   "url": "https://open.spotify.com/album/5fxYu3rqjCNTSPKN8mtEl2"
+  },
+  "81": {
+   "color": "#b7aea1",
+   "edge": "#d8c9bd",
+   "img": "https://i.scdn.co/image/ab67616d0000b2736e2a79e50b23f1409a449eea",
+   "sm": "https://i.scdn.co/image/ab67616d00001e026e2a79e50b23f1409a449eea",
+   "url": "https://open.spotify.com/album/46BXsx30qaCaAyyGtWyx7e"
+  },
+  "82": {
+   "color": "#715153",
+   "edge": "#594445",
+   "img": "https://i.scdn.co/image/ab67616d0000b27330d2b883196a6d50c5af952e",
+   "sm": "https://i.scdn.co/image/ab67616d00001e0230d2b883196a6d50c5af952e",
+   "url": "https://open.spotify.com/album/0ihYToxMgYcuHuxOKjGQKO"
+  },
+  "83": {
+   "color": "#644f3a",
+   "edge": "#312924",
+   "img": "https://i.scdn.co/image/ab67616d0000b2735aaa2395bb5c2016c1e2f6f0",
+   "sm": "https://i.scdn.co/image/ab67616d00001e025aaa2395bb5c2016c1e2f6f0",
+   "url": "https://open.spotify.com/album/6SNMenG3NjZyqgI5p4Hcmg"
+  },
+  "84": {
+   "color": "#0f1316",
+   "edge": "#0d1114",
+   "img": "https://i.scdn.co/image/ab67616d0000b273ff191d7fbdb5a13eaf84132b",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02ff191d7fbdb5a13eaf84132b",
+   "url": "https://open.spotify.com/album/6mUdeDZCsExyJLMdAfDuwh"
+  },
+  "85": {
+   "color": "#a7af88",
+   "edge": "#b3be99",
+   "img": "https://i.scdn.co/image/ab67616d0000b2736462162d227ec2be2ebee12d",
+   "sm": "https://i.scdn.co/image/ab67616d00001e026462162d227ec2be2ebee12d",
+   "url": "https://open.spotify.com/album/0DFYbYCcHCEJPcN1hODG6K"
+  },
+  "86": {
+   "color": "#484836",
+   "edge": "#626152",
+   "img": "https://i.scdn.co/image/ab67616d0000b27300d037dd3dfb578da4692088",
+   "sm": "https://i.scdn.co/image/ab67616d00001e0200d037dd3dfb578da4692088",
+   "url": "https://open.spotify.com/album/1jWmEhn3ggaL6isoyLfwBn"
+  },
+  "87": {
+   "color": "#706a69",
+   "edge": "#672c38",
+   "img": "https://i.scdn.co/image/ab67616d0000b2733f29c5269be5a4e9c4611d7a",
+   "sm": "https://i.scdn.co/image/ab67616d00001e023f29c5269be5a4e9c4611d7a",
+   "url": "https://open.spotify.com/album/3Q0zkOZEOC855ErOOJ1AdO"
+  },
+  "88": {
+   "color": "#7e6a60",
+   "edge": "#423937",
+   "img": "https://i.scdn.co/image/ab67616d0000b273e464904cc3fed2b40fc55120",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02e464904cc3fed2b40fc55120",
+   "url": "https://open.spotify.com/album/6fQElzBNTiEMGdIeY0hy5l"
+  },
+  "89": {
+   "color": "#2e1f1e",
+   "edge": "#120c10",
+   "img": "https://i.scdn.co/image/ab67616d0000b273b5e18a80757ba2f787213d21",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02b5e18a80757ba2f787213d21",
+   "url": "https://open.spotify.com/album/3qr4pTBWEU1SVf01j6RAx3"
+  },
+  "9": {
+   "color": "#74544f",
+   "edge": "#83393e",
+   "img": "https://i.scdn.co/image/ab67616d0000b2733b5e52dc6433b80b060ce1df",
+   "sm": "https://i.scdn.co/image/ab67616d00001e023b5e52dc6433b80b060ce1df",
+   "url": "https://open.spotify.com/album/4WD4pslu83FF6oMa1e19mF"
+  },
+  "90": {
+   "color": "#363233",
+   "edge": "#484545",
+   "img": "https://i.scdn.co/image/ab67616d0000b273a2507ac7f34640ac11b3f31b",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02a2507ac7f34640ac11b3f31b",
+   "url": "https://open.spotify.com/album/5EVlXlHbRQI8ybuNt4ArXI"
+  },
+  "91": {
+   "color": "#8f7b6f",
+   "edge": "#bbaaa0",
+   "img": "https://i.scdn.co/image/ab67616d0000b27394971620d6c7f0805855ae6f",
+   "sm": "https://i.scdn.co/image/ab67616d00001e0294971620d6c7f0805855ae6f",
+   "url": "https://open.spotify.com/album/4KT6G8fj8EEIfsyr75hbgc"
+  },
+  "92": {
+   "color": "#b79375",
+   "edge": "#a38e81",
+   "img": "https://i.scdn.co/image/ab67616d0000b27319dcd95d28b63d10164327f2",
+   "sm": "https://i.scdn.co/image/ab67616d00001e0219dcd95d28b63d10164327f2",
+   "url": "https://open.spotify.com/album/3uFZf8rykoHo7XMIQVYW6r"
+  },
+  "93": {
+   "color": "#674836",
+   "edge": "#4b382f",
+   "img": "https://i.scdn.co/image/ab67616d0000b273f27571e59cac2e7a4624c9c4",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02f27571e59cac2e7a4624c9c4",
+   "url": "https://open.spotify.com/album/6UkdyvPElK6JDkyeRClbI2"
+  },
+  "94": {
+   "color": "#692723",
+   "edge": "#1d1b1e",
+   "img": "https://i.scdn.co/image/ab67616d0000b27313aa419336db598eb2674b1a",
+   "sm": "https://i.scdn.co/image/ab67616d00001e0213aa419336db598eb2674b1a",
+   "url": "https://open.spotify.com/album/3FTcomSFg2zWSqWLRgBYpv"
+  },
+  "95": {
+   "color": "#443327",
+   "edge": "#271b16",
+   "img": "https://i.scdn.co/image/ab67616d0000b273d868e1a429f8c8255932e37f",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02d868e1a429f8c8255932e37f",
+   "url": "https://open.spotify.com/album/7DaRJYguJ6xBICQqiJRiWp"
+  },
+  "96": {
+   "color": "#575757",
+   "edge": "#595959",
+   "img": "https://i.scdn.co/image/ab67616d0000b273ace3e7aae0b7c78bbe1c4f35",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02ace3e7aae0b7c78bbe1c4f35",
+   "url": "https://open.spotify.com/album/0BiNb8HYR4JvuxUa31Z58Q"
+  },
+  "97": {
+   "color": "#7e6154",
+   "edge": "#5c493e",
+   "img": "https://i.scdn.co/image/ab67616d0000b2732127e0afac383fb73d533a7d",
+   "sm": "https://i.scdn.co/image/ab67616d00001e022127e0afac383fb73d533a7d",
+   "url": "https://open.spotify.com/album/5gzLOflH95LkKYE6XSXE9k"
+  },
+  "98": {
+   "color": "#5d5565",
+   "edge": "#615868",
+   "img": "https://i.scdn.co/image/ab67616d0000b273a1601ac181badf6013e0c936",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02a1601ac181badf6013e0c936",
+   "url": "https://open.spotify.com/album/3iC6dJobZulVXp0F4Bojig"
+  },
+  "99": {
+   "color": "#705140",
+   "edge": "#65584c",
+   "img": "https://i.scdn.co/image/ab67616d0000b273563151cc3a0528d8228998c8",
+   "sm": "https://i.scdn.co/image/ab67616d00001e02563151cc3a0528d8228998c8",
+   "url": "https://open.spotify.com/album/6x9s2ObPdpATZgrwxsk9c0"
+  }
+ },
+ "miss": [],
+ "updated": "2027-01-01T22:40:59Z"
+}
