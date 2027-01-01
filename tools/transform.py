@@ -161,6 +161,14 @@ HL = r"""
 hook='document.querySelectorAll(".head[data-role]").forEach(function(h){h.addEventListener("click",function(){pick(h.dataset.role);detail.scrollIntoView({behavior:"smooth",block:"start"})})});'
 assert hook in js
 js = js.replace(hook, hook+HL, 1)
+
+# ---- LEGO: official set photos from Brickset on every card
+old_card = """'<article class="lcard"><div class="lbox bk-'+b+'"><span class="lnum">'"""
+new_card = """'<article class="lcard"><div class="lbox bk-'+b+'"><img class="limg" src="https://images.brickset.com/sets/images/'+(String(x[0]).indexOf("-")>0?x[0]:x[0]+"-1")+'.jpg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add(\\'noimg\\');this.remove()"><span class="lnum">'"""
+assert old_card in js, 'card markup not found'
+js = js.replace(old_card, new_card, 1)
+body = body.replace('<p class="lgcount" id="lg-count" aria-live="polite"></p>', '<p class="lgcount" id="lg-count" aria-live="polite"></p>', 1)
+body = body.replace('<footer><span>© 2027 Alexis Lopez · Utah</span>', '<footer><span>© 2027 Alexis Lopez · Utah · LEGO set images via Brickset</span>', 1)
 pathlib.Path(out/'assets/site.js').write_text(js.strip() + '\n')
 
 RACE = pathlib.Path('raceday.css').read_text()

@@ -370,7 +370,7 @@
     grid.className="shelf3"+(lgList==="want"?" wish":"");
     grid.innerHTML=list.map(function(x){
       var b=brick(x[2]);
-      return '<article class="lcard"><div class="lbox bk-'+b+'"><span class="lnum">'+esc(x[0])+'</span><span class="lyr">'+x[4]+'</span>'+(lgList==="want"?'<span class="lwant">Wanted</span>':"")+'</div><div class="lbody"><span class="lth">'+esc(x[2])+(x[3]&&x[3]!=="Miscellaneous"&&x[3]!=="General"?' · '+esc(x[3]):"")+'</span><h3>'+esc(x[1])+'</h3><p class="lpc"><b>'+num(x[5])+'</b> pieces'+(x[6]?' · <b>'+x[6]+'</b> minifig'+(x[6]>1?"s":""):"")+'</p></div></article>';
+      return '<article class="lcard"><div class="lbox bk-'+b+'"><img class="limg" src="https://images.brickset.com/sets/images/'+(String(x[0]).indexOf("-")>0?x[0]:x[0]+"-1")+'.jpg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add(\'noimg\');this.remove()"><span class="lnum">'+esc(x[0])+'</span><span class="lyr">'+x[4]+'</span>'+(lgList==="want"?'<span class="lwant">Wanted</span>':"")+'</div><div class="lbody"><span class="lth">'+esc(x[2])+(x[3]&&x[3]!=="Miscellaneous"&&x[3]!=="General"?' · '+esc(x[3]):"")+'</span><h3>'+esc(x[1])+'</h3><p class="lpc"><b>'+num(x[5])+'</b> pieces'+(x[6]?' · <b>'+x[6]+'</b> minifig'+(x[6]>1?"s":""):"")+'</p></div></article>';
     }).join("");
   }
   function setTab(which){

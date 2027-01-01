@@ -729,3 +729,14 @@ html,body{background:#fff;color-scheme:light only}
 .jhl::before{content:"";position:absolute;left:0;right:0;top:14px;height:1px;background:var(--line)}
 .jhl-span{display:none}
 .jhl-dot{top:7px!important}
+/* LEGO cards with set photos */
+.lbox{height:170px;background:#fff!important;align-items:flex-end;padding:10px 12px;border-bottom:1px solid var(--line)}
+.limg{position:absolute;inset:10px 10px 30px;width:calc(100% - 20px);height:calc(100% - 40px);object-fit:contain}
+.lbox .lnum{position:relative;z-index:1;font-size:20px;background:#fff;padding:0 4px 0 0}
+.lbox .lyr{position:relative;z-index:1;background:#fff;padding-left:4px}
+.lbox.noimg{background:var(--callout)!important}
+.lbox.noimg .lnum{font-size:34px;background:none}
+.lcard:hover .lbox{background:#fff!important}
+.lcard:hover .limg{transform:scale(1.04)}
+.limg{transition:transform .3s ease}
+.shelf3.wish .lbox{background:#fff!important}
