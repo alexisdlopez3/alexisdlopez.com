@@ -252,6 +252,11 @@ _m = body.index('</main>')
 body = body[:_m] + pathlib.Path('built/built.html').read_text() + body[_m:]
 js = js.replace('var pages=["home","work","running","lego","music"];','var pages=["home","work","running","lego","music","built"];',1)
 pathlib.Path(out/'assets/site.js').write_text(js.strip() + '\n')
+_r = body.index('<figure class="chart" aria-labelledby="same-title">')
+body = body[:_r] + pathlib.Path('running/tl.html').read_text() + '\n  ' + body[_r:]
+js = js.rstrip()
+js = js[:js.rfind('})();')] + pathlib.Path('running/tl.js').read_text() + '})();\n'
+pathlib.Path(out/'assets/site.js').write_text(js)
 html = HEAD + body + '<script src="assets/site.js"></script>\n</body>\n</html>\n'
 pathlib.Path(out/'index.html').write_text(html)
 print('ok', len(html), len(js), len(css_main))

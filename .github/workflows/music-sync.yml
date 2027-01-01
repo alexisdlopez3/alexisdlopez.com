@@ -22,12 +22,32 @@ jobs:
           python-version: "3.12"
       - name: Install Pillow
         run: pip install --quiet pillow
-      - name: Pull sheet and Spotify data
+      - name: Unlock Strava token
         env:
+          STRAVA_KEY: ${{ secrets.STRAVA_KEY }}
+        run: |
+          if [ -f data/.strava.enc ] && [ -n "$STRAVA_KEY" ]; then
+            openssl enc -d -aes-256-cbc -pbkdf2 -in data/.strava.enc -out /tmp/strava_token -pass env:STRAVA_KEY
+          fi
+      - name: Pull sheet, Spotify, and Strava data
+        env:
+          STRAVA_CLIENT_ID: ${{ secrets.STRAVA_CLIENT_ID }}
+          STRAVA_CLIENT_SECRET: ${{ secrets.STRAVA_CLIENT_SECRET }}
           SPOTIFY_CLIENT_ID: ${{ secrets.SPOTIFY_CLIENT_ID }}
           SPOTIFY_CLIENT_SECRET: ${{ secrets.SPOTIFY_CLIENT_SECRET }}
           SPOTIFY_REFRESH_TOKEN: ${{ secrets.SPOTIFY_REFRESH_TOKEN }}
         run: python tools/sync.py
+      - name: Lock Strava token
+        if: always()
+        env:
+          STRAVA_KEY: ${{ secrets.STRAVA_KEY }}
+        run: |
+          if [ -f /tmp/strava_token ] && [ -n "$STRAVA_KEY" ]; then
+            openssl enc -aes-256-cbc -pbkdf2 -salt -in /tmp/strava_token -out /tmp/strava.enc -pass env:STRAVA_KEY
+            # only replace the file when the token actually changed
+            if ! openssl enc -d -aes-256-cbc -pbkdf2 -in data/.strava.enc -pass env:STRAVA_KEY 2>/dev/null | cmp -s - /tmp/strava_token; then cp /tmp/strava.enc data/.strava.enc; fi
+            rm -f /tmp/strava_token
+          fi
       - name: Commit changes
         if: always()
         run: |

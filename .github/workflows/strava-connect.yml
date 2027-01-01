@@ -1,0 +1,32 @@
+name: Strava connect
+on:
+  workflow_dispatch:
+    inputs:
+      code:
+        description: "The code shown on alexisdlopez.com/strava-connect/ (works once, for a few minutes)"
+        required: true
+permissions:
+  contents: write
+jobs:
+  connect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+      - name: Exchange the code for a token
+        env:
+          STRAVA_CODE: ${{ inputs.code }}
+          STRAVA_CLIENT_ID: ${{ secrets.STRAVA_CLIENT_ID }}
+          STRAVA_CLIENT_SECRET: ${{ secrets.STRAVA_CLIENT_SECRET }}
+        run: python3 tools/strava_connect.py
+      - name: Save the token, encrypted
+        env:
+          STRAVA_KEY: ${{ secrets.STRAVA_KEY }}
+        run: |
+          test -n "$STRAVA_KEY" || { echo "Add the STRAVA_KEY secret first"; exit 1; }
+          openssl enc -aes-256-cbc -pbkdf2 -salt -in /tmp/strava_token -out data/.strava.enc -pass env:STRAVA_KEY
+          rm -f /tmp/strava_token
+          git config user.name "music-sync bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/.strava.enc
+          git commit -m "Connect Strava" && git push

@@ -255,10 +255,66 @@ def sync_covers(limit=500):
     print(f"covers: looked up {len(todo)}, found {found}, total {len(cv['albums'])}, changed={changed}")
     return changed
 
+# ---------- 4. Strava -> running.json (training log; no maps, no start times, no locations)
+STRAVA_TOKEN_FILE = os.environ.get("STRAVA_TOKEN_FILE", "/tmp/strava_token")
+RUN_TYPES = {"Run", "TrailRun", "VirtualRun"}
+STRENGTH_TYPES = {"WeightTraining", "Crossfit", "Workout"}
+
+def build_running(acts, today=None):
+    """acts: list of dicts with date (YYYY-MM-DD local), type, meters, secs, elev_m, name."""
+    from datetime import date
+    today = today or datetime.now(timezone(timedelta(hours=-7))).date()
+    d = lambda s: date.fromisoformat(s)
+    yr = [a for a in acts if (today - d(a["date"])).days < 365]
+    runs = [a for a in yr if a["type"] in RUN_TYPES]
+    mi = lambda m: round(m / 1609.344, 2)
+    longest = max(runs, key=lambda a: a["meters"], default=None)
+    monday = today - timedelta(days=today.weekday())
+    weeks = []
+    for w in range(15, -1, -1):
+        start = monday - timedelta(weeks=w); end = start + timedelta(days=7)
+        wr = [a for a in acts if a["type"] in RUN_TYPES and start <= d(a["date"]) < end]
+        ws = [a for a in acts if a["type"] in STRENGTH_TYPES and start <= d(a["date"]) < end]
+        weeks.append({"start": start.isoformat(), "miles": round(sum(mi(a["meters"]) for a in wr), 1), "runs": len(wr), "strength": len(ws)})
+    recent = []
+    for a in sorted([a for a in acts if a["type"] in RUN_TYPES], key=lambda a: a["date"], reverse=True)[:6]:
+        m = mi(a["meters"]); pace = round(a["secs"] / m) if m else 0
+        recent.append({"date": a["date"], "name": a["name"], "type": a["type"], "miles": round(m, 2), "pace": pace})
+    return {
+        "source": "Strava",
+        "totals": {"miles": round(sum(mi(a["meters"]) for a in runs)), "runs": len(runs),
+                   "hours": round(sum(a["secs"] for a in runs) / 3600), "strength": sum(1 for a in yr if a["type"] in STRENGTH_TYPES),
+                   "elev_ft": round(sum(a["elev_m"] for a in runs) * 3.28084),
+                   "longest_mi": round(mi(longest["meters"]), 1) if longest else 0, "longest_name": longest["name"] if longest else ""},
+        "week": weeks[-1], "weeks": weeks, "recent": recent, "since": min((a["date"] for a in acts), default="")}
+
+def sync_strava():
+    cid, sec = os.environ.get("STRAVA_CLIENT_ID", "").strip(), os.environ.get("STRAVA_CLIENT_SECRET", "").strip()
+    if not (cid and sec and os.path.exists(STRAVA_TOKEN_FILE)):
+        print("strava: not connected yet, skipping"); return False
+    ref = open(STRAVA_TOKEN_FILE).read().strip()
+    body = urllib.parse.urlencode({"client_id": cid, "client_secret": sec, "grant_type": "refresh_token", "refresh_token": ref}).encode()
+    tok = json.loads(get("https://www.strava.com/oauth/token", {"Content-Type": "application/x-www-form-urlencoded"}, body))
+    if tok.get("refresh_token") and tok["refresh_token"] != ref:
+        open(STRAVA_TOKEN_FILE, "w").write(tok["refresh_token"])  # Strava rotates tokens; the workflow re-encrypts this
+    after = int((datetime.now(timezone.utc) - timedelta(days=380)).timestamp())
+    acts, page = [], 1
+    while page < 10:
+        url = f"https://www.strava.com/api/v3/athlete/activities?after={after}&per_page=200&page={page}"
+        batch = json.loads(get(url, {"Authorization": "Bearer " + tok["access_token"]}))
+        if not batch: break
+        for a in batch:
+            acts.append({"date": a["start_date_local"][:10], "type": a.get("sport_type") or a.get("type"), "meters": a.get("distance", 0),
+                         "secs": a.get("moving_time", 0), "elev_m": a.get("total_elevation_gain", 0), "name": a.get("name", "")})
+        page += 1
+    changed = save("running.json", build_running(acts))
+    print(f"strava: {len(acts)} activities, changed={changed}")
+    return changed
+
 if __name__ == "__main__":
     os.makedirs(DATA, exist_ok=True)
     ok = True
-    for step in (sync_sheet, sync_spotify, sync_covers):
+    for step in (sync_sheet, sync_spotify, sync_covers, sync_strava):
         try:
             step()
         except Exception as e:  # one failing source shouldn't block the other

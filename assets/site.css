@@ -768,6 +768,30 @@ footer a{color:inherit;font-weight:700;text-decoration:underline;text-underline-
 .rm-how ul{margin:10px 0 0;padding-left:20px;line-height:1.5}
 .rm-how li{margin-bottom:4px}
 @media (max-width:760px){#built .bt-grid{grid-template-columns:1fr}}
+/* v17 · Running: live training log from Strava */
+.tl{margin-top:20px}
+.tl-head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+.tl-head h3{margin:0}
+.tl-live{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:700;color:#FC4C02;background:#FFF1EA;border-radius:999px;padding:4px 10px}
+.tl-live i{width:7px;height:7px;border-radius:50%;background:#FC4C02;box-shadow:0 0 0 3px rgba(252,76,2,.2)}
+.tl-figs{margin:16px 0 8px}
+.tl-grid{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:28px;margin-top:12px}
+.tl h4{font-size:15px;font-weight:800;color:var(--navy);margin:0 0 4px}
+.tl-weeks figcaption .sub{margin:0 0 10px}
+.tl-bars{display:grid;grid-template-columns:repeat(16,minmax(0,1fr));gap:6px;align-items:end;height:200px;padding-bottom:22px;position:relative}
+.tlb{position:relative;height:100%;display:flex;flex-direction:column;justify-content:flex-end;align-items:center}
+.tlc{display:block;width:100%;min-height:2px;border-radius:4px 4px 0 0;background:#C9D8EC}
+.tlb.now .tlc{background:var(--navy)}
+.tlv{font-size:11px;font-weight:700;color:var(--muted);margin-bottom:4px}
+.tld{display:flex;gap:2px;height:8px;margin-top:5px}
+.tld i{width:5px;height:5px;border-radius:50%;background:var(--brand)}
+.tlx{position:absolute;bottom:-20px;left:0;font-size:11px;color:var(--muted);white-space:nowrap}
+.tl-recent ol{list-style:none;margin:8px 0 0;padding:0}
+.tl-recent li{display:grid;grid-template-columns:56px 1fr auto auto;gap:10px;align-items:baseline;padding:9px 0;border-bottom:1px solid #E6EBF2;font-size:14px}
+.tlr-d{color:var(--muted);font-size:13px}.tlr-n{color:var(--ink);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.tlr-m{font-weight:700;color:var(--navy)}.tlr-p{color:var(--muted);font-variant-numeric:tabular-nums;font-size:13px}
+.tl-how{margin-top:18px}
+@media (max-width:860px){.tl-grid{grid-template-columns:1fr}.tl-bars{gap:3px}.tlv{font-size:9px}}
 
 /* ===== v10 · Music: turntable from above, last four, wooden record shelf ===== */
 #music{--wall:#4A5568;--wall2:#3A4353;--wall3:#2C3340;--ink2:#262320;--gold:#E2A93B;--brick:#9E3B2C;--paper:#FBF7F0;

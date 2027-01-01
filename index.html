@@ -133,6 +133,36 @@
     <div class="fig"><b>50k</b><span>first ultra, Mid Mountain 2026</span></div>
   </div>
 
+    <section class="chart tl" id="tl" aria-labelledby="tl-title" hidden>
+    <div class="tl-head">
+      <div><h3 id="tl-title">Training log</h3><p class="sub">Live from Strava, past 12 months<span id="tl-upd"></span>.</p></div>
+      <span class="tl-live"><i></i>Live</span>
+    </div>
+    <div class="figs tl-figs">
+      <div class="fig"><b id="tl-miles">–</b><span>miles run</span></div>
+      <div class="fig"><b id="tl-runs">–</b><span>runs</span></div>
+      <div class="fig"><b id="tl-strength">–</b><span>strength sessions</span></div>
+      <div class="fig"><b id="tl-week">–</b><span>miles this week</span></div>
+    </div>
+    <div class="tl-grid">
+      <figure class="tl-weeks" aria-labelledby="tlw-title">
+        <figcaption><h4 id="tlw-title">Miles per week</h4><p class="sub">Last 16 weeks. Dots are strength sessions.</p></figcaption>
+        <div class="tl-bars" id="tl-bars" role="img"></div>
+      </figure>
+      <div class="tl-recent">
+        <h4>Recent runs</h4>
+        <ol id="tl-list"></ol>
+      </div>
+    </div>
+    <details class="rm-how tl-how"><summary>How this works</summary>
+      <ul>
+        <li>My Garmin watch syncs every run and lift to Strava.</li>
+        <li>Every 15 minutes, a scheduled GitHub job pulls the numbers from Strava and updates this section.</li>
+        <li>Only totals, dates, distances, and paces are published. No maps, start times, or locations.</li>
+      </ul>
+    </details>
+  </section>
+
   <figure class="chart" aria-labelledby="same-title">
     <figcaption>
       <h3 id="same-title">Same race, every year</h3>
