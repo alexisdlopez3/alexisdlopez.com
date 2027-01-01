@@ -76,6 +76,8 @@ def sync_sheet():
         for key, prefix in (("kids", "for the kids"), ("run", "for running")):
             v = col(row, prefix)
             if v and v.lower() not in ("no", "n", "false"):
+                if yes(v):  # a plain "Yes" gets the site's usual label
+                    v = "Kid approved" if key == "kids" else "Running"
                 d[key] = v
         for key, prefix in (("review", "overall vibe"), ("fav", "top favorite"), ("kid", "kid pass")):
             v = col(row, prefix)
