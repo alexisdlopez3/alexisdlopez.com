@@ -38,7 +38,7 @@
   /* Key projects per role, from Alexis's career inventory: [title, summary, impact] */
   var PROJ={
     q7:[
-      ["Press Ganey Forsta integration","Led the People workstream for Day 0 and Day 2: acquired employees moved onto Qualtrics systems, HR support, and benefits, with legal entity transfers in six countries.","3,500 employees · 18 countries"],
+      ["Press Ganey Forsta integration","Led the People workstream through a 12-month integration, from pre-close planning through close to organization integration and alignment: Qualtrics systems, HR support, benefits, and legal entity transfers in six countries.","3,500 employees · 18 countries"],
       ["Hourly and pay-frequency conversion","Senior sponsor and decision maker, with employment counsel, for moving US salaried non-exempt employees to hourly pay. My team led the system build, communications, and manager training.","About 200 employees · live Dec 2026"],
       ["Raising trust to raise engagement","My team found trust in senior leadership was the biggest driver of engagement, then partnered with L&D, the brand team, and executives to build it.","Drove a 25-point increase in engagement"],
       ["SuccessFactors recovery","Led the recovery program that made SuccessFactors work, then delivered Position Management and moved analytics onto Crunchr.","Payroll errors under 0.1%"]

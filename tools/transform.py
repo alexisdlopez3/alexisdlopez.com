@@ -113,6 +113,7 @@ assert 'studs' not in body.split('id="lego"')[1][:2000]
 
 # ---- JS content edits (approved public numbers)
 edits = [
+ ('"Led the People workstream for Day 0 and Day 2: acquired employees moved onto Qualtrics systems, HR support, and benefits, with legal entity transfers in six countries."', '"Led the People workstream through a 12-month integration, from pre-close planning through close to organization integration and alignment: Qualtrics systems, HR support, benefits, and legal entity transfers in six countries."'),
  ('"Engagement 43% \\u2192 68% (2023\\u20132025)"', '"Drove a 25-point increase in engagement"'),
  ('"Engagement 43% → 68% (2023–2025)"', '"Drove a 25-point increase in engagement"'),
  ('"Women at L8+: 9% → 23% (2018–2021)"', '"Monthly reports for every leader"'),
@@ -122,7 +123,7 @@ edits = [
 ]
 for a, b in edits:
     js = js.replace(a, b)
-for bad in ['43%', '9% →', '15.6%', '138 promoted', '€35k']:
+for bad in ['Day 0','43%', '9% →', '15.6%', '138 promoted', '€35k']:
     assert bad not in js, bad
 # accents: one orange accent everywhere
 js = sub1(r'el\.style\.setProperty\("--accent",.*?\);', 'el.style.setProperty("--accent","var(--brand)");', js)
