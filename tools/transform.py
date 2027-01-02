@@ -257,6 +257,23 @@ body = body[:_r] + pathlib.Path('running/tl.html').read_text() + '\n  ' + body[_
 js = js.rstrip()
 js = js[:js.rfind('})();')] + pathlib.Path('running/tl.js').read_text() + '})();\n'
 pathlib.Path(out/'assets/site.js').write_text(js)
+# ---- v18: AI highlights on Home and Work
+_home_anchor = '<section class="rd-tiles"'
+body = body.replace(_home_anchor, pathlib.Path('ai/homeband.html').read_text() + '\n' + _home_anchor, 1)
+body = body.replace('People leader. Ultra finisher. Builder of very large LEGO ships.', 'People leader who builds with AI. Ultra finisher. Builder of very large LEGO ships.', 1)
+_heads = '<div class="heads">'
+body = body.replace(_heads, _heads + '\n' + pathlib.Path('ai/aihead.html').read_text(), 1)
+def _tag(title, tags):
+    global body
+    key = '<h3>' + title + '</h3>'
+    assert key in body, title
+    body = body.replace(key, '<span class="htags">' + ''.join('<i>'+x+'</i>' for x in tags) + '</span>' + key, 1)
+_tag('One front door for employee questions', ['AI', 'Systems'])
+_tag('From attrition reports to workforce insight', ['Data'])
+_tag('Moving people data to a new home', ['Systems'])
+_tag('Leading the people side of a $6.75 billion acquisition', ['Systems'])
+_j = body.index('<div class="journey"')
+body = body[:_j] + pathlib.Path('ai/workstrip.html').read_text() + '\n  ' + body[_j:]
 html = HEAD + body + '<script src="assets/site.js"></script>\n</body>\n</html>\n'
 pathlib.Path(out/'index.html').write_text(html)
 print('ok', len(html), len(js), len(css_main))
