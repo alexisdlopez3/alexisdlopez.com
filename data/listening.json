@@ -6,7 +6,7 @@
    "finished": "2027-01-01T20:31:12.842Z",
    "first_played": "2027-01-01T08:29:06.671Z",
    "img": "https://i.scdn.co/image/ab67616d00001e028b9cf42f267a8c162b9594b1",
-   "last_played": "2027-01-01T20:32:58.069Z",
+   "last_played": "2027-01-02T04:29:36.253Z",
    "played": [
     "40P5fjk0H3Zo7yBW9zQbBR",
     "14NLKVg17AHF8Xr7sfxpv3",
@@ -62,6 +62,21 @@
    "rank": 21,
    "total": 8
   },
+  "48D1hRORqJq52qsnUYZX56": {
+   "album": "The Rise and Fall of Ziggy Stardust and the Spiders from Mars (2012 Remaster)",
+   "artist": "David Bowie",
+   "finished": null,
+   "first_played": "2027-01-02T04:36:48.135Z",
+   "img": "https://i.scdn.co/image/ab67616d00001e02c41f4e1133b0e6c5fcf58680",
+   "last_played": "2027-01-02T04:45:01.970Z",
+   "played": [
+    "1JIzFhI9Lt5FyslawmHCBi",
+    "1bo6xzrCrK7ocEirC5rrZk",
+    "6mib3N4E8PZHAGQ3xy7bho"
+   ],
+   "rank": 40,
+   "total": 11
+  },
   "5WndWfzGwCkHzAbQXVkg2V": {
    "album": "I Never Loved a Man the Way I Love You",
    "artist": "Aretha Franklin",
@@ -84,7 +99,7 @@
    "total": 14
   }
  },
- "cursor": 1798835578001,
+ "cursor": 1798865101001,
  "finished": [
   {
    "album": "Reasonable Doubt",
@@ -104,14 +119,14 @@
   }
  ],
  "now": {
-  "album": "Horses",
-  "artist": "Patti Smith",
-  "finished": true,
-  "img": "https://i.scdn.co/image/ab67616d00001e028b9cf42f267a8c162b9594b1",
-  "last_played": "2027-01-01T20:32:58.069Z",
-  "played": 8,
-  "rank": 26,
-  "total": 8
+  "album": "The Rise and Fall of Ziggy Stardust and the Spiders from Mars (2012 Remaster)",
+  "artist": "David Bowie",
+  "finished": false,
+  "img": "https://i.scdn.co/image/ab67616d00001e02c41f4e1133b0e6c5fcf58680",
+  "last_played": "2027-01-02T04:45:01.970Z",
+  "played": 3,
+  "rank": 40,
+  "total": 11
  },
- "updated": "2027-01-01T22:37:45Z"
+ "updated": "2027-01-02T04:48:00Z"
 }

@@ -1,44 +1,7 @@
 {
  "albums": {
-  "1": {
-   "kid": "Yes",
-   "kids": "Kid approved",
-   "review": "Feels like an album that has influenced many.",
-   "stars": 5
-  },
-  "10": {
-   "heard": "Yes",
-   "stars": 5
-  },
-  "11": {
-   "fav": "Elenore Rigby!",
-   "kid": "Elenore Rigby!",
-   "review": "Meh - surprised how high this is outside of Eleanore Rigby",
-   "stars": 2
-  },
-  "111": {
-   "heard": "Yes"
-  },
   "115": {
    "heard": "Yes"
-  },
-  "15": {
-   "kids": "Teens",
-   "run": "Running",
-   "stars": 4
-  },
-  "16": {
-   "heard": "Yes",
-   "kids": "Kid approved",
-   "stars": 3
-  },
-  "169": {
-   "fav": "Vienna, Moving Out",
-   "heavy": true,
-   "kid": "All",
-   "kids": "Kid approved",
-   "review": "There is a reason he is considered one of the greatest song writers. Also great hooks. Very of the time. Scenes from an Italian Restaurant - surprisingly fun",
-   "stars": 5
   },
   "175": {
    "heard": "Yes"
@@ -46,120 +9,17 @@
   "19": {
    "heard": "Yes"
   },
-  "192": {
+  "312": {
    "heard": "Yes"
-  },
-  "2": {
-   "heavy": true,
-   "kids": "Kid approved",
-   "run": "Yes - Trails",
-   "stars": 5
-  },
-  "20": {
-   "heard": "Yes",
-   "heavy": true,
-   "kids": "Kid approved",
-   "stars": 5
-  },
-  "204": {
-   "heard": "Yes"
-  },
-  "21": {
-   "kids": "Kid approved",
-   "review": "Very American and understand his appeal but not for me. I'll listen to it a few times though."
-  },
-  "224": {
-   "heard": "Yes",
-   "stars": 5
-  },
-  "25": {
-   "fav": "Feel The Earth Move",
-   "heavy": true,
-   "kid": "Yes",
-   "kids": "Kid approved",
-   "review": "Every song is a hit",
-   "run": "Yes - Trails",
-   "stars": 5
-  },
-  "26": {
-   "fav": "Gloria",
-   "kids": "Teens",
-   "review": "Probably isn't for me long term, but cool to hear something that probably influenced artists I really like (Regina Spektor, Fiona Apple). Madi would like it because it's also Kate Bush-like.",
-   "stars": 4
-  },
-  "266": {
-   "heavy": true,
-   "kids": "Kid approved",
-   "run": "Running",
-   "stars": 5
-  },
-  "277": {
-   "heard": "Yes"
-  },
-  "294": {
-   "heard": "Yes",
-   "stars": 5
-  },
-  "297": {
-   "stars": 2
-  },
-  "298": {
-   "heavy": true,
-   "kids": "Kid approved"
-  },
-  "299": {
-   "heavy": true,
-   "kids": "Kid approved"
-  },
-  "3": {
-   "heavy": true,
-   "kids": "Some",
-   "run": "Yes - Trails",
-   "stars": 5
-  },
-  "300": {
-   "heard": "Yes",
-   "heavy": true,
-   "kids": "Some",
-   "stars": 5
   },
   "32": {
    "heard": "Yes"
   },
   "321": {
-   "stars": 5
-  },
-  "33": {
-   "kids": "Teens",
-   "run": "Running",
-   "stars": 4
-  },
-  "331": {
-   "heard": "Yes"
-  },
-  "387": {
    "heard": "Yes",
    "stars": 5
   },
   "393": {
-   "heard": "Yes",
-   "stars": 5
-  },
-  "4": {
-   "kids": "some",
-   "stars": 3
-  },
-  "42": {
-   "stars": 4
-  },
-  "432": {
-   "heard": "Yes"
-  },
-  "44": {
-   "heard": "Yes",
-   "stars": 5
-  },
-  "444": {
    "heard": "Yes",
    "stars": 5
   },
@@ -169,60 +29,11 @@
    "run": "Running",
    "stars": 4
   },
-  "479": {
-   "heard": "Yes",
-   "stars": 5
-  },
-  "494": {
-   "kids": "Kid approved",
-   "stars": 5
-  },
-  "5": {
-   "heavy": true,
-   "kids": "Kid approved",
-   "stars": 5
-  },
-  "500": {
-   "heard": "Some",
-   "heavy": true,
-   "kids": "Kid approved",
-   "stars": 5
-  },
-  "67": {
-   "fav": "Dead Presidents (both of them), 22 Two's, Brooklyn's Finest",
-   "review": "Seems like Jay-Z was already established despite it being his first album. Like how it samples other artists.",
-   "run": "Running",
-   "stars": 4
-  },
-  "69": {
-   "heard": "Yes"
-  },
-  "7": {
-   "heard": "Yes",
-   "heavy": true,
-   "kids": "Kid approved",
-   "run": "Running",
-   "stars": 5
-  },
-  "74": {
-   "heard": "Yes"
-  },
-  "8": {
-   "heavy": true,
-   "kids": "Kid approved",
-   "run": "Running",
-   "stars": 5
-  },
-  "9": {
-   "heavy": true,
-   "kids": "Maybe",
-   "stars": 5
-  },
   "99": {
    "heard": "Yes",
    "stars": 5
   }
  },
  "source": "Google Sheet",
- "updated": "2027-01-01T22:36:39Z"
+ "updated": "2027-01-02T04:47:59Z"
 }
