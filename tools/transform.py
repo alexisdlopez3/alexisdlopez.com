@@ -260,7 +260,7 @@ pathlib.Path(out/'assets/site.js').write_text(js)
 # ---- v18: AI highlights on Home and Work
 _home_anchor = '<section class="rd-tiles"'
 body = body.replace(_home_anchor, pathlib.Path('ai/homeband.html').read_text() + '\n' + _home_anchor, 1)
-body = body.replace('People leader. Ultra finisher. Builder of very large LEGO ships.', 'People leader who builds with AI. Ultra finisher. Builder of very large LEGO ships.', 1)
+body = body.replace('People leader. Ultra finisher. Builder of very large LEGO ships.', 'People leader who builds with AI. Ultra finisher. Builder of very large LEGO sets.', 1)
 _heads = '<div class="heads">'
 body = body.replace(_heads, _heads + '\n' + pathlib.Path('ai/aihead.html').read_text(), 1)
 def _tag(title, tags):
