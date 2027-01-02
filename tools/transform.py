@@ -217,7 +217,7 @@ wrapped = (helpers + '  function __music(){\n' + block + '  }\n'
   '        v=val(r,I.kids);if(!no(v))o.kids=yes(v)?"Kid approved":v;v=val(r,I.run);if(!no(v))o.run=yes(v)?"Running":v;\n'
   '        v=val(r,I.review);if(!no(v))o.review=v;v=val(r,I.fav);if(!no(v))o.fav=v;v=val(r,I.kid);if(!no(v))o.kid=v;\n'
   '        if(Object.keys(o).length)out[rank]=o});return Object.keys(out).length?{albums:out,source:"live"}:null}\n'
-  '    Promise.all([j("data/music.json"),j("data/listening.json"),j("data/covers.json"),live()]).then(function(v){window.__MUSIC=v[3]||v[0];window.__LISTEN=v[1];window.__COVERS=v[2];go()})})();\n')
+  '    Promise.all([j("data/music.json"),j("data/listening.json"),j("data/covers.json"),live()]).then(function(v){var sv=v[0],lv=v[3];function ns(m){return m&&m.albums?Object.keys(m.albums).filter(function(k){return m.albums[k].stars}).length:0}window.__MUSIC=(lv&&ns(lv)>=ns(sv))?lv:(sv||lv);window.__LISTEN=v[1];window.__COVERS=v[2];go()})})();\n')
 js = js[:m0] + wrapped + js[m1:]
 
 pathlib.Path(out/'assets/site.js').write_text(js.strip() + '\n')
