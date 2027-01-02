@@ -255,7 +255,7 @@ def sync_covers(limit=500):
     print(f"covers: looked up {len(todo)}, found {found}, total {len(cv['albums'])}, changed={changed}")
     return changed
 
-# ---------- 4. Strava -> running.json (training log; no maps, no start times, no locations)
+# ---------- 4. Strava -> running.json (training log; no maps, no start times, no locations; token is rotated and re-encrypted by the workflow)
 STRAVA_TOKEN_FILE = os.environ.get("STRAVA_TOKEN_FILE", "/tmp/strava_token")
 RUN_TYPES = {"Run", "TrailRun", "VirtualRun"}
 STRENGTH_TYPES = {"WeightTraining", "Crossfit", "Workout"}
