@@ -68,11 +68,14 @@
    "finished": null,
    "first_played": "2027-01-02T04:36:48.135Z",
    "img": "https://i.scdn.co/image/ab67616d00001e02c41f4e1133b0e6c5fcf58680",
-   "last_played": "2027-01-02T04:45:01.970Z",
+   "last_played": "2027-01-02T05:00:16.942Z",
    "played": [
     "1JIzFhI9Lt5FyslawmHCBi",
     "1bo6xzrCrK7ocEirC5rrZk",
-    "6mib3N4E8PZHAGQ3xy7bho"
+    "6mib3N4E8PZHAGQ3xy7bho",
+    "0pQskrTITgmCMyr85tb9qq",
+    "0xRUwscEziliaWCsmq7n2w",
+    "2ZWKuGuQ087pzwK4vO4E31"
    ],
    "rank": 40,
    "total": 11
@@ -99,7 +102,7 @@
    "total": 14
   }
  },
- "cursor": 1798865101001,
+ "cursor": 1798866016001,
  "finished": [
   {
    "album": "Reasonable Doubt",
@@ -123,10 +126,10 @@
   "artist": "David Bowie",
   "finished": false,
   "img": "https://i.scdn.co/image/ab67616d00001e02c41f4e1133b0e6c5fcf58680",
-  "last_played": "2027-01-02T04:45:01.970Z",
-  "played": 3,
+  "last_played": "2027-01-02T05:00:16.942Z",
+  "played": 6,
   "rank": 40,
   "total": 11
  },
- "updated": "2027-01-02T04:48:00Z"
+ "updated": "2027-01-02T05:18:54Z"
 }
